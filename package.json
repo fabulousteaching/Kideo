@@ -1,0 +1,15 @@
+{
+  "name": "kideo",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Kideo: Video-Suche für Kinder. Die Bibliothek aus Kinderkanälen entsteht jede Nacht mit einer GitHub Action.",
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "bibliothek": "node scripts/bibliothek.mjs",
+    "vorschau": "node scripts/vorschau.mjs"
+  },
+  "dependencies": {
+    "youtubei.js": "18.3.0"
+  }
+}
