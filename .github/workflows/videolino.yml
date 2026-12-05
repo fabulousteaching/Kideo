@@ -1,12 +1,12 @@
-# Kideo: jede Nacht neue Videos holen, von der KI prüfen lassen und die Seite auf Infomaniak hochladen.
+# Videolino: jede Nacht neue Videos holen, von der KI prüfen lassen und die Seite auf Infomaniak hochladen.
 # Einrichten: siehe README.md, Abschnitt „Einrichten“.
 
-name: Kideo
+name: Videolino
 
 on:
   schedule:
     - cron: "17 2 * * *"   # jede Nacht um 2:17 Uhr UTC (3:17 Uhr Schweizer Winterzeit)
-  workflow_dispatch:        # von Hand starten: Actions → Kideo → Run workflow
+  workflow_dispatch:        # von Hand starten: Actions → Videolino → Run workflow
   push:
     branches: [main]        # nach Änderungen an der Seite nur neu hochladen
 
@@ -14,7 +14,7 @@ permissions:
   contents: write           # damit die Aufgabe die neue Bibliothek ins Repository speichern darf
 
 concurrency:
-  group: kideo
+  group: videolino
   cancel-in-progress: false
 
 jobs:
@@ -115,7 +115,7 @@ jobs:
               open --env-password -u \"$BENUTZER\" \"$WEG://$NAME\"
               mirror --reverse --no-perms --parallel=4 --verbose=1 _seite \"$ZIEL\"
             "; then
-              echo "### Kideo ist hochgeladen" >> "$GITHUB_STEP_SUMMARY"
+              echo "### Videolino ist hochgeladen" >> "$GITHUB_STEP_SUMMARY"
               echo "Verbindung: $ART" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

@@ -1,4 +1,4 @@
-# Kideo: Einstellungen für den Webserver (Apache, z. B. Webhosting bei Infomaniak)
+# Videolino: Einstellungen für den Webserver (Apache, z. B. Webhosting bei Infomaniak)
 
 AddDefaultCharset utf-8
 AddType application/json .json

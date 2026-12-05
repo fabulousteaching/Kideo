@@ -1,4 +1,4 @@
-// Baut die Kideo-Bibliothek aus den Videos der Kinderkanäle in bibliothek/kanaele.json.
+// Baut die Videolino-Bibliothek aus den Videos der Kinderkanäle in bibliothek/kanaele.json.
 // Läuft jede Nacht als GitHub Action, geht aber auch auf dem eigenen Rechner: npm run bibliothek
 //
 // 1. Kanäle finden und ihre neuesten Videos holen (YouTube Data API, kostenloses Kontingent)
@@ -116,7 +116,7 @@ async function main() {
 
   const ytKey = env("YOUTUBE_API_KEY");
   if (!ytKey) {
-    fehler("Das Secret YOUTUBE_API_KEY fehlt. Ohne YouTube-Schlüssel kann Kideo die Bibliothek nicht aktualisieren.");
+    fehler("Das Secret YOUTUBE_API_KEY fehlt. Ohne YouTube-Schlüssel kann Videolino die Bibliothek nicht aktualisieren.");
     problem = true;
   } else {
     const yt = youtube(ytKey, env("YOUTUBE_API_BASE") || undefined);
@@ -160,7 +160,7 @@ async function main() {
   ];
   log("\n" + zeilen.map(([a, b]) => `${a}: ${b}`).join("\n"));
   if (process.env.GITHUB_STEP_SUMMARY) {
-    const md = ["## Kideo-Bibliothek", "", "| | |", "|---|---|", ...zeilen.map(([a, b]) => `| ${a} | ${b} |`), "", ...zusammenfassung, ""].join("\n");
+    const md = ["## Videolino-Bibliothek", "", "| | |", "|---|---|", ...zeilen.map(([a, b]) => `| ${a} | ${b} |`), "", ...zusammenfassung, ""].join("\n");
     await appendFile(process.env.GITHUB_STEP_SUMMARY, md);
   }
   if (problem) process.exitCode = 1;

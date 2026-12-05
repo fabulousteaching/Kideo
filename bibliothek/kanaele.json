@@ -1,5 +1,5 @@
 {
-  "hinweis": "Kinderkanäle, aus denen Kideo jede Nacht die Bibliothek baut. name: so wie der Kanal auf YouTube heißt. Findet Kideo einen Kanal nicht eindeutig, steht das im Protokoll der nächtlichen Aufgabe; dann die Kanal-ID (beginnt mit UC) bei id eintragen. sprache: de, en … alter: [ab, bis] für Videos, die die KI noch nicht geprüft hat. maxVideos (optional): so viele der neuesten Videos dieses Kanals.",
+  "hinweis": "Kinderkanäle, aus denen Videolino jede Nacht die Bibliothek baut. name: so wie der Kanal auf YouTube heißt. Findet Videolino einen Kanal nicht eindeutig, steht das im Protokoll der nächtlichen Aufgabe; dann die Kanal-ID (beginnt mit UC) bei id eintragen. sprache: de, en … alter: [ab, bis] für Videos, die die KI noch nicht geprüft hat. maxVideos (optional): so viele der neuesten Videos dieses Kanals.",
   "maxVideosProKanal": 250,
   "kanaele": [
     { "name": "Die Maus", "sprache": "de", "alter": [4, 10] },

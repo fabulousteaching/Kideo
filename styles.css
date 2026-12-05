@@ -236,6 +236,12 @@ body.watch .win-info{grid-template-columns:1fr}
   .end-big{font-size:20px}
   .end-list{display:none}
 }
+@media (max-width:420px){
+  .logo{font-size:28px;gap:8px}
+  .logo-tv{width:36px;height:32px}
+  .adult-btn{white-space:nowrap;font-size:13px;gap:6px;padding:6px 10px}
+  .adult-btn svg{width:18px;height:18px}
+}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }

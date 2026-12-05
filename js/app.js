@@ -17,7 +17,7 @@
     set(k, v) { try { localStorage.setItem("kideo." + k, JSON.stringify(v)); } catch { /* privat-Modus */ } },
     del(k) { try { localStorage.removeItem("kideo." + k); } catch { /* egal */ } }
   };
-  // Reste einer früheren Kideo-Version, die Schlüssel im Browser gespeichert hat
+  // Reste einer früheren Videolino-Version, die Schlüssel im Browser gespeichert hat
   for (const k of ["ytKey", "aiKey", "aiCache", "strict", "speechOnly"]) store.del(k);
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -125,7 +125,7 @@
     if (isHttp) {
       const u = new URL(location.pathname, location.origin);
       u.searchParams.set("v", v.id);
-      // Die Startsammlung kennt jedes Kideo; bei Bibliotheks-Videos reisen Titel und Sprache im Code mit
+      // Die Startsammlung kennt jedes Videolino; bei Bibliotheks-Videos reisen Titel und Sprache im Code mit
       if (v.src !== "cat") {
         u.searchParams.set("t", String(v.title || "").slice(0, 70));
         if (isForeign(v)) u.searchParams.set("l", v.lang);
@@ -273,8 +273,8 @@
       if (state.tonOnly) notes.push(`Aus ${ALL.filter(v => v.ki >= 2).length} Videos, bei denen auch der Ton geprüft ist`);
       else if (state.kiOnly) notes.push(`Aus ${ALL.filter(v => v.ki).length} geprüften Videos von Kinderkanälen`);
       else notes.push(`Aus ${ALL.length} Videos von Kinderkanälen`);
-    } else if (state.lib === "laedt") notes.push("Aus der Kideo-Startsammlung. Die große Bibliothek lädt noch");
-    else notes.push("Aus der Kideo-Startsammlung");
+    } else if (state.lib === "laedt") notes.push("Aus der Videolino-Startsammlung. Die große Bibliothek lädt noch");
+    else notes.push("Aus der Videolino-Startsammlung");
     if (state.foreign && state.age === "4-6") notes.push("Videos in anderen Sprachen gibt es ab 7, weil man die Untertitel lesen muss");
     el.resNote.textContent = notes.join(". ") + ".";
 
@@ -288,7 +288,7 @@
         <p>Probier doch eins von diesen Themen:</p><div class="topics">${topicsHTML("")}</div>`;
     }
   }
-  const FILE_NOTE = "<strong>Für Erwachsene:</strong> Kideo ist gerade als Datei geöffnet. YouTube spielt Videos nur ab, wenn Kideo über eine Internetadresse läuft: online auf dem Webhosting oder auf dem eigenen Rechner mit <code>npm run vorschau</code>. Wie das geht, steht in der Anleitung (README.md).";
+  const FILE_NOTE = "<strong>Für Erwachsene:</strong> Videolino ist gerade als Datei geöffnet. YouTube spielt Videos nur ab, wenn Videolino über eine Internetadresse läuft: online auf dem Webhosting oder auf dem eigenen Rechner mit <code>npm run vorschau</code>. Wie das geht, steht in der Anleitung (README.md).";
   if (!isHttp) { el.notice.hidden = false; el.notice.innerHTML = `<p>${FILE_NOTE}</p>`; }
 
   function runSearch(raw) {
@@ -422,7 +422,7 @@
     el.plMeta.innerHTML = [v.age ? `<span class="pill">${v.age[0]} bis ${v.age[1]} Jahre</span>` : "", checkPill(v), v.ch ? `<span>${esc(v.ch)}</span>` : "", v.dur ? `<span>${esc(v.dur)} Minuten</span>` : ""].join("");
     if (isForeign(v)) {
       el.plLang.hidden = false;
-      el.plLang.textContent = `Dieses Video ist auf ${langName(v.lang)}. Kideo schaltet deutsche Untertitel ein, wenn YouTube sie anbietet (auch automatisch übersetzt). Falls nicht: Zahnrad im Video, dann Untertitel, dann „Automatisch übersetzen“ und „Deutsch“. Manche Videos haben dort unter „Audiotrack“ sogar eine deutsche KI-Stimme.`;
+      el.plLang.textContent = `Dieses Video ist auf ${langName(v.lang)}. Videolino schaltet deutsche Untertitel ein, wenn YouTube sie anbietet (auch automatisch übersetzt). Falls nicht: Zahnrad im Video, dann Untertitel, dann „Automatisch übersetzen“ und „Deutsch“. Manche Videos haben dort unter „Audiotrack“ sogar eine deutsche KI-Stimme.`;
     } else el.plLang.hidden = true;
     el.plQr.innerHTML = `<div class="code">${qrSvg(watchUrl(v))}</div><figcaption>Aufs iPad holen</figcaption>`;
     if (el.plLayer.hidden) openLayer(el.plLayer);
@@ -487,7 +487,7 @@
   function renderLibBox() {
     if (state.lib === "laedt") { el.libBox.innerHTML = "<p>Die Video-Bibliothek lädt noch …</p>"; return; }
     if (state.lib !== "da") {
-      el.libBox.innerHTML = `<p><strong>Die Video-Bibliothek ist noch nicht da.</strong> Sie entsteht bei der ersten nächtlichen Aufgabe auf GitHub (siehe Anleitung im Repository). Bis dahin zeigt Kideo die ${CAT.length} Videos der Startsammlung.</p>`;
+      el.libBox.innerHTML = `<p><strong>Die Video-Bibliothek ist noch nicht da.</strong> Sie entsteht bei der ersten nächtlichen Aufgabe auf GitHub (siehe Anleitung im Repository). Bis dahin zeigt Videolino die ${CAT.length} Videos der Startsammlung.</p>`;
       return;
     }
     const ki = LIB.filter(v => v.ki).length, ton = LIB.filter(v => v.ki === 3).length;
@@ -508,7 +508,7 @@
     el.ausNote.textContent = "Lädt …";
     fetch("data/aussortiert.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(j => {
       const list = Array.isArray(j.videos) ? j.videos : [];
-      el.ausNote.textContent = list.length ? "Die neuesten zuerst. Diese Videos zeigt Kideo nicht." : "Bisher hat die KI nichts aussortiert.";
+      el.ausNote.textContent = list.length ? "Die neuesten zuerst. Diese Videos zeigt Videolino nicht." : "Bisher hat die KI nichts aussortiert.";
       el.ausList.innerHTML = list.map(v => `<li><strong>${esc(v.titel)}</strong> <span class="help">(${esc(v.kanal)})</span><br>${esc(v.grund)}${Array.isArray(v.bedenken) && v.bedenken.length ? ` <span class="help">[${esc(v.bedenken.join(", "))}]</span>` : ""}</li>`).join("");
     }).catch(() => { ausGeladen = false; el.ausNote.textContent = "Die Liste gibt es erst nach der ersten nächtlichen Prüfung."; });
   });

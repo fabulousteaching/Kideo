@@ -1,4 +1,4 @@
-// Zeigt Kideo auf dem eigenen Rechner: npm run vorschau
+// Zeigt Videolino auf dem eigenen Rechner: npm run vorschau
 // Danach im Browser http://localhost:8080 öffnen. iPads im gleichen WLAN nehmen die angezeigte Netzwerk-Adresse.
 
 import http from "node:http";
@@ -24,7 +24,7 @@ http.createServer(async (req, res) => {
     res.writeHead(404).end("Nicht gefunden");
   }
 }).listen(port, () => {
-  console.log(`Kideo läuft: http://localhost:${port}`);
+  console.log(`Videolino läuft: http://localhost:${port}`);
   for (const liste of Object.values(os.networkInterfaces())) {
     for (const a of liste || []) if (a.family === "IPv4" && !a.internal) console.log(`Für iPads im gleichen WLAN: http://${a.address}:${port}`);
   }
