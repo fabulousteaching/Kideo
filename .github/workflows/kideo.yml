@@ -85,27 +85,41 @@ jobs:
           LFTP_PASSWORD: ${{ secrets.INFOMANIAK_PASSWORD }}
           ZIEL: ${{ secrets.INFOMANIAK_PFAD }}
         run: |
+          # Leerzeichen und Zeilenumbrüche vom Kopieren entfernen
+          ohneRand() { printf '%s' "$1" | tr -d '\r\n' | sed 's/^[[:space:]]*//; s/[[:space:]]*$//'; }
+          HOST=$(ohneRand "$HOST"); BENUTZER=$(ohneRand "$BENUTZER"); ZIEL=$(ohneRand "$ZIEL")
+          LFTP_PASSWORD=$(printf '%s' "$LFTP_PASSWORD" | tr -d '\r\n'); export LFTP_PASSWORD
           if [ -z "$HOST" ] || [ -z "$BENUTZER" ] || [ -z "$LFTP_PASSWORD" ] || [ -z "$ZIEL" ]; then
             echo "::warning::Infomaniak ist noch nicht eingerichtet (es fehlt eines der Secrets INFOMANIAK_HOST, INFOMANIAK_USER, INFOMANIAK_PASSWORD, INFOMANIAK_PFAD). Die Seite wurde nicht hochgeladen."
             exit 0
           fi
+          # Server ohne https://, sftp:// oder ftp:// und ohne Pfad
+          NAME=${HOST#*://}; NAME=${NAME%%/*}
           case "$HOST" in
-            *://*) ADRESSE="$HOST" ;;
-            *) ADRESSE="sftp://$HOST" ;;
+            ftp://*|ftps://*|FTP://*) WEGE="ftp" ;;
+            sftp://*|SFTP://*) WEGE="sftp" ;;
+            *) WEGE="sftp ftp" ;;   # erst SFTP (nur Konten mit SSH), dann verschlüsseltes FTP (alle FTP-Konten)
           esac
           sudo apt-get update -qq > /dev/null
           sudo apt-get install -y -qq lftp > /dev/null
-          if ! lftp -c "
-            set sftp:auto-confirm yes
-            set ftp:ssl-force true
-            set net:max-retries 3
-            set net:reconnect-interval-base 5
-            set net:timeout 30
-            open --env-password -u \"$BENUTZER\" \"$ADRESSE\"
-            mirror --reverse --no-perms --parallel=4 --verbose=1 _seite \"$ZIEL\"
-          "; then
-            echo "::error::Das Hochladen zu Infomaniak hat nicht geklappt. Bitte die Secrets INFOMANIAK_HOST, INFOMANIAK_USER, INFOMANIAK_PASSWORD und INFOMANIAK_PFAD prüfen (Meldung oben)."
-            exit 1
-          fi
-          echo "### Kideo ist hochgeladen" >> "$GITHUB_STEP_SUMMARY"
-          echo "Ordner auf Infomaniak: \`$ZIEL\`" >> "$GITHUB_STEP_SUMMARY"
+          for WEG in $WEGE; do
+            if [ "$WEG" = sftp ]; then ART="SFTP (Port 22)"; else ART="FTP mit Verschlüsselung (FTPES, Port 21)"; fi
+            echo "Versuche $ART …"
+            if lftp -c "
+              set sftp:auto-confirm yes
+              set ftp:ssl-force true
+              set ftp:ssl-protect-data true
+              set net:max-retries 2
+              set net:reconnect-interval-base 5
+              set net:timeout 30
+              open --env-password -u \"$BENUTZER\" \"$WEG://$NAME\"
+              mirror --reverse --no-perms --parallel=4 --verbose=1 _seite \"$ZIEL\"
+            "; then
+              echo "### Kideo ist hochgeladen" >> "$GITHUB_STEP_SUMMARY"
+              echo "Verbindung: $ART" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            echo "$ART hat nicht geklappt."
+          done
+          echo "::error::Das Hochladen zu Infomaniak hat nicht geklappt. Steht oben „Login failed“ oder „password“: Benutzername (INFOMANIAK_USER, meist mit Kürzel wie xyzb_…) oder Passwort (INFOMANIAK_PASSWORD) stimmen nicht. Steht dort „No such file“: den Ordner (INFOMANIAK_PFAD) prüfen."
+          exit 1

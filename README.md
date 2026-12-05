@@ -47,7 +47,7 @@ Kideo nimmt dort das Modell `openai/gpt-oss-120b`. Das Gratis-Kontingent reicht 
 
 > **Wichtig:** Nimm einen eigenen Ordner nur für Kideo. Kideo löscht nie etwas auf dem Server, überschreibt aber Dateien mit gleichem Namen, etwa `index.html`.
 
-Hochgeladen wird mit SFTP (Port 22). Klappt SFTP bei deinem Konto nicht, trage beim Server `ftp://xxxx.ftp.infomaniak.com` ein, dann nimmt Kideo verschlüsseltes FTP.
+Kideo versucht zuerst SFTP (Port 22, nur für Konten mit SSH) und danach verschlüsseltes FTP (FTPES, Port 21). Ein reines FTP-Konto, das nur den Kideo-Ordner sieht, funktioniert also auch.
 
 ### 4. Schlüssel bei GitHub eintragen
 
@@ -159,7 +159,7 @@ Die Meldungen stehen unter **Actions** → letzter Lauf → Zusammenfassung oder
 | „Das Gratis-Kontingent der KI ist für jetzt aufgebraucht“ | nichts, Kideo macht in der nächsten Nacht weiter |
 | „Kanal … nicht eindeutig gefunden“ | in `bibliothek/kanaele.json` die `id` eintragen |
 | „Infomaniak ist noch nicht eingerichtet“ | Schritt 4: die vier `INFOMANIAK_…`-Secrets |
-| „Das Hochladen zu Infomaniak hat nicht geklappt“ | Server, Benutzer, Passwort, Ordner prüfen; ggf. `ftp://` vor den Server schreiben |
+| „Das Hochladen zu Infomaniak hat nicht geklappt“ | Benutzername (meist mit Kürzel wie `xyzb_…`) und Passwort prüfen; im Zweifel bei Infomaniak ein neues FTP-Passwort setzen und bei GitHub neu eintragen |
 | „YouTube hat … Videos nicht gemeldet“ | nichts: bei einer Störung lässt Kideo die Bibliothek unverändert |
 
 Zeigt die Website im Bereich für Erwachsene „seit … Tagen nicht erneuert“, unter **Actions** nachsehen. GitHub pausiert nächtliche Aufgaben, wenn ein Repository lange ruht. Dann dort **Enable workflow** klicken.
