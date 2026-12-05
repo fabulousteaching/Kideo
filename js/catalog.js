@@ -1,5 +1,5 @@
 /*
-  Kideo-Startsammlung: echte, kindgerechte Erklärvideos von YouTube.
+  Videolino-Startsammlung: echte, kindgerechte Erklärvideos von YouTube.
   Geprüft am 4.12.2026: jedes Video existiert und darf eingebettet werden.
   Titel und Texte sind für Kinder neu geschrieben (Grundlage: Originaltitel und -beschreibung).
 

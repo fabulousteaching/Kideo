@@ -1,5 +1,5 @@
 // Holt den gesprochenen Text (Untertitel) eines YouTube-Videos.
-// YouTube bietet dafür keine offizielle Schnittstelle für fremde Videos an. Kideo nutzt deshalb
+// YouTube bietet dafür keine offizielle Schnittstelle für fremde Videos an. Videolino nutzt deshalb
 // die Bibliothek youtubei.js, die dieselben Abfragen stellt wie die YouTube-Webseite.
 // Das kann jederzeit aufhören zu funktionieren und wird von Cloud-Servern oft blockiert.
 
