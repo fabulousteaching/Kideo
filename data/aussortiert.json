@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T10:12:10.927Z",
+ "stand": "2026-12-05T13:05:35.313Z",
  "videos": [
   {
    "id": "bjMYbJA0Ioo",
@@ -175,6 +175,16 @@
    "am": "2026-12-05"
   },
   {
+   "id": "GLHCuLNuIXU",
+   "titel": "Ein Seil aus Klopapier?! | CheXperiment mit Checker Tobi | Die Entdeckershow",
+   "kanal": "Checker Welt",
+   "grund": "Das Experiment mit einer Slackline aus Toilettenpapier ist gefährlich und könnte Kinder zum Nachahmen anregen, ohne klare Sicherheitshinweise.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-05"
+  },
+  {
    "id": "KYk3JfnKvHQ",
    "titel": "Anzünden ohne verbrennen?! | CheXperiment mit Tobi | Die Entdeckershow",
    "kanal": "Checker Welt",
@@ -206,6 +216,26 @@
    "am": "2026-12-05"
   },
   {
+   "id": "R7M8xFdPZiE",
+   "titel": "Die 200-Kilo-Kraft-Probe ?! | CheXperiment mit Checker Tobi | Die Entdeckershow",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt das Bewegen einer 200 kg schweren Palette, was für Kinder gefährlich nachzumachen ist und enthält keine Sicherheitshinweise.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-05"
+  },
+  {
+   "id": "0o0zSHiLKNM",
+   "titel": "Explore the Fort! | SciShow Kids Compilation",
+   "kanal": "SciShow Kids",
+   "grund": "Nicht geeignet, weil es nur ein Zusammenschnitt ohne eigenen Lerninhalt ist.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-05"
+  },
+  {
    "id": "AEx6-kPFygI",
    "titel": "What if these Deadliest Insect Bites You? 🐜🕷️ 🐛 Centipede, Bullet Ant, Cockroach, Bed Bug & Others",
    "kanal": "Peekaboo Kidz",
@@ -216,12 +246,34 @@
    "am": "2026-12-05"
   },
   {
+   "id": "tcgM0Et68R4",
+   "titel": "Deadliest Fish | Most Dangerous Ocean Animals | Stonefish, Piranha, Shark, Stingrays and more",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Nicht geeignet, weil das Video gefährliche Tiere betont und Angst sowie potenzielle Gewalt thematisiert.",
+   "bedenken": [
+    "angst",
+    "gewalt"
+   ],
+   "am": "2026-12-05"
+  },
+  {
    "id": "Z3XN4GWANRM",
    "titel": "First Aid for Finger Cuts | What Happens If You Lose a Finger? | Dr. Binocs Show",
    "kanal": "Peekaboo Kidz",
    "grund": "Das Video behandelt das verstörende Szenario eines verlorenen Fingers und könnte jüngere Kinder ängstigen oder zu gefährlichen Nachahmungen verleiten.",
    "bedenken": [
     "angst"
+   ],
+   "am": "2026-12-05"
+  },
+  {
+   "id": "XaE3L0wBYmI",
+   "titel": "The Ebola Virus Explained | What Happens if You Get Ebola? | Symptoms, Spread And Risks | Dr. Binocs",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt das gefährliche Ebola‑Virus mit ernsten Fakten, die für jüngere Kinder beängstigend sein können.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
    ],
    "am": "2026-12-05"
   },
@@ -264,6 +316,16 @@
    "bedenken": [
     "erwachsenenthemen",
     "kein_lerninhalt"
+   ],
+   "am": "2026-12-05"
+  },
+  {
+   "id": "VVoajNAABZg",
+   "titel": "Earth's Doomsday | What will End Human Life on Earth? | Reasons for Human Extinction | End of World",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt beängstigende Endzeit‑Szenarien, die für Kinder 4‑12 zu verstörend sind.",
+   "bedenken": [
+    "angst"
    ],
    "am": "2026-12-05"
   },
@@ -325,6 +387,17 @@
    "titel": "What Really Happens If a Brain-Eating Amoeba Gets Inside You? | Naegleria Fowleri | Dr. Binocs Show",
    "kanal": "Peekaboo Kidz",
    "grund": "Das Video behandelt das gefährliche Gehirn‑Amoeba und kann ängstigen, daher nicht für die Altersgruppe geeignet.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-05"
+  },
+  {
+   "id": "Zku64DrTbB8",
+   "titel": "What Causes Stomach Ulcers? | Gastric Ulcers | Peptic Ulcers | Understanding Stomach | Dr. Binocs",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Thema Magengeschwüre ist für jüngere Kinder zu beängstigend und behandelt gesundheitliche Probleme, die nicht kindgerecht sind.",
    "bedenken": [
     "angst",
     "erwachsenenthemen"
@@ -564,6 +637,17 @@
    "grund": "Das Video gibt Überlebenstipps im Wasser, die ohne Aufsicht gefährlich nachgeahmt werden könnten.",
    "bedenken": [
     "angst"
+   ],
+   "am": "2026-12-05"
+  },
+  {
+   "id": "V2KfhYVZpE4",
+   "titel": "What If You Inhale Laughing Gas? | Nitrous Oxide Gas Side Effects | Dr. Binocs Show | Peekaboo Kidz",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt das Thema Lachgas, das für Kinder gefährlich nachzuahmen ist und nicht kindgerecht erklärt wird.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "gefaehrlich"
    ],
    "am": "2026-12-05"
   },
