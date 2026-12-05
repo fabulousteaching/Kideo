@@ -51,7 +51,7 @@
     age: AGES[store.get("age", "7-9")] ? store.get("age", "7-9") : "7-9",
     foreign: store.get("foreign", true),
     maxlen: Number(store.get("maxlen", 30)) || 30,
-    kiOnly: store.get("kiOnly", false),
+    kiOnly: store.get("kiOnly", true),
     tonOnly: store.get("tonOnly", false),
     query: "",
     pool: [],
@@ -269,11 +269,12 @@
     const q = state.query;
     el.resTitle.textContent = !q ? "Heute für dich ausgesucht" : list.length === 1 ? `1 Video zu „${q}“` : `${list.length} Videos zu „${q}“`;
     const notes = [];
-    if (state.lib === "da") notes.push(`Aus ${ALL.length} Videos von Kinderkanälen`);
-    else if (state.lib === "laedt") notes.push("Aus der Kideo-Startsammlung. Die große Bibliothek lädt noch");
+    if (state.lib === "da") {
+      if (state.tonOnly) notes.push(`Aus ${ALL.filter(v => v.ki >= 2).length} Videos, bei denen auch der Ton geprüft ist`);
+      else if (state.kiOnly) notes.push(`Aus ${ALL.filter(v => v.ki).length} geprüften Videos von Kinderkanälen`);
+      else notes.push(`Aus ${ALL.length} Videos von Kinderkanälen`);
+    } else if (state.lib === "laedt") notes.push("Aus der Kideo-Startsammlung. Die große Bibliothek lädt noch");
     else notes.push("Aus der Kideo-Startsammlung");
-    if (state.tonOnly) notes.push("Nur Videos, bei denen auch der Ton geprüft ist");
-    else if (state.kiOnly) notes.push("Nur geprüfte Videos");
     if (state.foreign && state.age === "4-6") notes.push("Videos in anderen Sprachen gibt es ab 7, weil man die Untertitel lesen muss");
     el.resNote.textContent = notes.join(". ") + ".";
 

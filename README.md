@@ -77,13 +77,14 @@ Speichert die Aufgabe die Bibliothek nicht (Fehler 403 beim Schritt „Neue Bibl
 ## Was die Kinder sehen
 
 - Am Anfang nur die 58 von Hand ausgesuchten Videos der Startsammlung, nach dem ersten Lauf die ganze Bibliothek.
-- Die KI prüft jede Nacht bis zu 240 Videos, die beliebtesten zuerst. Bei rund 4.000 Videos dauert es also zwei bis drei Wochen, bis alles geprüft ist. Videos, die noch nicht geprüft sind, kommen trotzdem von den Kinderkanälen und haben die Regeln bestanden. Ihr Titel und Text sind dann aus der YouTube-Beschreibung gekürzt.
+- Die KI prüft jede Nacht bis zu 400 Videos, die beliebtesten zuerst. Bei rund 2.000 Videos ist nach etwa einer Woche alles geprüft.
+- Kinder sehen nur Videos, die die KI schon geprüft hat, dazu die Startsammlung. So wächst die Auswahl jede Nacht.
 - Was die KI für ungeeignet hält, verschwindet aus der Bibliothek.
 
 Im Bereich **Für Erwachsene** (oben rechts, mit einer Rechenaufgabe geschützt):
 
 - Stand der Bibliothek, Zahl der geprüften Videos und die Liste der Kanäle
-- **Nur Videos zeigen, die schon geprüft sind**: zeigt nur KI-geprüfte Videos und die Startsammlung
+- **Nur Videos zeigen, die schon geprüft sind** (Standard): ohne Häkchen kommen auch noch nicht geprüfte Videos der Kinderkanäle dazu
 - **Längstes Video**: z. B. nur bis 10 Minuten
 - **Von der KI aussortiert**: welche Videos die KI aussortiert hat und warum
 
@@ -101,6 +102,8 @@ Die Kanäle stehen in [`bibliothek/kanaele.json`](bibliothek/kanaele.json). Auf 
 - `sprache`: `de`, `en` … Videos in anderen Sprachen zeigt Kideo ab 7 Jahren mit deutschen Untertiteln
 - `alter`: für welches Alter die Videos passen, solange die KI sie noch nicht geprüft hat
 - `id` (optional): die Kanal-ID, beginnt mit `UC`. Nötig, wenn Kideo den Kanal nicht eindeutig findet. Die Warnung im Protokoll nennt ähnliche Kanäle mit ihrer ID.
+
+Beim ersten Lauf nennt das Protokoll jeden gefundenen Kanal mit Link. Bitte einmal anklicken und prüfen: Es gibt Kanäle mit gleichem Namen, aber ganz anderem Inhalt. Videos in einer Sprache, die nicht zum Kanal passt, sortiert Kideo selbst aus (Deutsch und Englisch gehen immer).
 - `maxVideos` (optional): so viele der neuesten Videos (sonst 250)
 
 Wird ein Kanal aus der Liste entfernt, verschwinden seine Videos beim nächsten Lauf aus der Bibliothek.
@@ -111,7 +114,7 @@ Unter **Settings** → **Secrets and variables** → **Actions** → Reiter **Va
 
 | Name | Wirkung |
 |---|---|
-| `KI_MAX_PRO_LAUF` | so viele Videos prüft die KI höchstens pro Nacht (Standard 240) |
+| `KI_MAX_PRO_LAUF` | so viele Videos prüft die KI höchstens pro Nacht (Standard 400) |
 | `KI_MODELL` | anderes Modell, z. B. `llama-3.3-70b-versatile` |
 | `KI_API_URL` | anderer Anbieter mit OpenAI-kompatibler Schnittstelle (Standard `https://api.groq.com/openai/v1`) |
 
