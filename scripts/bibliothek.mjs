@@ -28,7 +28,7 @@ const DATEI = {
   aussortiert: path.join(WURZEL, "data", "aussortiert.json"),
   katalog: path.join(WURZEL, "js", "catalog.js")
 };
-const KI_MAX = Number(env("KI_MAX_PRO_LAUF")) || 240;
+const KI_MAX = Number(env("KI_MAX_PRO_LAUF")) || 400;
 const KI_GRUPPE = Math.max(1, Math.min(10, Number(env("KI_VIDEOS_PRO_ANFRAGE")) || 6));
 // Die GitHub-Aufgabe darf höchstens 60 Minuten laufen; die KI-Prüfung hört vorher auf
 const KI_MINUTEN = Number(env("KI_MINUTEN")) || 40;
@@ -72,6 +72,15 @@ function regelGrund(it, sek, sperre) {
   if (/#shorts?\b/i.test(titel + " " + text)) return "Short";
   if (sperre.test(titel) || sperre.test(text.slice(0, 300))) return "Sperrwort in Titel oder Beschreibung";
   return "";
+}
+// Videos in einer Sprache, die nicht zum Kanal passt (z. B. ein gleichnamiger Kanal aus einem anderen Land),
+// kommen nicht in die Bibliothek. Deutsch und Englisch gehen immer.
+function spracheRegeln(stand, cfg) {
+  const sprache = new Map(cfg.kanaele.map(c => [c.name, c.sprache || "de"]));
+  for (const v of Object.values(stand.videos)) {
+    if (v.regel || !v.l || !sprache.has(v.k)) continue;
+    if (![sprache.get(v.k), "de", "en"].includes(v.l)) v.regel = `andere Sprache (${v.l})`;
+  }
 }
 function eintragAus(it, kanal, sperre) {
   const sn = it.snippet || {}, st = it.statistics || {};
@@ -121,6 +130,7 @@ async function main() {
       else { fehler(err.message); problem = true; }
     }
     ytEinheiten = yt.einheiten;
+    spracheRegeln(stand, cfg);
     await speichereStand(stand);
 
     const schluessel = env("KI_API_KEY") || env("GROQ_API_KEY");

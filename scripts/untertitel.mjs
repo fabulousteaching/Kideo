@@ -4,7 +4,10 @@
 // Das kann jederzeit aufhören zu funktionieren und wird von Cloud-Servern oft blockiert.
 
 import { readFile } from "node:fs/promises";
-import { Innertube } from "youtubei.js";
+import { Innertube, Log } from "youtubei.js";
+
+// youtubei.js meldet sonst jede unbekannte YouTube-Seitenstruktur ausführlich im Protokoll
+Log.setLevel(Log.Level.NONE);
 
 const MEMORY = new Map();          // videoId -> { at, result }
 const FAIL_TTL = 10 * 60 * 1000;   // fehlgeschlagene Abfragen nach 10 Minuten neu versuchen
