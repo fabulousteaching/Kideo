@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kideo</title>
+<meta name="description" content="Kideo: Kinder suchen Erklärvideos zu ihren Themen, passend zum Alter, mit kindgerechten Texten.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='10' width='56' height='44' rx='14' fill='%23ff4d2e'/%3E%3Cpath d='M27 22v20l17-10z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="./" aria-label="Kideo Startseite">
+      <svg class="logo-tv" viewBox="0 0 64 56" aria-hidden="true">
+        <path d="M22 9 15 1M42 9l7-8" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <rect x="2" y="9" width="60" height="45" rx="15" fill="var(--red)"/>
+        <rect x="2" y="9" width="60" height="22" rx="15" fill="#fff" opacity=".14"/>
+        <path d="M26 21v21l17-10.5z" fill="#fff"/>
+      </svg>
+      <span>Kideo</span>
+    </a>
+    <button class="adult-btn" id="adult-open" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8.6-2.4-1.9-.3a7 7 0 0 1-.6 1.5l1.1 1.6-1.9 1.9-1.6-1.1a7 7 0 0 1-1.5.6l-.3 1.9h-2.7l-.3-1.9a7 7 0 0 1-1.5-.6l-1.6 1.1-1.9-1.9 1.1-1.6a7 7 0 0 1-.6-1.5l-1.9-.3v-2.7l1.9-.3a7 7 0 0 1 .6-1.5L5.9 6.8l1.9-1.9 1.6 1.1a7 7 0 0 1 1.5-.6l.3-1.9h2.7l.3 1.9a7 7 0 0 1 1.5.6l1.6-1.1 1.9 1.9-1.1 1.6c.3.5.5 1 .6 1.5l1.9.3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      Für Erwachsene
+    </button>
+  </div>
+
+  <div class="wrap hero">
+    <h1>Was möchtest du heute entdecken?</h1>
+    <form class="search" id="search-form" role="search">
+      <label class="sr" for="q">Suchwort</label>
+      <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Zum Beispiel: Vulkan, Dinos, Mond …">
+      <button type="submit" class="search-go">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg>
+        <span>Suchen</span>
+      </button>
+    </form>
+
+    <div class="controls">
+      <div class="age" role="radiogroup" aria-labelledby="age-label">
+        <span id="age-label" class="ctl-label">Ich bin</span>
+        <button type="button" role="radio" data-age="4-6" id="age-4-6">4 bis 6</button>
+        <button type="button" role="radio" data-age="7-9" id="age-7-9">7 bis 9</button>
+        <button type="button" role="radio" data-age="10-12" id="age-10-12">10 bis 12</button>
+        <span class="ctl-label">Jahre alt</span>
+      </div>
+      <label class="switch" for="foreign">
+        <input type="checkbox" id="foreign">
+        <span class="knob" aria-hidden="true"></span>
+        <span>Auch Videos in anderen Sprachen, mit deutschen Untertiteln</span>
+      </label>
+    </div>
+
+    <nav class="topics" id="topics" aria-label="Themen"></nav>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v22c-120 26-240 38-360 30S840 18 720 22 480 58 360 56 120 30 0 26Z" fill="var(--band)"/></svg>
+</header>
+
+<main class="wrap" id="main">
+  <div class="notice" id="notice" hidden></div>
+  <div class="res-head">
+    <h2 id="res-title">Heute für dich ausgesucht</h2>
+    <p id="res-note" class="res-note"></p>
+  </div>
+  <div class="loading" id="loading" hidden>
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    <span id="loading-text">Ich suche passende Videos …</span>
+  </div>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <div class="more-row"><button type="button" class="ghost more" id="more" hidden>Mehr Videos zeigen</button></div>
+  <div class="empty" id="empty" hidden></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Kideo zeigt Erklärvideos von Kinderkanälen wie Die Maus, SRF Kids, Woozle Goozle, planet schule und SciShow Kids. Jede Nacht holt Kideo neue Videos dieser Kanäle, und eine KI prüft, ob sie für Kinder passen. Die Videos gehören ihren Kanälen und laufen über YouTube im datensparsamen Modus.</p>
+  </div>
+</footer>
+
+<!-- Video-Fenster -->
+<div class="layer" id="player-layer" hidden>
+  <div class="backdrop" data-close></div>
+  <div class="win" role="dialog" aria-modal="true" aria-labelledby="pl-title" id="player-win">
+    <div class="win-top">
+      <h2 id="pl-title"></h2>
+      <div class="win-actions">
+        <button type="button" class="ghost" id="pl-size" aria-pressed="false">Größer</button>
+        <button type="button" class="close" data-close aria-label="Video schließen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="screen">
+      <div id="pl-host"></div>
+      <div class="endcard" id="endcard" hidden>
+        <p class="end-big">Fertig! Was schaust du als Nächstes?</p>
+        <div class="end-list" id="end-list"></div>
+        <button type="button" class="ghost light" id="end-again">Nochmal ansehen</button>
+      </div>
+    </div>
+    <div class="win-info">
+      <div>
+        <p id="pl-text"></p>
+        <p class="meta" id="pl-meta"></p>
+        <p class="lang-hint" id="pl-lang" hidden></p>
+        <a class="back-home" id="pl-home" href="./" hidden>Noch mehr Videos auf Kideo entdecken</a>
+      </div>
+      <figure class="qr-mini" id="pl-qr"></figure>
+    </div>
+  </div>
+</div>
+
+<!-- Großer QR-Code -->
+<div class="layer" id="qr-layer" hidden>
+  <div class="backdrop" data-close></div>
+  <div class="win qr-win" role="dialog" aria-modal="true" aria-labelledby="qr-title">
+    <button type="button" class="close" data-close aria-label="Schließen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    </button>
+    <div class="qr-big" id="qr-big"></div>
+    <h2 id="qr-title"></h2>
+    <p>Öffne die Kamera auf deinem iPad und halte sie auf den Code. Dann tippe auf den Link, der erscheint.</p>
+  </div>
+</div>
+
+<!-- Bereich für Erwachsene -->
+<div class="layer" id="adult-layer" hidden>
+  <div class="backdrop" data-close></div>
+  <div class="win adult-win" role="dialog" aria-modal="true" aria-labelledby="adult-title">
+    <button type="button" class="close" data-close aria-label="Schließen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    </button>
+    <h2 id="adult-title">Für Erwachsene</h2>
+
+    <form id="gate" class="gate">
+      <p>Dieser Bereich ist für Eltern und Lehrkräfte. Bitte rechne kurz:</p>
+      <label for="gate-answer" id="gate-q"></label>
+      <div class="gate-row">
+        <input id="gate-answer" type="text" inputmode="numeric" autocomplete="off">
+        <button type="submit" class="primary">Weiter</button>
+      </div>
+      <p class="gate-err" id="gate-err" hidden>Das stimmt leider nicht. Neue Aufgabe:</p>
+    </form>
+
+    <div id="settings" class="settings" hidden>
+      <div class="lib-box" id="lib-box"></div>
+
+      <label class="check" for="ki-only"><input type="checkbox" id="ki-only"> Nur Videos zeigen, die schon geprüft sind</label>
+      <p class="help">Alle Videos stammen von Kinderkanälen. Jede Nacht prüft eine KI weitere Videos und sortiert aus, was nicht passt. Mit diesem Häkchen zeigt Kideo nur Videos, die die KI schon geprüft hat, und die von Hand ausgesuchte Startsammlung.</p>
+
+      <label class="check" for="ton-only"><input type="checkbox" id="ton-only"> Nur Videos, bei denen die KI auch den gesprochenen Text geprüft hat</label>
+      <p class="help">Dafür braucht die KI die Untertitel. YouTube gibt sie nicht immer heraus, dann bleiben nur wenige Videos übrig.</p>
+
+      <label for="maxlen">Längstes Video</label>
+      <select id="maxlen">
+        <option value="10">bis 10 Minuten</option>
+        <option value="20">bis 20 Minuten</option>
+        <option value="30">bis 30 Minuten</option>
+        <option value="60">bis 60 Minuten</option>
+      </select>
+      <p class="saved" id="saved" role="status" hidden>Gespeichert. Gilt für diesen Browser.</p>
+
+      <details class="removed" id="aus-box">
+        <summary>Von der KI aussortiert</summary>
+        <p class="help" id="aus-note"></p>
+        <ul id="aus-list"></ul>
+      </details>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/qrcode-generator-2.0.4.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

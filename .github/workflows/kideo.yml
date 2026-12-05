@@ -1,0 +1,111 @@
+# Kideo: jede Nacht neue Videos holen, von der KI prüfen lassen und die Seite auf Infomaniak hochladen.
+# Einrichten: siehe README.md, Abschnitt „Einrichten“.
+
+name: Kideo
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # jede Nacht um 2:17 Uhr UTC (3:17 Uhr Schweizer Winterzeit)
+  workflow_dispatch:        # von Hand starten: Actions → Kideo → Run workflow
+  push:
+    branches: [main]        # nach Änderungen an der Seite nur neu hochladen
+
+permissions:
+  contents: write           # damit die Aufgabe die neue Bibliothek ins Repository speichern darf
+
+concurrency:
+  group: kideo
+  cancel-in-progress: false
+
+jobs:
+  bibliothek:
+    name: Bibliothek erneuern
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Programme installieren
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Videos holen und von der KI prüfen lassen
+        run: node scripts/bibliothek.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          KI_API_KEY: ${{ secrets.KI_API_KEY }}
+          KI_API_URL: ${{ vars.KI_API_URL }}
+          KI_MODELL: ${{ vars.KI_MODELL }}
+          KI_MAX_PRO_LAUF: ${{ vars.KI_MAX_PRO_LAUF }}
+
+      - name: Neue Bibliothek im Repository speichern
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in bibliothek/stand.json data; do
+            if [ -e "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Nichts Neues zu speichern."
+            exit 0
+          fi
+          git commit -q -m "Bibliothek: Stand vom $(date -u +%Y-%m-%d)"
+          for versuch in 1 2 3; do
+            if git pull -q --rebase && git push -q; then exit 0; fi
+            sleep 10
+          done
+          echo "::error::Die neue Bibliothek konnte nicht ins Repository gespeichert werden. Ist der Branch geschützt?"
+          exit 1
+
+  veroeffentlichen:
+    name: Auf Infomaniak hochladen
+    needs: bibliothek
+    # auch hochladen, wenn die Bibliothek heute nicht erneuert werden konnte
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}   # mit der Bibliothek, die eben gespeichert wurde
+
+      - name: Seite zusammenstellen
+        run: sh scripts/seite-bauen.sh
+
+      - name: Hochladen
+        env:
+          HOST: ${{ secrets.INFOMANIAK_HOST }}
+          BENUTZER: ${{ secrets.INFOMANIAK_USER }}
+          LFTP_PASSWORD: ${{ secrets.INFOMANIAK_PASSWORD }}
+          ZIEL: ${{ secrets.INFOMANIAK_PFAD }}
+        run: |
+          if [ -z "$HOST" ] || [ -z "$BENUTZER" ] || [ -z "$LFTP_PASSWORD" ] || [ -z "$ZIEL" ]; then
+            echo "::warning::Infomaniak ist noch nicht eingerichtet (es fehlt eines der Secrets INFOMANIAK_HOST, INFOMANIAK_USER, INFOMANIAK_PASSWORD, INFOMANIAK_PFAD). Die Seite wurde nicht hochgeladen."
+            exit 0
+          fi
+          case "$HOST" in
+            *://*) ADRESSE="$HOST" ;;
+            *) ADRESSE="sftp://$HOST" ;;
+          esac
+          sudo apt-get update -qq > /dev/null
+          sudo apt-get install -y -qq lftp > /dev/null
+          if ! lftp -c "
+            set sftp:auto-confirm yes
+            set ftp:ssl-force true
+            set net:max-retries 3
+            set net:reconnect-interval-base 5
+            set net:timeout 30
+            open --env-password -u \"$BENUTZER\" \"$ADRESSE\"
+            mirror --reverse --no-perms --parallel=4 --verbose=1 _seite \"$ZIEL\"
+          "; then
+            echo "::error::Das Hochladen zu Infomaniak hat nicht geklappt. Bitte die Secrets INFOMANIAK_HOST, INFOMANIAK_USER, INFOMANIAK_PASSWORD und INFOMANIAK_PFAD prüfen (Meldung oben)."
+            exit 1
+          fi
+          echo "### Kideo ist hochgeladen" >> "$GITHUB_STEP_SUMMARY"
+          echo "Ordner auf Infomaniak: \`$ZIEL\`" >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,22 @@
+# Kideo: Einstellungen für den Webserver (Apache, z. B. Webhosting bei Infomaniak)
+
+AddDefaultCharset utf-8
+AddType application/json .json
+AddType font/woff2 .woff2
+
+# Kleiner übertragen: spart Daten auf den iPads
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  # Seite und Bibliothek ändern sich jede Nacht: der Browser fragt kurz nach, ob es Neues gibt
+  <FilesMatch "\.(html|css|js|json)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # Schriften und Bibliotheken mit Versionsnummer ändern sich nie
+  <FilesMatch "(\.woff2|-[0-9.]+\.js)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
