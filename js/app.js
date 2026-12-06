@@ -49,7 +49,7 @@
 
   const state = {
     age: AGES[store.get("age", "7-9")] ? store.get("age", "7-9") : "7-9",
-    foreign: store.get("foreign", true),
+    foreign: store.get("foreign", false),
     maxlen: Number(store.get("maxlen", 30)) || 30,
     kiOnly: store.get("kiOnly", true),
     tonOnly: store.get("tonOnly", false),

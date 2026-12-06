@@ -99,7 +99,7 @@ Die Kanäle stehen in [`bibliothek/kanaele.json`](bibliothek/kanaele.json). Auf 
 ```
 
 - `name`: so wie der Kanal auf YouTube heißt
-- `sprache`: `de`, `en` … Videos in anderen Sprachen zeigt Videolino ab 7 Jahren mit deutschen Untertiteln
+- `sprache`: `de`, `en` … Videos in anderen Sprachen zeigt Videolino ab 7 Jahren mit deutschen Untertiteln, und erst, wenn jemand auf der Seite den Schalter „Auch Videos in anderen Sprachen“ einschaltet
 - `alter`: für welches Alter die Videos passen, solange die KI sie noch nicht geprüft hat
 - `id` (optional): die Kanal-ID, beginnt mit `UC`. Nötig, wenn Videolino den Kanal nicht eindeutig findet. Die Warnung im Protokoll nennt ähnliche Kanäle mit ihrer ID.
 
@@ -107,6 +107,10 @@ Beim ersten Lauf nennt das Protokoll jeden gefundenen Kanal mit Link. Bitte einm
 - `maxVideos` (optional): so viele der neuesten Videos (sonst 250)
 
 Wird ein Kanal aus der Liste entfernt, verschwinden seine Videos beim nächsten Lauf aus der Bibliothek.
+
+### Neue Kanäle finden
+
+Unter **Actions** → **Kanäle suchen** → **Run workflow** sucht Videolino auf YouTube nach weiteren deutschsprachigen Kinderkanälen. Es ändert nichts, sondern schreibt einen Bericht: pro Kanal Land, Abonnenten, Anzahl Videos, Beschreibung und die neuesten Titel, dazu die Kanal-ID. Eigene Suchbegriffe kann man beim Starten eintragen. Passende Kanäle trägt man dann mit ihrer `id` in `kanaele.json` ein. Eine Suche kostet 100 Einheiten des YouTube-Tageskontingents pro Suchbegriff (die Standardliste etwa 1700 von 10.000).
 
 ## Optionale Einstellungen
 
