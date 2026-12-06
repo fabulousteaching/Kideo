@@ -132,7 +132,7 @@
       }
       return u.href;
     }
-    return `https://www.youtube-nocookie.com/embed/${v.id}?rel=0&hl=de&cc_lang_pref=de${isForeign(v) ? "&cc_load_policy=1" : ""}`;
+    return `https://www.youtube-nocookie.com/embed/${v.id}?rel=0&hl=de&cc_lang_pref=de&cc_load_policy=1`;
   }
 
   /* ---------- Suche ---------- */
@@ -369,18 +369,24 @@
     return ytApi;
   }
   function playerVars(v) {
-    const pv = { autoplay: 1, rel: 0, playsinline: 1, modestbranding: 1, iv_load_policy: 3, hl: "de", cc_lang_pref: "de", cc_load_policy: isForeign(v) ? 1 : 0 };
+    const pv = { autoplay: 1, rel: 0, playsinline: 1, modestbranding: 1, iv_load_policy: 3, hl: "de", cc_lang_pref: "de", cc_load_policy: 1 };
     if (isHttp) pv.origin = location.origin;
     return pv;
   }
   function germanCaptions() {
-    if (!player || captionsDone || !current || !isForeign(current) || typeof player.getOption !== "function") return;
+    if (!player || captionsDone || !current || typeof player.getOption !== "function") return;
     try {
       const list = player.getOption("captions", "tracklist") || [];
       if (!list.length) return;
-      const de = list.find(t => String(t.languageCode || "").startsWith("de"));
-      if (de) player.setOption("captions", "track", { languageCode: de.languageCode });
-      else player.setOption("captions", "track", { languageCode: list[0].languageCode, translationLanguage: { languageCode: "de", languageName: "Deutsch" } });
+      // Deutsche Untertitel bei jedem Video: lieber von Hand geschriebene als automatisch erkannte,
+      // sonst die Untertitel in der Sprache des Videos, von YouTube übersetzt
+      const de = t => String(t.languageCode || "").toLowerCase().startsWith("de");
+      const track = list.find(t => de(t) && t.kind !== "asr") || list.find(de);
+      if (track) player.setOption("captions", "track", { languageCode: track.languageCode });
+      else {
+        const src = list.find(t => String(t.languageCode || "").startsWith(current.lang) && t.kind !== "asr") || list.find(t => t.kind !== "asr") || list[0];
+        player.setOption("captions", "track", { languageCode: src.languageCode, translationLanguage: { languageCode: "de", languageName: "Deutsch" } });
+      }
       captionsDone = true;
     } catch { /* YouTube lässt das bei manchen Videos nicht zu */ }
   }
@@ -433,10 +439,10 @@
         videoId: v.id, width: "100%", height: "100%",
         playerVars: playerVars(v),
         events: {
-          onReady: e => { if (isForeign(v)) { try { e.target.loadModule("captions"); } catch { /* egal */ } } },
+          onReady: e => { try { e.target.loadModule("captions"); } catch { /* egal */ } },
           onApiChange: () => germanCaptions(),
           onStateChange: e => {
-            if (e.data === 1 && isForeign(v)) setTimeout(germanCaptions, 600);
+            if (e.data === 1) setTimeout(germanCaptions, 600);
             if (e.data === 0) showEnd(v);
           }
         }
