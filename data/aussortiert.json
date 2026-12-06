@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T10:19:20.923Z",
+ "stand": "2026-12-06T10:46:36.266Z",
  "videos": [
   {
    "id": "ceytpzbozqs",
@@ -301,6 +301,16 @@
    "titel": "How Does Spider Bite? | World's Deadliest Spiders | Most Venomous Spider | The Dr. Binocs Show",
    "kanal": "Peekaboo Kidz",
    "grund": "Der Inhalt über sehr gefährliche Spinnen kann ängstigen und ist für die Altersgruppe nicht geeignet.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "22lLg9LoizI",
+   "titel": "Kann man im Moor versinken? | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video zeigt gefährliche Experimente im Moor und kann Angst auslösen, daher nicht geeignet.",
    "bedenken": [
     "angst"
    ],
