@@ -1,0 +1,42 @@
+# Videolino: weitere Kinderkanäle auf YouTube suchen. Ändert nichts, schreibt nur einen Bericht.
+# Starten: Actions → „Kanäle suchen“ → Run workflow. Ohne Eingabe wird mit einer Standardliste gesucht.
+# Den Bericht gibt es in der Zusammenfassung des Laufs und als Datei „kanalsuche“.
+
+name: Kanäle suchen
+
+on:
+  workflow_dispatch:
+    inputs:
+      suchbegriffe:
+        description: "Eigene Suchbegriffe, mit Komma getrennt (leer lassen = Standardliste)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  suchen:
+    name: Kanäle suchen
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Auf YouTube suchen
+        run: node scripts/kanaele-suchen.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SUCHBEGRIFFE: ${{ inputs.suchbegriffe }}
+
+      - name: Bericht aufheben
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kanalsuche
+          path: kanalsuche.md
+          if-no-files-found: ignore

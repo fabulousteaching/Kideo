@@ -59,6 +59,37 @@ export function youtube(schluessel, basis = "https://www.googleapis.com/youtube/
       return out;
     },
 
+    /** Kanalsuche: Kanal-IDs zu einem Suchbegriff, bevorzugt deutschsprachig. */
+    async kanaeleZuSuchbegriff(q, max = 25) {
+      const j = await hole("search", { part: "snippet", type: "channel", q, maxResults: String(max), regionCode: "DE", relevanceLanguage: "de" }, 100);
+      return (j.items || []).map(it => it.id && it.id.channelId).filter(Boolean);
+    },
+
+    /** Kanalsuche: ausführliche Angaben zu Kanälen (Land, Sprache, Beschreibung, Kinderkanal). */
+    async kanalInfos(ids) {
+      const out = [];
+      for (let i = 0; i < ids.length; i += 50) {
+        const j = await hole("channels", { part: "snippet,contentDetails,statistics,status", id: ids.slice(i, i + 50).join(","), maxResults: "50" });
+        for (const it of j.items || []) {
+          const sn = it.snippet || {}, st = it.statistics || {};
+          out.push({
+            id: it.id, titel: sn.title || "", handle: sn.customUrl || "", land: sn.country || "", sprache: sn.defaultLanguage || "",
+            beschreibung: String(sn.description || "").replace(/\s+/g, " ").trim(),
+            abos: Number(st.subscriberCount) || 0, videos: Number(st.videoCount) || 0,
+            fuerKinder: !!(it.status && it.status.madeForKids),
+            uploads: it.contentDetails && it.contentDetails.relatedPlaylists && it.contentDetails.relatedPlaylists.uploads || ""
+          });
+        }
+      }
+      return out;
+    },
+
+    /** Kanalsuche: Titel der neuesten Videos einer Upload-Liste. */
+    async neuesteTitel(playlist, n = 6) {
+      const j = await hole("playlistItems", { part: "snippet", playlistId: playlist, maxResults: String(n) });
+      return (j.items || []).map(it => it.snippet && it.snippet.title || "").filter(Boolean);
+    },
+
     /** Eine Seite der Upload-Liste eines Kanals (neueste zuerst). */
     async uploads(playlist, seite = "") {
       const params = { part: "contentDetails", playlistId: playlist, maxResults: "50" };
