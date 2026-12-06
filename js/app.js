@@ -9,7 +9,7 @@
   const STOP = new Set(window.KIDEO_STOP || []);
   const AGES = { "4-6": [4, 6], "7-9": [7, 9], "10-12": [10, 12] };
   const LANG = { en: "Englisch", fr: "Französisch", es: "Spanisch", it: "Italienisch", nl: "Niederländisch", pt: "Portugiesisch", pl: "Polnisch", tr: "Türkisch" };
-  const CHIP = ["#ff7aa8", "#41c47b", "#4aa8ff", "#ffa62b", "#a78bfa", "#22c7c9", "#ff6b5a", "#c6e35a"];
+  const CHIP = ["#3d6fb6", "#f4c15d", "#ef6f5a", "#4f9e84", "#8b7cc8", "#4fb3c4", "#f29e6b", "#a7c46a"];
   const PAGE = 24;
 
   const store = {

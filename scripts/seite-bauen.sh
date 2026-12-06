@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 rm -rf _seite
 mkdir -p _seite/data
 cp index.html styles.css .htaccess _seite/
-cp -R js vendor fonts _seite/
+cp -R js vendor fonts icons _seite/
 for f in data/bibliothek.json data/aussortiert.json; do
   if [ -f "$f" ]; then cp "$f" _seite/data/; fi
 done
