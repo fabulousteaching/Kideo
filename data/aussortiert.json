@@ -1,6 +1,311 @@
 {
- "stand": "2026-12-05T13:05:35.313Z",
+ "stand": "2026-12-06T10:19:20.923Z",
  "videos": [
+  {
+   "id": "ceytpzbozqs",
+   "titel": "Welche Berufe gibt es im Gefängnis? | Die Maus | WDR",
+   "kanal": "Die Maus",
+   "grund": "Das Video behandelt das Leben im Gefängnis, was für die Altersgruppe zu beängstigend und erwachsen ist.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "YuDcaWwNCsQ",
+   "titel": "Charlotte zeigt, wie sie ein Rad schlägt | Der Elefant | WDR",
+   "kanal": "Der Elefant",
+   "grund": "Das Video zeigt gefährliche Gegenstände und akrobatische Kunststücke ohne Sicherheitshinweise, was für Kinder riskant ist.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "0TgDmxLZrzY",
+   "titel": "Denis und Mike trainieren Ringen | Der Elefant | WDR",
+   "kanal": "Der Elefant",
+   "grund": "Das Video zeigt Ringen, das Kinder ohne Aufsicht nachahmen könnten und enthält keine Sicherheitshinweise.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "cZTSj2fAwj0",
+   "titel": "Wie läuft ein Kickbox-Training ab? | Der Elefant | WDR",
+   "kanal": "Der Elefant",
+   "grund": "Das Video zeigt Kickbox‑Training mit Schlägen und Tritten, was für Kinder gefährlich nachzumachen ist.",
+   "bedenken": [
+    "gewalt",
+    "gefaehrlich"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "QEDgfUlQLys",
+   "titel": "Wisch und Mop: Wandschrankspuk | Sesamstraße",
+   "kanal": "Sesamstraße",
+   "grund": "Das Video ist ein Gruselszenario ohne Lerninhalt und könnte ängstigen.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "MalZV32Icqo",
+   "titel": "Der Friedhof-Check | Reportage für Kinder | Checkerin Marina | BR",
+   "kanal": "Checker Welt",
+   "grund": "nicht geeignet, weil das Thema Friedhof und Beerdigung für Kinder zu beängstigend ist und erwachsene Themen behandelt.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "Dy9uAumKYJY",
+   "titel": "Sprung in die Tiefe | CHECK IN - Marinas Rätsel-Abenteuer | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video enthält Explosionen, Schlägereien und gefährliche Stunts ohne Sicherheits‑Hinweise und ist nicht kindgerecht.",
+   "bedenken": [
+    "gewalt"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "2dLIjJWactE",
+   "titel": "Meisterin der Hindernisse | CHECK IN - Marinas Rätsel-Abenteuer | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt riskante Parkour‑ und Stunt‑Übungen ohne klare Sicherheitshinweise, was Kinder zum gefährlichen Nachahmen anregen kann.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "Eoyw4qt3Y0U",
+   "titel": "Marina dreht durch | CHECK IN - Marinas Rätsel-Abenteuer | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt das Rhönradturnen, das ohne klare Sicherheitshinweise gefährlich nachgeahmt werden kann.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "PwI5BZp26VE",
+   "titel": "Der Tunnel-Check | Reportage für Kinder | Checkerin Marina",
+   "kanal": "Checker Welt",
+   "grund": "Die gezeigte Sprengung ist für Kinder zu gefährlich und kann Angst auslösen, weil das Drücken eines Sprengknopfes nachgeahmt werden könnte.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "m9npNzM-h7U",
+   "titel": "Ein unzerreißbares Seil aus Papier ?! | Chexperiment mit Checker Tobi | Die Entdeckershow",
+   "kanal": "Checker Welt",
+   "grund": "Das Experiment enthält gefährliche Stunts, bei denen ein Kind aus acht Metern Höhe fällt, was zum Nachahmen verleiten kann.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "MDP-3RpqELw",
+   "titel": "Luft-Brett-Karate?! | CheXperimewnt mit Checker Tobi | Die Entdeckershow",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt ein riskantes Experiment, bei dem ein Kind Holzlatten mit bloßen Händen zerbrechen soll, was gefährlich nachzumachen ist.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "01DeJ6ORIx0",
+   "titel": "Der Lawinen-Check | Reortage für Kinder | Checkerin Marina",
+   "kanal": "Checker Welt",
+   "grund": "Das Video behandelt Lawinen und Rettungshunde, was für jüngere Kinder zu beängstigend sein kann.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "EFs-wHYqpZQ",
+   "titel": "Checker Tobi und die Reise zu den fliegenden Flüssen | Out Takes | #3",
+   "kanal": "Checker Welt",
+   "grund": "Das Video ist ein Out‑Take‑Clip, der hauptsächlich für die Werbung des neuen Films dient und keinen Lerninhalt bietet.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "nOi1eftP_gc",
+   "titel": "Der Marmeladen-Brot-Stunt | CheXperiment mit Checker Tobi | Die Entdeckershow | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt nur einen Stunt ohne Lerninhalt und könnte Kinder zum gefährlichen Nachahmen anregen.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "AoumE-ayyFE",
+   "titel": "Ein Glas zersingen?! | CheXperiment mit Checker Tobi | Die Entdeckershow",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt ein Experiment, bei dem ein Glas durch Schall zerbricht, was für Kinder gefährlich nachzumachen ist.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "zuRzbOlyQe8",
+   "titel": "Der Stunt-Check | Reportage für Kinder | Checker Can in Action",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt gefährliche Stunts und Kampfaktionen, die Kinder nachahmen könnten, ohne Sicherheitshinweise.",
+   "bedenken": [
+    "gewalt",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "NVkdPMUN6rY",
+   "titel": "Klettern wie ein Affe?! | CheXperiment mit Checker Tobi | Die Entdeckershow",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt ein riskantes Kletterexperiment ohne klare Sicherheitshinweise, das Kinder zum Nachahmen verleiten könnte.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "aZ0Zx4kM8qM",
+   "titel": "Aus der Ferne Feuer löschen?! | CheXperiment mit Tobi | Die Entdeckershow",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt ein gefährliches experiment mit einer selbstgebauten zwille zum löschen von feuer, das kinder nachmachen könnten.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "j4MVZmBqpgI",
+   "titel": "Kinder suchen ihre Eltern nach dem Krieg - Kindersuchdienst | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt das Thema Zweiter Weltkrieg und die Trennung von Kindern, was für die Altersgruppe 4‑12 zu belastend und beängstigend ist.",
+   "bedenken": [
+    "angst",
+    "gewalt",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "UqCQsKxq4mY",
+   "titel": "Making a Fountain of Soda! | Summer Experiments | SciShow Kids",
+   "kanal": "SciShow Kids",
+   "grund": "Das Experiment mit Sodafont kann ohne klare Sicherheitshinweise gefährlich nachgemacht werden.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "ll8_wPmXtRE",
+   "titel": "Are Souls Real? | Science of Souls | Mystery of the Soul | Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt das Thema Seele und Tod, was für Kinder 4‑12 zu beängstigend und nicht sachlich ist.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen",
+    "falschinformation"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "nYsa91gisBI",
+   "titel": "What Are Zoonotic Viruses? | How Do Zoonotic Viruses Spread? | Animal to Human Diseases Explained",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt gefährliche Viren und schwere Krankheiten, was für Kinder 4‑12 beängstigend sein kann.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "6V4Fc7fIcYQ",
+   "titel": "What Causes a Cloudburst? | How does a Cloudburst Happen? | Natural Calamities | Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt das gefährliche Phänomen eines platzregens mit möglichen überschwemmungen und kann ängstigen, ohne Sicherheitshinweise.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "np2YI2G2pvI",
+   "titel": "Toughest Exam Ever | What is an Olympiad? | Ace Olympiad Exams with Oswaal Books | Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video enthält Werbung für ein Buch und einen Amazon-Link, wodurch es nicht den Kriterien für werbefreie Lerninhalte entspricht.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "UnGlyk23ELc",
+   "titel": "What is a Panic Attack? | What Causes Panic Attacks & How to Prevent them | The Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Thema Panikattacken kann für Kinder 4‑12 beängstigend und zu erwachsenen Themen gehören.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "M-_e_XGc2G8",
+   "titel": "The Fear of Clowns 🤡 Why Are Some People Afraid Of Clowns? | The Science Behind It | Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt die Angst vor Clowns und erwähnt Horror‑Elemente wie Stephen King, was für Kinder 4‑12 zu gruselig ist.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "Zom8kK5pVT8",
+   "titel": "How Bed Bugs Bite? | Bed Bugs How to Get Rid of Them | Deadliest Insects | The Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt das beängstigende Thema Bettwanzen, kann Angst auslösen und enthält Werbung für den Kanal, daher nicht geeignet.",
+   "bedenken": [
+    "angst",
+    "werbung"
+   ],
+   "am": "2026-12-06"
+  },
+  {
+   "id": "_TCHg2WojnI",
+   "titel": "How Does Spider Bite? | World's Deadliest Spiders | Most Venomous Spider | The Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Der Inhalt über sehr gefährliche Spinnen kann ängstigen und ist für die Altersgruppe nicht geeignet.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-06"
+  },
   {
    "id": "bjMYbJA0Ioo",
    "titel": "Experiment mit André - Kann man auf Wasser laufen? | Der Elefant | WDR",
