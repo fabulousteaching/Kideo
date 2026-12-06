@@ -25,6 +25,10 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
+        with:
+          # den neuesten Stand holen, nicht den vom Start des Laufs: ein Lauf, der hinter
+          # einem anderen gewartet hat, würde sonst dessen gespeicherte Bibliothek überschreiben wollen
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-node@v5
         with:
