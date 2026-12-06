@@ -80,6 +80,7 @@ Speichert die Aufgabe die Bibliothek nicht (Fehler 403 beim Schritt „Neue Bibl
 - Die KI prüft jede Nacht bis zu 400 Videos, die beliebtesten zuerst. Bei rund 2.000 Videos ist nach etwa einer Woche alles geprüft.
 - Kinder sehen nur Videos, die die KI schon geprüft hat, dazu die Startsammlung. So wächst die Auswahl jede Nacht.
 - Was die KI für ungeeignet hält, verschwindet aus der Bibliothek.
+- Jedes Video startet mit deutschen Untertiteln, wenn YouTube welche hat (von Hand geschrieben, automatisch erkannt oder bei Videos in anderen Sprachen automatisch übersetzt). Wer sie nicht möchte, tippt im Video auf „CC“ bzw. das Untertitel-Symbol.
 
 Im Bereich **Für Erwachsene** (oben rechts, mit einer Rechenaufgabe geschützt):
 
