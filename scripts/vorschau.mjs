@@ -10,8 +10,8 @@ import { fileURLToPath } from "node:url";
 const wurzel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const port = Number(process.env.PORT) || 8080;
 // Nur was auch auf den Webserver kommt, nie .env oder Skripte
-const erlaubt = /^\/(index\.html|styles\.css|js\/[\w.-]+\.js|vendor\/[\w.-]+\.js|fonts\/[\w.-]+\.woff2|data\/(bibliothek|aussortiert)\.json)$/;
-const typen = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8", ".woff2": "font/woff2" };
+const erlaubt = /^\/(index\.html|styles\.css|js\/[\w.-]+\.js|vendor\/[\w.-]+\.js|fonts\/[\w.-]+\.woff2|icons\/[\w.-]+\.(png|svg)|data\/(bibliothek|aussortiert)\.json)$/;
+const typen = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8", ".woff2": "font/woff2", ".png": "image/png", ".svg": "image/svg+xml" };
 
 http.createServer(async (req, res) => {
   let pfad = decodeURIComponent(new URL(req.url, "http://x").pathname);
