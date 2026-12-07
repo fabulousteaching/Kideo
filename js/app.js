@@ -10,7 +10,7 @@
   const AGES = { "4-6": [4, 6], "7-9": [7, 9], "10-12": [10, 12] };
   const LANG = { en: "Englisch", fr: "Französisch", es: "Spanisch", it: "Italienisch", nl: "Niederländisch", pt: "Portugiesisch", pl: "Polnisch", tr: "Türkisch" };
   const CHIP = ["#3d6fb6", "#f4c15d", "#ef6f5a", "#4f9e84", "#8b7cc8", "#4fb3c4", "#f29e6b", "#a7c46a"];
-  const PAGE = 24;
+  const PAGE = 24, SHELF_ROW = 16, SHELF_PAGE = 48;
 
   const store = {
     get(k, d) { try { const v = localStorage.getItem("kideo." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
@@ -59,7 +59,11 @@
     shown: [],
     limit: PAGE,
     lib: isHttp ? "laedt" : "aus",
-    adultOk: false
+    adultOk: false,
+    view: "suche",
+    shelf: "",
+    shelfLimit: SHELF_PAGE,
+    libSort: store.get("libSort", "thema") === "kanal" ? "kanal" : "thema"
   };
 
   function loadLibrary() {
@@ -104,8 +108,10 @@
     qrLayer: $("#qr-layer"), qrBig: $("#qr-big"), qrTitle: $("#qr-title"),
     adLayer: $("#adult-layer"), gate: $("#gate"), gateQ: $("#gate-q"), gateA: $("#gate-answer"), gateErr: $("#gate-err"),
     settings: $("#settings"), kiOnly: $("#ki-only"), tonOnly: $("#ton-only"), maxlen: $("#maxlen"), saved: $("#saved"),
-    libBox: $("#lib-box"), ausBox: $("#aus-box"), ausList: $("#aus-list"), ausNote: $("#aus-note")
+    libBox: $("#lib-box"), ausBox: $("#aus-box"), ausList: $("#aus-list"), ausNote: $("#aus-note"),
+    heroTitle: $("#hero-title"), libLead: $("#lib-lead"), shelfNav: $("#shelf-nav"), shelves: $("#shelves"), main: $("#main")
   };
+  const HERO_TITLE = el.heroTitle.textContent;
 
   /* ---------- QR-Codes ---------- */
   const qrCache = new Map();
@@ -255,6 +261,10 @@
       `<button type="button" class="topic" style="--c:${CHIP[i % CHIP.length]}" data-topic="${esc(term)}" data-label="${esc(label)}" aria-pressed="${norm(active) === norm(term) || norm(active) === norm(label)}">${esc(label)}</button>`).join("");
   }
   function render(more) {
+    if (state.view === "bib") renderShelves();
+    else renderSearch(more);
+  }
+  function renderSearch(more) {
     const list = visible(state.pool);
     const from = more ? state.shown.length : 0;
     state.list = list;
@@ -313,6 +323,176 @@
     render(true);
     const first = $$(".card", el.grid)[from];
     if (first) $("h3 button", first).focus();
+  });
+
+  /* ---------- Bibliothek: alle Videos in Regalen ---------- */
+  // Jedes Video kommt in das Regal, zu dem die meisten Stichwörter passen (siehe KIDEO_SHELVES in catalog.js).
+  const SHELVES = (window.KIDEO_SHELVES || []).map(([id, name, color, keys, kanal]) => ({ id, name, color, kanal: kanal || {}, keys: String(keys || "") }));
+  const MORE_SHELF = { id: "mehr", name: "Noch mehr entdecken", color: "#9aa3b5" };
+  const shelfKeys = (() => {
+    const exact = new Map(), start = new Map(), inside = [];
+    SHELVES.forEach((sh, si) => {
+      for (let k of sh.keys.split(/\s+/)) {
+        if (!k) continue;
+        let min = 2;                                   // zählt auch in der Beschreibung
+        if (k.endsWith("!")) { k = k.slice(0, -1); min = 3.5; }  // nur im Titel und in den Suchwörtern
+        if (k.startsWith("*")) inside.push([k.slice(1), si, k, min]);
+        else if (k.endsWith("*")) {
+          const st = k.slice(0, -1), b = st.slice(0, 3);
+          if (!start.has(b)) start.set(b, []);
+          start.get(b).push([st, si, k, min]);
+        } else {
+          if (!exact.has(k)) exact.set(k, []);
+          exact.get(k).push([k, si, k, min]);
+        }
+      }
+    });
+    return { exact, start, inside };
+  })();
+  function shelfOf(v) {
+    if (v.shelf) return v.shelf;
+    const score = SHELVES.map(sh => Number(sh.kanal[v.ch]) || 0);
+    const seen = new Map();
+    for (let i = 0; i < v.words.length; i++) {
+      const h = v.words[i], wt = v.weights[i];
+      if (wt < 2) continue;                            // Wörter, die nur im Kanalnamen stehen, zählen nicht
+      const hits = (shelfKeys.exact.get(h) || []).slice();
+      for (const k of shelfKeys.start.get(h.slice(0, 3)) || []) if (h.startsWith(k[0])) hits.push(k);
+      for (const k of shelfKeys.inside) if (h.length > k[0].length && h.includes(k[0])) hits.push(k);
+      for (const [, si, key, min] of hits) {
+        if (wt < min) continue;
+        const id = si + key, old = seen.get(id) || 0;
+        if (wt > old) { score[si] += wt - old; seen.set(id, wt); }
+      }
+    }
+    let best = -1, top = 0;
+    score.forEach((x, i) => { if (x > top) { top = x; best = i; } });
+    return (v.shelf = top >= 2 ? SHELVES[best].id : MORE_SHELF.id);
+  }
+  const channelName = v => String(v.ch || "").replace(/\s*\([^)]*\)\s*$/, "") || "Videolino-Auswahl";
+  const slug = s => norm(s).replace(/[\s-]+/g, "-") || "ohne";
+  function shelfGroups(mode) {
+    const list = visible(ALL).sort((a, b) => a.rank - b.rank);   // von Hand ausgesuchte zuerst, dann die meistgesehenen
+    const groups = new Map();
+    if (mode === "kanal") {
+      for (const v of list) {
+        const name = channelName(v), id = "kanal-" + slug(name);
+        if (!groups.has(id)) groups.set(id, { id, name, videos: [] });
+        groups.get(id).videos.push(v);
+      }
+      const out = [...groups.values()].sort((a, b) => b.videos.length - a.videos.length || a.name.localeCompare(b.name, "de"));
+      out.forEach((g, i) => { g.color = CHIP[i % CHIP.length]; });
+      return out;
+    }
+    for (const sh of SHELVES.concat(MORE_SHELF)) groups.set(sh.id, { id: sh.id, name: sh.name, color: sh.color, videos: [] });
+    for (const v of list) groups.get(shelfOf(v)).videos.push(v);
+    // Fast leere Regale wandern zu „Noch mehr entdecken“
+    const more = groups.get(MORE_SHELF.id);
+    for (const g of groups.values()) if (g !== more && g.videos.length < 3) { more.videos.push(...g.videos); g.videos = []; }
+    more.videos.sort((a, b) => a.rank - b.rank);
+    return [...groups.values()].filter(g => g.videos.length);
+  }
+  function miniHTML(v) {
+    const lang = isForeign(v) ? `<span class="mini-lang">${esc(langName(v.lang))}</span>` : "";
+    return `<button type="button" class="mini" data-vid="${esc(v.id)}">
+      <span class="mini-thumb"><img src="${esc(thumb(v))}" alt="" loading="lazy"><span class="dur">${esc(v.dur)}</span>${lang}</span>
+      <span class="mini-title">${esc(v.title)}</span>
+      <span class="mini-meta">${esc(channelName(v))}</span>
+    </button>`;
+  }
+  const countText = n => (n === 1 ? "1 Video" : `${n} Videos`);
+  function renderShelves() {
+    const mode = state.shelf ? (state.shelf.startsWith("kanal-") ? "kanal" : "thema") : state.libSort;
+    for (const b of $$(".sort button")) b.setAttribute("aria-checked", String(b.dataset.sort === mode));
+    if (state.lib === "laedt") {
+      el.libLead.textContent = "Ich hole die Videos …";
+      el.shelfNav.innerHTML = "";
+      el.shelves.innerHTML = `<div class="loading"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span>Die Bibliothek lädt …</span></div>`;
+      return;
+    }
+    const groups = shelfGroups(mode);
+    const total = groups.reduce((n, g) => n + g.videos.length, 0);
+    const where = mode === "kanal" ? `von ${groups.length} Kanälen` : `in ${groups.length} Regalen`;
+    el.libLead.textContent = total ? `${countText(total)} ${where}. Wisch durch ein Regal oder tippe auf „Alle ansehen“.` : "";
+    el.shelfNav.innerHTML = groups.map(g =>
+      `<a class="topic" href="#bibliothek/${esc(g.id)}" style="--c:${esc(g.color)}"${g.id === state.shelf ? ' aria-current="page"' : ""}>${esc(g.name)}<span class="n">${g.videos.length}</span></a>`).join("");
+    if (!total) {
+      el.shelves.innerHTML = `<div class="empty"><p>Für dein Alter ist hier gerade nichts.${state.foreign ? "" : " Vielleicht mit Videos in anderen Sprachen?"}</p></div>`;
+      return;
+    }
+    if (state.shelf) {
+      const g = groups.find(x => x.id === state.shelf);
+      if (!g) {
+        el.shelves.innerHTML = `<div class="shelf-top"><a class="ghost back" href="#bibliothek">← Alle Regale</a></div>
+          <div class="empty"><p>In diesem Regal ist für dein Alter gerade nichts.</p></div>`;
+        return;
+      }
+      const shown = g.videos.slice(0, state.shelfLimit), rest = g.videos.length - shown.length;
+      el.shelves.innerHTML = `<div class="shelf-top" style="--c:${esc(g.color)}">
+          <a class="ghost back" href="#bibliothek">← Alle Regale</a>
+          <h2 id="shelf-title" tabindex="-1"><span class="shelf-tag">${esc(g.name)}</span></h2>
+          <span class="shelf-count">${countText(g.videos.length)}</span>
+        </div>
+        <div class="mini-grid">${shown.map(miniHTML).join("")}</div>
+        ${rest > 0 ? `<div class="more-row"><button type="button" class="ghost more" id="shelf-more">Mehr Videos zeigen (noch ${rest})</button></div>` : ""}`;
+      return;
+    }
+    el.shelves.innerHTML = groups.map(g => {
+      const row = g.videos.slice(0, SHELF_ROW).map(miniHTML).join("");
+      const all = g.videos.length > SHELF_ROW ? `<a class="mini mini-all" href="#bibliothek/${esc(g.id)}">Alle ${g.videos.length} ansehen</a>` : "";
+      return `<section class="shelf" id="regal-${esc(g.id)}" style="--c:${esc(g.color)}" aria-labelledby="regal-${esc(g.id)}-h">
+        <div class="shelf-head">
+          <h2 id="regal-${esc(g.id)}-h"><a class="shelf-tag" href="#bibliothek/${esc(g.id)}">${esc(g.name)}</a></h2>
+          <a class="shelf-all" href="#bibliothek/${esc(g.id)}">${g.videos.length === 1 ? "Ansehen" : `Alle ${g.videos.length} ansehen`}<span class="sr"> im Regal ${esc(g.name)}</span> →</a>
+        </div>
+        <div class="shelf-row">${row}${all}</div>
+        <div class="shelf-board" aria-hidden="true"></div>
+      </section>`;
+    }).join("");
+  }
+  // Ansicht aus der Adresse: #bibliothek, #bibliothek/<Regal> oder die Suche
+  function route() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    const m = /^bibliothek(?:\/([\w-]+))?$/.exec(h);
+    const before = state.shelf;
+    state.view = m ? "bib" : "suche";
+    state.shelf = m && m[1] ? m[1] : "";
+    state.shelfLimit = SHELF_PAGE;
+    document.body.classList.toggle("lib", state.view === "bib");
+    if (state.view === "bib") { $("#tab-suche").removeAttribute("aria-current"); $("#tab-bib").setAttribute("aria-current", "page"); }
+    else { $("#tab-bib").removeAttribute("aria-current"); $("#tab-suche").setAttribute("aria-current", "page"); }
+    el.heroTitle.textContent = state.view === "bib" ? "Die Videolino-Bibliothek" : HERO_TITLE;
+    document.title = state.view === "bib" ? "Bibliothek – Videolino" : "Videolino";
+    render();
+    if (state.view !== "bib") return;
+    if (state.shelf) {
+      window.scrollTo({ top: Math.max(0, el.main.offsetTop - 8) });
+      const t = $("#shelf-title");
+      if (t) t.focus({ preventScroll: true });
+    } else if (before) {
+      const sec = document.getElementById("regal-" + before);
+      if (sec) { sec.scrollIntoView({ block: "start" }); const a = $(".shelf-tag", sec); if (a) a.focus({ preventScroll: true }); }
+    }
+  }
+  window.addEventListener("hashchange", route);
+  el.shelves.addEventListener("click", e => {
+    const b = e.target.closest("[data-vid]");
+    if (b) { const v = byId.get(b.dataset.vid); if (v) openPlayer(v); return; }
+    if (e.target.closest("#shelf-more")) {
+      const from = state.shelfLimit;
+      state.shelfLimit += SHELF_PAGE;
+      renderShelves();
+      const first = $$(".mini", el.shelves)[from];
+      if (first) first.focus();
+    }
+  });
+  $(".sort").addEventListener("click", e => {
+    const b = e.target.closest("[data-sort]");
+    if (!b) return;
+    state.libSort = b.dataset.sort;
+    store.set("libSort", state.libSort);
+    if (state.shelf) location.hash = "#bibliothek";
+    else renderShelves();
   });
 
   /* ---------- Fenster öffnen und schließen ---------- */
@@ -622,6 +802,7 @@
     const lang = /^[a-z]{2}$/.test(params.get("l") || "") ? params.get("l") : "de";
     openPlayer(byId.get(vid) || { id: vid, title: (params.get("t") || "Dein Video").slice(0, 90), text: "", ch: "", dur: "", lang, age: null, ki: 0 });
   } else {
+    route();
     const q = params.get("q") || "";
     let started = false;
     const go = () => { if (!started) { started = true; runSearch(q); } };

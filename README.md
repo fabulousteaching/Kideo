@@ -80,6 +80,7 @@ Speichert die Aufgabe die Bibliothek nicht (Fehler 403 beim Schritt „Neue Bibl
 - Die KI prüft jede Nacht bis zu 400 Videos, die beliebtesten zuerst. Bei rund 2.000 Videos ist nach etwa einer Woche alles geprüft.
 - Kinder sehen nur Videos, die die KI schon geprüft hat, dazu die Startsammlung. So wächst die Auswahl jede Nacht.
 - Was die KI für ungeeignet hält, verschwindet aus der Bibliothek.
+- Oben gibt es zwei Ansichten: **Suchen** und **Bibliothek**. Die Bibliothek zeigt alle Videos, die für das gewählte Alter passen, auf Regalen nach Themen (Tiere, Weltall, Mein Körper …) oder nach Kanälen. Jedes Regal ist eine Reihe zum Wischen, „Alle ansehen“ zeigt das ganze Regal. Direkt aufrufen: `…/#bibliothek`.
 - Jedes Video startet mit deutschen Untertiteln, wenn YouTube welche hat (von Hand geschrieben, automatisch erkannt oder bei Videos in anderen Sprachen automatisch übersetzt). Wer sie nicht möchte, tippt im Video auf „CC“ bzw. das Untertitel-Symbol.
 
 Im Bereich **Für Erwachsene** (oben rechts, mit einer Rechenaufgabe geschützt):
@@ -112,6 +113,10 @@ Wird ein Kanal aus der Liste entfernt, verschwinden seine Videos beim nächsten 
 ### Neue Kanäle finden
 
 Unter **Actions** → **Kanäle suchen** → **Run workflow** sucht Videolino auf YouTube nach weiteren deutschsprachigen Kinderkanälen. Es ändert nichts, sondern schreibt einen Bericht: pro Kanal Land, Abonnenten, Anzahl Videos, Beschreibung und die neuesten Titel, dazu die Kanal-ID. Eigene Suchbegriffe kann man beim Starten eintragen. Passende Kanäle trägt man dann mit ihrer `id` in `kanaele.json` ein. Eine Suche kostet 100 Einheiten des YouTube-Tageskontingents pro Suchbegriff (die Standardliste etwa 1700 von 10.000).
+
+### Regale der Bibliothek ändern
+
+Welches Video in welches Regal kommt, entscheiden Stichwörter in `js/catalog.js` (`KIDEO_SHELVES`). Jedes Video landet in dem Regal, zu dem die meisten Stichwörter aus Titel, Suchwörtern und Beschreibung passen. Was nirgends passt, steht unter „Noch mehr entdecken“. Die Stichwörter stehen ohne Umlaute (ä = ae). `wort*` passt auf den Wortanfang, `*wort` irgendwo im Wort (für Wörter wie „Schnappschildkröte“), `wort!` zählt nur im Titel und in den Suchwörtern. Einzelne Kanäle können ein Regal bevorzugen, z. B. `{ "logo!": 3 }` bei „Nachrichten und Politik“.
 
 ## Optionale Einstellungen
 
@@ -183,7 +188,7 @@ Zeigt die Website im Bereich für Erwachsene „seit … Tagen nicht erneuert“
 | Datei | Wofür |
 |---|---|
 | `index.html`, `styles.css`, `js/app.js` | die Webseite |
-| `js/catalog.js` | Startsammlung (58 Videos), Themen-Knöpfe, Suchwörter, Sperrwörter |
+| `js/catalog.js` | Startsammlung (58 Videos), Themen-Knöpfe, Suchwörter, Sperrwörter, Regale der Bibliothek |
 | `bibliothek/kanaele.json` | die Kinderkanäle (zum Ändern) |
 | `bibliothek/stand.json` | Gedächtnis der nächtlichen Aufgabe (nicht von Hand ändern) |
 | `data/bibliothek.json` | die fertige Bibliothek für die Webseite |

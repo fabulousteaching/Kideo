@@ -28,8 +28,19 @@
   </div>
 
   <div class="wrap hero">
-    <h1>Was möchtest du heute entdecken?</h1>
-    <form class="search" id="search-form" role="search">
+    <nav class="views" aria-label="Ansicht">
+      <a class="view-tab" id="tab-suche" href="#suchen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Suchen
+      </a>
+      <a class="view-tab" id="tab-bib" href="#bibliothek">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="3" y="7" width="4" height="11" rx="1"/><rect x="8.5" y="3.5" width="6" height="14.5" rx="1.5"/><rect x="16.5" y="7.5" width="3.5" height="10.5" rx="1" transform="rotate(14 16.5 18)"/><rect x="1.5" y="18.5" width="21" height="2.6" rx="1.3"/></svg>
+        Bibliothek
+      </a>
+    </nav>
+    <h1 id="hero-title">Was möchtest du heute entdecken?</h1>
+    <p class="lib-lead only-lib" id="lib-lead"></p>
+    <form class="search only-search" id="search-form" role="search">
       <label class="sr" for="q">Suchwort</label>
       <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Zum Beispiel: Vulkan, Dinos, Mond …">
       <button type="submit" class="search-go">
@@ -51,26 +62,33 @@
         <span class="knob" aria-hidden="true"></span>
         <span>Auch Videos in anderen Sprachen, mit deutschen Untertiteln</span>
       </label>
+      <div class="sort only-lib" role="radiogroup" aria-labelledby="sort-label">
+        <span id="sort-label" class="ctl-label">Regale nach</span>
+        <button type="button" role="radio" data-sort="thema">Themen</button>
+        <button type="button" role="radio" data-sort="kanal">Kanälen</button>
+      </div>
     </div>
 
-    <nav class="topics" id="topics" aria-label="Themen"></nav>
+    <nav class="topics only-search" id="topics" aria-label="Themen"></nav>
+    <nav class="topics only-lib" id="shelf-nav" aria-label="Regale"></nav>
   </div>
   <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v22c-120 26-240 38-360 30S840 18 720 22 480 58 360 56 120 30 0 26Z" fill="var(--band)"/></svg>
 </header>
 
 <main class="wrap" id="main">
   <div class="notice" id="notice" hidden></div>
-  <div class="res-head">
+  <div class="res-head only-search">
     <h2 id="res-title">Heute für dich ausgesucht</h2>
     <p id="res-note" class="res-note"></p>
   </div>
-  <div class="loading" id="loading" hidden>
+  <div class="loading only-search" id="loading" hidden>
     <span class="dot"></span><span class="dot"></span><span class="dot"></span>
     <span id="loading-text">Ich suche passende Videos …</span>
   </div>
-  <section class="grid" id="grid" aria-live="polite"></section>
-  <div class="more-row"><button type="button" class="ghost more" id="more" hidden>Mehr Videos zeigen</button></div>
-  <div class="empty" id="empty" hidden></div>
+  <section class="grid only-search" id="grid" aria-live="polite"></section>
+  <div class="more-row only-search"><button type="button" class="ghost more" id="more" hidden>Mehr Videos zeigen</button></div>
+  <div class="empty only-search" id="empty" hidden></div>
+  <div class="shelves only-lib" id="shelves"></div>
 </main>
 
 <footer class="foot">
