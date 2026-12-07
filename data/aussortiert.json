@@ -1,6 +1,285 @@
 {
- "stand": "2026-12-06T10:46:36.266Z",
+ "stand": "2026-12-07T11:29:24.859Z",
  "videos": [
+  {
+   "id": "7-ntUlZz-to",
+   "titel": "Halloween feiern in der Kita - Kürbis aushöhlen & Halloween-Party (lang) | Der Elefant | WDR",
+   "kanal": "Der Elefant",
+   "grund": "Das Video zeigt das Schneiden von Kürbissen mit einem scharfen Messer ohne Sicherheitshinweise, was gefährlich sein kann.",
+   "bedenken": [
+    "gefaehrlich",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "uBllL2qWGCU",
+   "titel": "Ernie & Bert erklären das Instrument Cello | Musik | Sesamstraße",
+   "kanal": "Sesamstraße",
+   "grund": "Das Video vermittelt falsche Informationen, indem das Cello fälschlich als Rennwagen dargestellt wird, und bietet keinen echten Lerninhalt.",
+   "bedenken": [
+    "falschinformation",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "bDLQAZsclxk",
+   "titel": "Wie baut man einen Roboter? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Der Inhalt zeigt gefährliche Experimente mit einem Akku ohne Sicherheitshinweise.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "7Gd-KyIaAx8",
+   "titel": "Welches Essen kommt aus den USA? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video enthält keine klaren Lerninhalte, fördert gefährliche Nachahmung und wirkt werblich.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "gefaehrlich",
+    "werbung"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "cawGuTz4kOM",
+   "titel": "Hinter den Kulissen · Mexikos Regenwald (3/5) | Checker Tobi 3 - Die heimliche Herrscherin der Erde",
+   "kanal": "Checker Welt",
+   "grund": "Das Video bietet keinen klaren Lerninhalt und enthält Werbung für den Kanal.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "werbung"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "4RmD9ucF6bM",
+   "titel": "Schreckgespenst im Gruselhaus | CHECK IN - Marinas Rätsel-Abenteuer | BR",
+   "kanal": "Checker Welt",
+   "grund": "Der Inhalt ist gruselig und kann Angst auslösen, zudem fehlt ein klarer Lernaspekt.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "oRiJPv-xJrg",
+   "titel": "Deadliest and Most Painful Stings in the World | Scorpion, Bee, Jellyfish & More | Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt gefährliche und schmerzhafte Stiche, was für Kinder 4‑12 zu beängstigend ist.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "uC2doFdBf5w",
+   "titel": "Scariest Living Creatures in The World | Bloodsucker Organisms | Sanguivorous Organisms | Dr. Binocs",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video zeigt bluttrinkende Tiere in einer gruseligen Weise, kann ängstigen und ist nur auf Englisch, daher nicht geeignet für die Zielgruppe.",
+   "bedenken": [
+    "angst",
+    "sprache"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "4YNhLdxn8E8",
+   "titel": "Greek Mythology: Heracles | Learn all about this famous and strong demigod",
+   "kanal": "Learn Bright",
+   "grund": "Das Video enthält Gewalt, da die Geschichte von Herakles das Abschneiden von Köpfen der Hydra beschreibt.",
+   "bedenken": [
+    "gewalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "sb28CSSgVlM",
+   "titel": "Ein Tag in der Tierklinik | Information für Kinder | Anna und die Haustiere | Spezial",
+   "kanal": "Wilde Tierwelt",
+   "grund": "Das Video zeigt eine OP an einem Kälbchen, was für jüngere Kinder zu verstörend sein kann.",
+   "bedenken": [
+    "gewalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "4GmsEhNUULM",
+   "titel": "Das Lachen der Hyäne | Reportage für Kinder | Paula und die wilden Tiere",
+   "kanal": "Wilde Tierwelt",
+   "grund": "Das Video beschreibt das laute Lachen einer Hyäne und betont ihr starkes Kiefer, was für Kinder beängstigend und gewaltbezogen sein kann.",
+   "bedenken": [
+    "gewalt",
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "IFhCvRvI_4Y",
+   "titel": "Auf den Spuren der Dinosaurier | Reportage für Kinder | Anna und die wilden Tiere",
+   "kanal": "Wilde Tierwelt",
+   "grund": "Das Video enthält falsche Informationen, dass Dinosaurier nicht ausgestorben seien.",
+   "bedenken": [
+    "falschinformation"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "Tc-a2kTA9AE",
+   "titel": "So entschärft die Polizei bedrohliche Situationen | PUR+",
+   "kanal": "PUR+",
+   "grund": "Das Video zeigt Polizeieinsätze mit Waffen und bedrohlichen Situationen, was für Kinder zu gewalt- und angstfördernd ist.",
+   "bedenken": [
+    "gewalt",
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "Xx2eDVIC8m0",
+   "titel": "Schwerer Schlag bei den Mähnenwölfen❤️🕊️ #wolf",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video berichtet über das Leiden eines Wolfes, was für Kinder zu beängstigend und traurig ist.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "_iwnhSMBIvI",
+   "titel": "Luxusschiff in Seenot🌊 | Terra X Nature",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video zeigt ein Schiff in Gefahr und Rettungsaktionen, was für jüngere Kinder zu beängstigend sein kann.",
+   "bedenken": [
+    "angst",
+    "gefaehrlich"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "JfEpfaveR2I",
+   "titel": "Das Drama der Superyacht “Bayesian” | Terra X Nature",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video zeigt ein Schiffsunglück mit Todesfällen und ist für Kinder zu verstörend und nicht kindgerecht.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "3LPjTMltKSQ",
+   "titel": "Wenn Jugendliche ins Gefängnis müssen | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video behandelt Gewalt, Kriminalität und das Leben im Jugendgefängnis, was für Kinder 4‑12 nicht geeignet ist.",
+   "bedenken": [
+    "gewalt",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "23TjqaGraNo",
+   "titel": "Wie rettet man sich aus einem sinkenden Auto? | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video behandelt ein sehr beängstigendes Szenario eines sinkenden Autos, das für Kinder 4‑12 zu erschreckend ist.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "Gv6eCPTXKZk",
+   "titel": "Überlebenstraining: 24 Stunden in der Wüste ohne Wasser | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video behandelt gefährliche Überlebenstechniken in der Wüste, die für Kinder ungeeignet sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "S2hl-hWAFCY",
+   "titel": "Was unsere Kanalisation verstopft | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video verwendet vulgäre Ausdrücke und beschreibt eklige Inhalte, die für Kinder nicht geeignet sind.",
+   "bedenken": [
+    "sprache"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "7q_dWpfHAhQ",
+   "titel": "Wenn jede Minute bei der Lawinenrettung zählt | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Der Inhalt behandelt gefährliche Lawinen und Rettungssituationen, die für Kinder 4‑12 beängstigend sein können.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "cyCPl2weDB4",
+   "titel": "So gefährlich sind illegale Böller| Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video zeigt gefährliche Feuerwerks‑Experimente, die für Kinder ungeeignet und nachahmungsgefährlich sind.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "ONhyADW1vjw",
+   "titel": "Warum Jungen früher für den Gesang kastriert wurden | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Nicht geeignet, weil das Thema Kastration von Jungen zu verstörend und für Kinder ungeeignet ist.",
+   "bedenken": [
+    "gewalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "HTZZ3aZtAkI",
+   "titel": "So töten Schlangen ihre Beute | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video zeigt detailliert, wie Schlangen ihre Beute töten, was für Kinder zu gewaltvoll und beängstigend ist.",
+   "bedenken": [
+    "gewalt",
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "o5-JT4-67Zk",
+   "titel": "Wie man eine Bombe entschärft | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Thema Bombenentschärfung ist gefährlich und kann Angst auslösen; es ist nicht kindgerecht.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
+  {
+   "id": "Iq-XX3AQqAM",
+   "titel": "Wie gefährlich Haie für den Menschen sind | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video behandelt die Gefahr von Haien mit erschreckenden Formulierungen und zeigt riskante Aktionen, die für Kinder ungeeignet sind.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-07"
+  },
   {
    "id": "ceytpzbozqs",
    "titel": "Welche Berufe gibt es im Gefängnis? | Die Maus | WDR",
