@@ -1,6 +1,235 @@
 {
- "stand": "2026-12-07T11:29:24.859Z",
+ "stand": "2026-12-08T13:10:03.310Z",
  "videos": [
+  {
+   "id": "37K2AQZZueM",
+   "titel": "Moritz und die Maschinen: Radlader - Schotter transportieren im Steinbruch | Der Elefant | WDR",
+   "kanal": "Der Elefant",
+   "grund": "Das Video zeigt ein Kind, das einen großen Radlader im Steinbruch bedient, was für Kinder gefährlich nachzuahmen ist.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "zxWa4fbevwg",
+   "titel": "Ausflug mit dem Fahrrad zum BMX-Trail im Wald | Der Elefant | WDR",
+   "kanal": "Der Elefant",
+   "grund": "Das Video zeigt nur ein Freizeitspiel ohne Lerninhalt und könnte gefährlich nachgeahmt werden.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "aBpImGAXsSQ",
+   "titel": "Warum braucht man Geld, um Sachen zu kaufen? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video wirbt für die TOGGO‑App, sodass Werbung im Mittelpunkt steht, was für den schulischen Einsatz nicht zulässig ist.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "v57MTdC0iqs",
+   "titel": "Der Medikamente-Check | Reportage für Kinder | Checker Tobi | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video erklärt Medikamente, enthält aber das Herstellen von Zäpfchen, was für Kinder gefährlich nachzumachen ist.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "o126mdySBco",
+   "titel": "Rettung aus der Dunkelheit | CHECK IN - Marinas Rätsel-Abenteuer | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt eine gefährliche Rettungsszene in einer dunklen Höhle mit Verletzungsdarstellung, was für Kinder zu beängstigend und nachahmungsgefährlich ist.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "13XU37IEzqM",
+   "titel": "Geisterhafte Netze | CHECK IN - Marinas Rätsel-Abenteuer | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video enthält gruselige Elemente wie ein Geisternetz und das Abtauchen in eiskaltes Wasser, was für Kinder beängstigend sein kann.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "eJyxyZiM2DI",
+   "titel": "Explosion im Wald | CHECK IN - Marinas Rätsel-Abenteuer | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt eine Baumsprengung und das Zerteilen eines Baumes mit einer Axt, was gefährlich und verstörend sein kann.",
+   "bedenken": [
+    "gewalt",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "IvI_8lSWuKM",
+   "titel": "Der Schrott-Check | Information für Kinder | Checkerin Marina",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt das Zerkleinern eines Autos, was gefährlich nachgeahmt werden kann, ohne Sicherheitshinweise.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "Drd8yMeeqx8",
+   "titel": "Ein Ei als Schiffsmotor?! | CheXperiment mit Checker Tobi | Die Entdeckershow",
+   "kanal": "Checker Welt",
+   "grund": "Das Experiment verwendet Feuer und Dampf, was für Kinder gefährlich sein kann, wenn es nachgeahmt wird.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "2WkKCKX8Mus",
+   "titel": "Checker Tobi Kinofilm | Musikvideo: Deine Freunde · \"Stück für Stück\"",
+   "kanal": "Checker Welt",
+   "grund": "Das Video ist ein reines Musikvideo ohne Lerninhalt und dient nur der Unterhaltung.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "werbung"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "QC_sX6xDbFs",
+   "titel": "Checker Tobi und die Reise zu den fliegenden Flüssen | Kinofilm | Out Takes | #6",
+   "kanal": "Checker Welt",
+   "grund": "Das Video ist ein Werbe‑Outtake für einen Kinofilm und enthält keine eigenständigen Lerninhalte.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "5crd8pmsVvY",
+   "titel": "Checker Tobi und die Reise zu den fliegenden Flüssen | Making OF | #1",
+   "kanal": "Checker Welt",
+   "grund": "Das Video dient hauptsächlich der Werbung für den Kinofilm und bietet keinen klaren Lerninhalt für Kinder.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "d8zntizBbBA",
+   "titel": "WAS IST WAS Ritter und Burgen: Wie lebten die Ritter im Mittelalter?",
+   "kanal": "WAS IST WAS",
+   "grund": "Das Video enthält Werbung für den DVD‑Kauf und stellt das Produkt in den Vordergrund, daher nicht geeignet.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "Xh7qyp0PgWM",
+   "titel": "Make Candy Glass Hearts! | A Valentine's Day Activity! | The Science of Cooking! | SciShow Kids",
+   "kanal": "SciShow Kids",
+   "grund": "Das Video zeigt ein heißes Zuckerglas‑Experiment, das für Kinder gefährlich nachzumachen ist und enthält Werbung für Patreon.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "ctC1B7szJNA",
+   "titel": "Our Favorites | Compilation",
+   "kanal": "SciShow Kids",
+   "grund": "Das Video ist nur ein Zusammenschnitt ohne eigenen Lerninhalt und erfüllt daher nicht die Kriterien für geeignete Schulvideos.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "jTwY4oNSmuA",
+   "titel": "Dangerous Bite | What if a Bullet Ant Bites you? | Bullet Ant Facts | Deadliest Insects | Dr. Binocs",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video beschreibt sehr anschaulich den extrem schmerzhaften Stich einer Bullet‑Ant, was für Kinder 4‑12 zu beängstigend ist.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "s__sgOHWNIA",
+   "titel": "The End Is Only The Beginning: Crash Course Kids #48.2",
+   "kanal": "Crash Course Kids",
+   "grund": "Das Video enthält nur einen Rückblick ohne neuen Lerninhalt, daher nicht geeignet.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "Uw7NFTbTrr8",
+   "titel": "Kaninchen | Information für Kinder | Nina und die Haustiere",
+   "kanal": "Wilde Tierwelt",
+   "grund": "Das Video zeigt Impfungen und eine Zahn‑OP an Kaninchen, was für Kinder 4‑12 beängstigend und nachahmenswert sein kann.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "Il9sHx8K2t0",
+   "titel": "Kuscheln mit dem Stachelschwein | Paul und die wilden Tiere",
+   "kanal": "Wilde Tierwelt",
+   "grund": "Das Video ermutigt zum Kuscheln mit einem Stachelschwein, was gefährlich sein kann und keine Sicherheitshinweise gibt.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "uqomYhAafqs",
+   "titel": "Squishies: Süße Spielzeuge oder gefährlicher Trend? | logo! Nachrichten vom 17.11.2026",
+   "kanal": "logo!",
+   "grund": "Das Video mischt Informationen zu Squishies mit Nachrichten über den Gaza‑Krieg und ein Fußball‑Ergebnis, was für Kinder ungeeignet ist.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "angst"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "WZI_uzbhitI",
+   "titel": "Cat in the Hat und Co.: Umgang mit gruseligen Social-Media-Trends | logo!-Nachrichten vom 07.10.26",
+   "kanal": "logo!",
+   "grund": "Der Beitrag behandelt Krieg, Gewalt und beängstigende Themen, die nicht für Kinder geeignet sind.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen",
+    "gewalt"
+   ],
+   "am": "2026-12-08"
+  },
+  {
+   "id": "ug7HXI4ryA0",
+   "titel": "Supernasen. Polizeihunde auf Spurensuche | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video erwähnt Drogen, Sprengstoff und Verbrechensbekämpfung, was für Kinder nicht geeignet ist.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-08"
+  },
   {
    "id": "7-ntUlZz-to",
    "titel": "Halloween feiern in der Kita - Kürbis aushöhlen & Halloween-Party (lang) | Der Elefant | WDR",
