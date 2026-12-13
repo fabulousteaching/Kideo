@@ -1,6 +1,848 @@
 {
- "stand": "2026-12-12T16:51:33.374Z",
+ "stand": "2026-12-13T15:56:09.796Z",
  "videos": [
+  {
+   "id": "dj0bi5Nw6-w",
+   "titel": "Woran erkennt man Piraten? | Der Elefant | WDR",
+   "kanal": "Der Elefant",
+   "grund": "Das Video behandelt Piraten mit Kanonen, Kämpfen und Alkohol, was für Kinder zu gewalttätig und ungeeignet ist.",
+   "bedenken": [
+    "gewalt",
+    "erwachsenenthemen",
+    "sprache"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "avH3ZidWHpQ",
+   "titel": "Wie werden Bücher gemacht? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video enthält Werbung für die TOGGO‑App und stellt damit keinen rein pädagogischen Inhalt dar.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "3o3eaN74CwE",
+   "titel": "Was ist Erz? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video zeigt, wie ein Charakter aus Versehen eine Gitarre zerstört und schwere Gegenstände nutzt, was gefährlich nachgeahmt werden kann und Werbung für eine App enthält.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "LFid0ifQlD8",
+   "titel": "Wie schwer ist es, den höchsten Berg der Welt zu besteigen? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video wirbt für die TOGGO‑App und stellt Themen vor, die eher für ältere Kinder gedacht sind.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "0i0P0WR0Nzk",
+   "titel": "Wie groß sind Sterne? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video wirbt für die TOGGO‑App, wodurch Werbung im Vordergrund steht.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "ixSOKMF4rYE",
+   "titel": "Können Tiefseevulkane brennen? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video zeigt einen Vulkanausbruch im Studio und fordert zu Experimenten ohne Sicherheitshinweise auf, was gefährlich ist.",
+   "bedenken": [
+    "gefaehrlich",
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "7ckwQHTm3kA",
+   "titel": "Ist es in der Wüste immer heiß? 🌡️ l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video enthält Werbung für die TOGGO‑App und stellt das Produkt in den Mittelpunkt.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "cWNm-kzy9Js",
+   "titel": "Welches Organ funktioniert wie eine Luftpumpe? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video wirbt für die TOGGO‑App und fordert zum Nachmachen von Experimenten ohne Sicherheitshinweise, was gefährlich sein kann.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "tgmP6aotyBE",
+   "titel": "Wer waren die Tempelritter? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Nicht geeignet, weil kein klarer Lerninhalt vorhanden ist und das Video Werbung für die TOGGO‑App enthält.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "f8igaReBcgM",
+   "titel": "Können Reptilien niesen? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video enthält Werbung für die TOGGO‑App, beängstigende Fantasieszenen und keinen klaren Lerninhalt.",
+   "bedenken": [
+    "werbung",
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "2s8XCMpTCD4",
+   "titel": "Der Silberne Woozle 2026 | DANKE! 🥳💙 l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video ist ein Werbe‑ und Gewinnspiel‑Aufruf ohne Lerninhalt.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "jKy-zUlXtbs",
+   "titel": "Atomunfall von Tschernobyl – einfach erklärt | Kindervideos | SRF Kids",
+   "kanal": "SRF Kids",
+   "grund": "Das Video erklärt den Atomunfall von Tschernobyl, was für Kinder beängstigend sein kann.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "rkFFjjRTcfg",
+   "titel": "Schafft Marina den Stunt? | CHECK IN - Marinas Rätsel-Abenteuer | BR",
+   "kanal": "Checker Welt",
+   "grund": "Das Video zeigt einen riskanten Stunt ohne Sicherheitshinweise und hat keinen klaren Lerninhalt.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "DUAQLHSIDZY",
+   "titel": "Du bist kein Werwolf Folge 4",
+   "kanal": "Wissen macht Ah!",
+   "grund": "Das Video behandelt Pubertät, Körpergeruch und Kuss‑Tipps, was für Kinder von 4‑12 Jahren ungeeignet ist.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "sprache"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "kzO707pypjs",
+   "titel": "WAS IST WAS Heimtiere: Katzen - Welche Bedürfnisse haben unsere liebsten Schmusetiere?",
+   "kanal": "WAS IST WAS",
+   "grund": "Das Video dient hauptsächlich der Werbung für eine DVD und enthält Kaufaufrufe, wodurch Werbung im Mittelpunkt steht.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "5g5W8B8m1Rw",
+   "titel": "WAS IST WAS Heimtiere: Hunde - Unsere beliebtesten Haustiere",
+   "kanal": "WAS IST WAS",
+   "grund": "Das Video enthält Werbung und Kaufaufrufe für eine DVD, was nicht erlaubt ist.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "6bdkJWJx4wQ",
+   "titel": "WAS IST WAS Haie: Wie erforscht man Haie am besten?",
+   "kanal": "WAS IST WAS",
+   "grund": "Das Video enthält Werbung für den DVD‑Kauf und ist damit nicht für die kindgerechte Suche geeignet.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "aRWumW_KH6U",
+   "titel": "WAS IST WAS Mond und Kosmos: Die Rakete Saturn V und ihre Mission Apollo 11",
+   "kanal": "WAS IST WAS",
+   "grund": "Das Video enthält Werbung für den DVD‑Kauf und stellt damit kein reines Lernangebot dar.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "WNDhtuda5tM",
+   "titel": "Tschernobyl 1986: Wie kam es zur Reaktorkatastrophe?⚡| Spickzettel | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt die Tschernobyl-Katastrophe mit erschreckenden Bildern und Themen, die für Kinder zu beängstigend sind.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "cuBPUN5p_wM",
+   "titel": "The Surprising Secret Lives of Wild Turkeys! 🦃 Animal Card Quest | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video ist auf Englisch und enthält Werbung für Playlists und den Kanal, daher nicht geeignet.",
+   "bedenken": [
+    "werbung",
+    "sprache"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "7J1VXQ--ElA",
+   "titel": "The First Mummy in Egypt | Greeking Out Podcast | S5 E6 FULL EP | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video behandelt die ägyptische Mumien‑Geschichte mit Beschreibungen von Tod und Verstümmelung, was für Kinder 4‑12 zu beängstigend ist.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "sZuusYKOcVY",
+   "titel": "The Cat in the Funniest Home Videos! | AFV: Animal Edition Full Episode | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video bietet keinen Lerninhalt, sondern nur Unterhaltung, und enthält potenziell beängstigende Tierbegegnungen.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "oAFkBxLCvso",
+   "titel": "Try to get this spooky spider song out of your head! 🕷️🕸️ | Party Animals | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video ist nur ein kurzer Spinnen‑Song ohne Lerninhalt und kann jüngere Kinder ängstigen.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "z29spc041dM",
+   "titel": "Wild World of Squirrels! 🐿️🌰 Animal Card Quest | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video enthält Werbung für weitere Inhalte und Aufrufe zum Abonnieren, was nicht kindgerecht ist.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "MfLWoFrbAj0",
+   "titel": "Can You Spot the Fake Fact?! 🤔 | Clownin' at the Carnival | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video wirbt für den Kanal und fordert zum Abonnieren auf, wodurch Werbung im Mittelpunkt steht.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "if6D2bYrAOw",
+   "titel": "Meet Charlie and Kirby's Mom and Dad! | Weirdest Bestest Truest | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video bietet keinen lerninhalt und ist auf englisch, daher nicht für den unterricht geeignet.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "sprache"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "xzS857HdSxQ",
+   "titel": "Kids React to Baby Seahorses, Polar Bears and More! | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video zeigt nur Reaktionen von Kindern und vermittelt keinen klaren Lerninhalt.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "Qs_E_twGL3A",
+   "titel": "Greek Mythology: Ares | Learn a fun story about the Greek god of of war",
+   "kanal": "Learn Bright",
+   "grund": "Das Video zeigt gewaltsame Kämpfe zwischen dem Gott Ares und einem Riesen und ist nicht kindgerecht.",
+   "bedenken": [
+    "gewalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "spZz_eEkowg",
+   "titel": "Who Was Joan of Arc? | Learn all about the young heroine of the Hundred Years' War",
+   "kanal": "Learn Bright",
+   "grund": "Nicht geeignet, weil das Video Krieg und religiöse Visionen behandelt, was für Kinder zu gewalt‑ und erwachsenenthemen führt.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "gewalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "-S7pfimcXYs",
+   "titel": "More Amazing Animal Defenses | Learn about physical defenses animals use to survive",
+   "kanal": "Learn Bright",
+   "grund": "Das Video beschreibt tödliche und schmerzhafte Abwehrmechanismen von Tieren, was für Kinder zu beängstigend ist.",
+   "bedenken": [
+    "angst",
+    "gewalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "6rY34zac-88",
+   "titel": "Unfall in russischem Atom-Forschungszentrum: Was ist passiert? | logo!-Nachrichten vom 04.12.2026",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt einen Atomunfall mit Todesopfern und ist für Kinder zu beängstigend.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "jxtAPscGvaM",
+   "titel": "Streusalz kann gefährlich für Tiere und Umwelt sein | logo!-Nachrichten vom 02.12.26",
+   "kanal": "logo!",
+   "grund": "Der Beitrag behandelt schwere Überschwemmungen und den Russland‑Ukraine‑Krieg, was für Kinder 4‑12 zu beängstigend und erwachsen ist.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "sSrTwO74-rg",
+   "titel": "Fußballnationalspielerin wegen verpasster Dopingkontrolle gesperrt | logo!-Nachrichten vom 27.11.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt Doping, Unternehmensnachrichten und Wintergefahren, Themen, die für Kinder ungeeignet sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "Yf9rzXyOrSE",
+   "titel": "Warum Forschende Sterne in Töne verwandeln | logo!-Nachrichten vom 22.11.26",
+   "kanal": "logo!",
+   "grund": "Das Video enthält Nachrichten über Krieg im Sudan und politische Themen, die für die Altersgruppe ungeeignet sind.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "8HYQeC2Sj7w",
+   "titel": "Roboter läuft Marathon in der Antarktis – schafft er das? | logo!-Nachrichten vom 10.11.26",
+   "kanal": "logo!",
+   "grund": "Das Video mischt technische Inhalte mit Berichten über Krieg und Gewalt, was für Kinder zu beängstigend ist.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "t9-u2QhAQ2w",
+   "titel": "Bei den Midterms in den USA haben die Demokraten gewonnen! | logo!-Nachrichten vom 04.11.26",
+   "kanal": "logo!",
+   "grund": "Der Inhalt behandelt US-Politik und Wahlresultate, was für Grundschulkinder nicht kindgerecht ist.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "8UUUZ55XYLk",
+   "titel": "Seit Jahren marode Schulen: Warum ändert sich nichts? | logo!-Nachrichten vom 29.10.26",
+   "kanal": "logo!",
+   "grund": "Der Beitrag behandelt komplexe bildungspolitische Themen und ist kein kindgerechter Lerninhalt.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "ET3916a-BEU",
+   "titel": "Space-Jellyfish am Himmel: Was steckt hinter dem Phänomen? | logo!-Nachrichten vom 15.10.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt Kriegsthemen und politische Diskussionen, die für Kinder zu beängstigend und nicht kindgerecht sind.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "vWeP8zC07-0",
+   "titel": "Alexander Schweitzer ist neu im Team - und mittlerweile groß! 😉 | logo!-Nachrichten vom 12.10.26",
+   "kanal": "logo!",
+   "grund": "Der Inhalt behandelt politische Themen, die für Kinder 4‑12 zu komplex sind.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "bhM1cZOSjOY",
+   "titel": "Kinderreporterin Inci löchert Finanzminister Klingbeil mit Fragen | logo!-Nachrichten vom 11.10.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt Krieg im Jemen und weitere erwachsene Themen, die für Kinder 4‑12 zu beängstigend sind, daher nicht geeignet.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "6KhXjol_TAg",
+   "titel": "57 neue Tierarten wurden im Meer vor Argentinien entdeckt! | logo!-Nachrichten vom 06.10.26",
+   "kanal": "logo!",
+   "grund": "Der Beitrag behandelt politische Proteste und Schulprobleme, Themen, die für die Altersgruppe nicht geeignet sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "DwCVPTULxN4",
+   "titel": "Was passiert beim Kindergipfel in Thüringen? | logo!-Nachrichten vom 28.09.26",
+   "kanal": "logo!",
+   "grund": "Nicht geeignet, weil die Nachricht über politische Proteste und soziale Probleme zu komplex und erwachsen für die Zielgruppe ist.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "BoG2HuCAdIY",
+   "titel": "Erstes Länderspiel unter Klopp: Das soll sich zukünftig ändern | logo!-Nachrichten vom 24.09.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt Kriegssituationen und Bombenalarme, was für Kinder 4‑12 zu beängstigend ist.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "47RwAWyAUGE",
+   "titel": "Fußballnationalmannschaft: zwei Kader für vier Spiele | logo!-Nachrichten vom 17.09.26",
+   "kanal": "logo!",
+   "grund": "Das Video enthält falsche Information über das Wahlalter und ist für Kinder ungeeignet.",
+   "bedenken": [
+    "falschinformation"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "kHju910kke0",
+   "titel": "Interview mit Manuela Schwesig (SPD) und Enrico Schult (AfD) | logo!-Nachrichten vom 16.09.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt politische Wahlinterviews und kritische Themen wie Rechtsextremismus, die für die Zielgruppe zu komplex und nicht kindgerecht sind.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "-E4_-DwyxJo",
+   "titel": "AfD-Wahlsieg in Sachsen-Anhalt: Demos in vielen deutschen Städten | logo!-Nachrichten vom 12.09.26",
+   "kanal": "logo!",
+   "grund": "Nicht geeignet, weil das Thema Wahl und Proteste zu erwachsen und politisch ist für Kinder von 4‑12 Jahren.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "w3O0SEc4S3w",
+   "titel": "Alkoholverbot unter 18: Unnötig oder überfällig? | logo! no.front",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt das Thema Alkohol und politische Debatten, was für die Zielgruppe 4‑12 nicht kindgerecht ist.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "hGu_qjBf1wU",
+   "titel": "Sachsen-Anhalt: Demos einen Tag vor Landtagswahl | logo!-Nachrichten vom 05.09.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt politische Wahlen und einen Ebola‑Ausbruch, Themen sind für die Altersgruppe zu komplex und können Angst auslösen.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "Klmp8O5es_k",
+   "titel": "Sachsen-Anhalt: Diese beiden wollen Ministerpräsident werden | logo!-Nachrichten vom 03.09.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt politische Wahl‑ und Gesetzesdebatten sowie internationale Konflikte, die für die Altersgruppe nicht geeignet sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "-4nE8wU4Wt0",
+   "titel": "Der große Test: Was ist die beste Nuss-Nougat-Creme auf dem Markt? | logo!-Nachrichten vom 02.09.26",
+   "kanal": "logo!",
+   "grund": "Das Video ist ein Produkttest für Nuss‑Nougat‑Creme und enthält Kriegsthemen, beides ist für die Zielgruppe ungeeignet.",
+   "bedenken": [
+    "werbung",
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "_cATPNss0Hc",
+   "titel": "Immer mehr Kinobesuche: Wie findet ihr Kino? | logo!-Nachrichten vom 30.08.26",
+   "kanal": "logo!",
+   "grund": "Nicht geeignet, weil das Video Kriegsthemen und aktuelle Nachrichten behandelt, die für Kinder zu erwachsen und beängstigend sind.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "MuJkZAWjAUc",
+   "titel": "Nach Erdrutsch in Nepal: So wird den Menschen geholfen | logo!-Nachrichten vom 28.08.26",
+   "kanal": "logo!",
+   "grund": "Das Video zeigt eine verheerende Flut mit vielen Toten und ist für Kinder zu erschreckend.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "L_ZABsnan74",
+   "titel": "Heftige Flutwelle in Nepal: Das ist bisher bekannt | logo!-Nachrichten vom 27.08.26",
+   "kanal": "logo!",
+   "grund": "Das Video berichtet über eine verheerende Flut in Nepal mit vielen Toten und ist für Kinder zu verstörend.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "9v60BRQ2kYk",
+   "titel": "Barmer-Studie: Jeder Dritte leidet unter Schul-Stress und Druck | logo!-Nachrichten vom 25.08.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt Schulstress und Tornados, Themen, die für jüngere Kinder zu ernst und teilweise beängstigend sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "gewalt",
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "iIRaTsrylR8",
+   "titel": "Heftige Gewitter mit Tornados in vielen Teilen Deutschlands | logo!-Nachrichten vom 20.08.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt schwere Unwetter mit Tornados und erklärt Zivildienst – beides kann für Kinder zu beängstigend und zu erwachsen sein.",
+   "bedenken": [
+    "gewalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "dkXnzGBIsCs",
+   "titel": "Immer mehr Asylbewerbende verlassen Deutschland freiwillig | logo!-Nachrichten vom 17.08.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt das Thema Asyl und Migration, das für die Zielgruppe zu erwachsen und potenziell belastend ist.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "vTZMCIvaGG8",
+   "titel": "Berufe in der Intralogistik | Hallo, was machst Du?",
+   "kanal": "ORF Kids: Hallo, was machst Du?",
+   "grund": "Das Video zeigt das Löten, was für Kinder gefährlich sein kann, wenn keine Sicherheitsanweisungen gegeben werden.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "qqaw6MV3jrI",
+   "titel": "Liebesspiel der Elefanten (Folge 466) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video behandelt das Sexualverhalten von Elefanten mit expliziten Beschreibungen, was für Kinder nicht geeignet ist.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "sprache",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "dlavRVuP4Pg",
+   "titel": "Stinkbomben für die Tiger (Folge 462) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video enthält Schimpfwörter und fördert das Werfen von Stinkbomben auf Tiere, was nicht kindgerecht ist.",
+   "bedenken": [
+    "sprache",
+    "gefaehrlich",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "JcXU4nLDpug",
+   "titel": "Kein Wasser mehr im Robben-Becken (Folge 450) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video zeigt das gewaltsame Herausziehen einer Robbe aus ihrem Becken und enthält keine klare Lernvermittlung.",
+   "bedenken": [
+    "gewalt",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "MVc4icDK4PQ",
+   "titel": "Süßester Kampf in der Zoogeschichte (Folge 445) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video beschreibt einen Kampf zwischen Tieren und enthält unklare, möglicherweise beängstigende Inhalte, die für Kinder ungeeignet sind.",
+   "bedenken": [
+    "gewalt",
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "6yTffznJ5us",
+   "titel": "Wanzen für Hoas Wanst (Folge 444) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video behandelt die Geburt einer Elefantendame und Blutentnahmen, was für Kinder zu beängstigend sein kann.",
+   "bedenken": [
+    "angst",
+    "gewalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "jhVnBLu38P8",
+   "titel": "Lori Lumpi betritt die Showbühne (Folge 438) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Der Inhalt ist unklar und enthält potenziell beängstigende Beschreibungen von Tierfang, daher nicht geeignet für Kinder.",
+   "bedenken": [
+    "angst",
+    "gewalt",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "tnq59nMuGzU",
+   "titel": "Piranhas im Visier der Otter (Folge 425) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video zeigt Raubtiere, die sich gegenseitig fressen, und enthält potenziell beängstigende Gewalt ohne erkennbaren Lerninhalt.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "JP9LD6IJkK8",
+   "titel": "Verliebt, verkuppelt, verheiratet (Folge 382) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video behandelt das Paarungsverhalten von Tieren und enthält Begriffe, die für Grundschulkinder zu erwachsen sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "Kf9Grksqyy4",
+   "titel": "Sorge und Streit um Bonobo Joey (Folge 371) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video berichtet von einem heftigen Kampf zwischen Bonobos, bei dem ein Tier schwere Verletzungen erleidet – das ist Gewalt und kann Angst auslösen.",
+   "bedenken": [
+    "gewalt",
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "PcdN92nhLpc",
+   "titel": "Seebär Tommy muss den Zoo Leipzig verlassen (Folge 362) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video zeigt Tierkämpfe und Krankheiten, was für Grundschulkinder zu beängstigend sein kann.",
+   "bedenken": [
+    "angst",
+    "gewalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "2ZGONeA5pyw",
+   "titel": "Löwin Luena beim Frauenarzt (Folge 343) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video zeigt innere tierische Anatomie und Narkose, was für Kinder 4‑12 zu beängstigend ist.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "6BT2TeMQdZ4",
+   "titel": "Nancy - Das neue Pustelschwein aus England (Folge 342) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Die Geschichte behandelt Zucht‑ und Paarungsrivalitäten bei Schweinen, was für Kinder zu erwachsenen Themen und potenziell unangemessen ist.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "PkY8IKgIkKo",
+   "titel": "Revolutionärer Impfstoff – wie der erste Piks die Welt veränderte | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Nicht geeignet, weil das Video ein verstörendes historisches Experiment an einem Kind beschreibt und damit Angst auslösen kann.",
+   "bedenken": [
+    "gewalt",
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "TDBYI81pJW8",
+   "titel": "Darum hängt dein Leben von Fröschen ab! | Terra X",
+   "kanal": "Terra X Nature",
+   "grund": "Der Film zeigt verstörende Szenen wie Frösche, die sich selbst die Knochen brechen, und betont gefährliche Eigenschaften, was für Kinder 4‑12 zu beängstigend ist.",
+   "bedenken": [
+    "gewalt",
+    "angst"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "qfihCKA2K48",
+   "titel": "Diese Drogen steckten früher in Arzneien | Terra X plus",
+   "kanal": "Terra X Nature",
+   "grund": "Das Video behandelt Drogen und Sucht, Themen, die für Kinder zu erwachsen und gefährlich sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "gefaehrlich"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "pFhyRcVu0-Y",
+   "titel": "Für Kinder erklärt: Warum gibt es Krieg in Syrien? Warum fliehen die Menschen aus Syrien?",
+   "kanal": "Kinderweltreise",
+   "grund": "Das Video behandelt den Syrien‑Krieg, enthält Gewalt‑ und Angstthemen und ist zu komplex für Grundschulkinder.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "McFILWtEhN4",
+   "titel": "Für Kinder erklärt: Leben in Afghanistan heute - Warum flüchten Menschen aus Afghanistan?",
+   "kanal": "Kinderweltreise",
+   "grund": "Der Inhalt behandelt Krieg, Flucht und Drogen, was für Kinder zu beängstigend ist.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "nrlVdu2WV64",
+   "titel": "Politikwissenschaftlerin beantwortet eure Fragen zur Wahl | logo!-Nachrichten vom 09.12.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt aktuelle Politik und Wahlthemen, die für Kinder zu komplex und nicht kindgerecht sind.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "VUnQlhosBXM",
+   "titel": "Welche Farbe hat das Licht? l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video wirbt für die TOGGO‑App und stellt damit Werbung in den Vordergrund.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-13"
+  },
+  {
+   "id": "HAxTpfY8YWI",
+   "titel": "Was ist euer Lieblingssnack? 😋 #woozlegoozle #ranking",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video dient hauptsächlich Werbung für die TOGGO‑App und enthält keinen erkennbaren Lerninhalt.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-13"
+  },
   {
    "id": "dME8EFZmR6Q",
    "titel": "Hallo Elefant - Basteln und Experiment mit Papier & Spot Konfettikanone | Der Elefant | WDR",
@@ -2359,816 +3201,6 @@
     "werbung"
    ],
    "am": "2026-12-09"
-  },
-  {
-   "id": "Hb1Zt1S-HTM",
-   "titel": "Wie baut man ein Auto? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video thematisiert Polizei, Verbote und ein mögliches Gefängnis, was für Kinder beängstigend sein kann und keinen klaren Lernfokus hat.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "8HseaWAPS5E",
-   "titel": "#SayHi 2026: 💃🕺Tanz-Tutorial zu «Alli zäme» ◉ von ILKO | Kindervideos | SRF Kids",
-   "kanal": "SRF Kids",
-   "grund": "Das Video dient hauptsächlich der Werbung für einen Tanz‑Wettbewerb und enthält Aufrufe zum Mitmachen, nicht zu reinem Lerninhalt.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "gzzXU3gR0vk",
-   "titel": "Der Social Media-Check | Reportage für Kinder | Checker Tobi | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video enthält werbliche Elemente über eine influencerin und ist daher nicht geeignet.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "BqVBY715EUk",
-   "titel": "Mega-Wheelie mit dem Schreitbagger! | Checker Tobi | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video zeigt gefährliche Stunts mit einem Bagger ohne Sicherheitshinweise und hat keinen erkennbaren Lerninhalt.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "7_plgVUhnIM",
-   "titel": "Glocken zaubern: Ein heißes Abenteuer! | Checker Tobi | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video enthält keinen erkennbaren Lerninhalt für Kinder.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "_2lRjwy8s3c",
-   "titel": "Boom! Schau zu, wie Bäume explodieren! | CHECK IN - Marinas Rätsel-Abenteuer | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video zeigt gewalttätige und angsteinflößende Szenen ohne Lernwert und ist nicht kindgerecht.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "dJlaDDo_M5Y",
-   "titel": "Checker Tobi und die Reise zu den fliegenden Flüssen | Out Takes | #5",
-   "kanal": "Checker Welt",
-   "grund": "Das Video ist ein Outtake, das hauptsächlich Werbung für den Kinofilm macht und keinen Lerninhalt bietet.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "LGE4VeDqiwI",
-   "titel": "Checker Tobi und die Reise zu den fliegenden Flüssen | Out Takes | #2",
-   "kanal": "Checker Welt",
-   "grund": "Das Video besteht nur aus Outtakes und wirbt für einen Kinofilm, ohne Lerninhalt.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "_g4iPFJtEMI",
-   "titel": "WAS IST WAS Haie: Wie läuft die Schwangerschaft von Haien ab?",
-   "kanal": "WAS IST WAS",
-   "grund": "Das Video enthält Werbung für den DVD‑Kauf und stellt das Produkt in den Mittelpunkt.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "zt4BTFIZXCA",
-   "titel": "WAS IST WAS Das alte Rom: Der Vergleich - Rom früher und heute",
-   "kanal": "WAS IST WAS",
-   "grund": "Das Video enthält Werbung für ein DVD‑Produkt und ist damit nicht für den Unterricht geeignet.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "v8cDsAf0nN0",
-   "titel": "Squeaks' Adventure Around The World! | SciShow Kids",
-   "kanal": "SciShow Kids",
-   "grund": "Das Video enthält Werbung für andere Plattformen und Patreon, was für die schulische Nutzung nicht kindgerecht ist.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "aU7CjhSwIzI",
-   "titel": "Discover Down Under: Australia and Its Unique Wildlife | SciShow Kids Compilation",
-   "kanal": "SciShow Kids",
-   "grund": "Das Video enthält Aufrufe, das Projekt auf Patreon zu unterstützen, was Werbung ist.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "ppNbqL3LuUo",
-   "titel": "Let's Build Paper Rockets! | Let's Explore Mars! | SciShow Kids",
-   "kanal": "SciShow Kids",
-   "grund": "Das Video enthält Werbung für KiwiCo und stellt das Bauen von Papierraketen in den Vordergrund, was gegen die Richtlinien verstößt.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "aASWMaa5ZU8",
-   "titel": "The Most Freaky and Amazing Animals in the World🦇 | Compilation | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Das Video ist ein englisches Zusammenschnitt von Tierclips, enthält keine kindgerechte Erklärung und ist für jüngere Kinder zu unübersichtlich.",
-   "bedenken": [
-    "sprache",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "1-XzGMIQss4",
-   "titel": "Super Awesome Pets | Super Animals Full Episode | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Das Video wirbt für die Disney+‑Plattform und andere Angebote, was als Werbung gilt.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "nmh5ot2F6gM",
-   "titel": "Super Strange Animals 😲 | Super Animals Full Episode | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Das Video bewirbt Disney+ und enthält Werbelinks, was gegen die Richtlinie für Werbung verstößt.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "eCqU1rYl2no",
-   "titel": "AD | Toy Story 5: The History of Toys 🤠 | Woody & Buzz | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Das Video enthält Werbung für den Film Toy Story 5 und ein Magazin, daher nicht geeignet.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "ui86G8Q5GhQ",
-   "titel": "Crash Course Kids Literature Preview",
-   "kanal": "Crash Course Kids",
-   "grund": "Das Video ist nur eine Vorschau ohne eigenen Lerninhalt und damit ein Trailer.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "Q8u8X8GiDsc",
-   "titel": "September 11 | Learn about the tragic 9/11 attacks",
-   "kanal": "Learn Bright",
-   "grund": "Der Inhalt behandelt die tragischen Ereignisse von 9/11 mit realen Aufnahmen und ist für Kinder nicht geeignet.",
-   "bedenken": [
-    "gewalt",
-    "angst"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "OC0ZinqF7pM",
-   "titel": "Was Gold und Drachen im Garten machen | Reportage für Kinder | Pia und die wilde Natur | BR",
-   "kanal": "Wilde Tierwelt",
-   "grund": "Das Video vermischt Fantasie (Drachen, Gold) mit angeblichen Fakten, was zu Fehlinformationen führen kann.",
-   "bedenken": [
-    "falschinformation",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "Jd_Hrbt_jZg",
-   "titel": "Die Geister vom Atlasgebirge | Reportage für Kinder | Pia und die wilde Natur",
-   "kanal": "Wilde Tierwelt",
-   "grund": "Der Titel lässt an Geister denken, was für Kinder gruselig sein kann, und das Video bietet keinen klaren Lernfokus.",
-   "bedenken": [
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "qUv8AjsxvMc",
-   "titel": "Ein Tag als Hufschmiedin | Hallo, was machst Du?",
-   "kanal": "ORF Kids: Hallo, was machst Du?",
-   "grund": "Das Video zeigt den Umgang mit heißem Eisen und Pferden, was für Kinder gefährlich sein kann, ohne klare Sicherheitshinweise.",
-   "bedenken": [
-    "keine"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "4RBqEQ4FJ6U",
-   "titel": "Schock und Trauer im Zoo Leipzig (Folge 460) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video behandelt die Geburt einer Elefantenkuh mit Schock und Trauer, was für Kinder 4‑12 zu beängstigend ist.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "lHIVNpjtjKc",
-   "titel": "Die Alpen: ein gigantisches Gebirge vor großen Herausforderungen | Terra X Nature",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video zeigt gefährliche Kletter- und Überlebenssituationen ohne klare Sicherheitshinweise und ist zu komplex für die Zielgruppe.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "4Hxw5dWEyEY",
-   "titel": "Können menschliche Haare einen LKW ziehen? | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video zeigt, wie Haare einen LKW ziehen sollen, was gefährlich nachgeahmt werden kann.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "jcCAKEDFMls",
-   "titel": "Rettungsschwimmer im Einsatz | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video behandelt gefährliche Badunfälle und Todesfälle, was für Kinder zu beängstigend ist.",
-   "bedenken": [
-    "angst",
-    "gewalt"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "fX0569P1XKQ",
-   "titel": "So sterben Tiere an unserem Plastikmüll | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Nicht geeignet, weil das Video den qualvollen Tod von Tieren durch Plastik zeigt und für Kinder zu beängstigend ist.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "krV5zO64d4M",
-   "titel": "Killerpilze – Wie man giftige Pilze erkennt | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video behandelt tödliche Pilze und kann für Kinder beängstigend sein.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "tte8Wh3Yb-0",
-   "titel": "So geht Skydiving | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video zeigt riskante Fallschirmsprünge mit hoher Geschwindigkeit und kann ängstigen sowie gefährliche Nachahmung ohne ausreichende Sicherheitshinweise fördern.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "rmQ4KjhDdSQ",
-   "titel": "Wann wird Wind gefährlich? | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video zeigt riskante Experimente im Windkanal, die Kinder nachahmen könnten, ohne Sicherheitshinweise.",
-   "bedenken": [
-    "keine"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "JwKdg47T8do",
-   "titel": "Welche Kerze geht zuerst aus? Experiment zum Nachmachen",
-   "kanal": "Entdecker-Lab",
-   "grund": "Das Video zeigt ein Kerzenexperiment mit offenem Feuer, ohne Sicherheitshinweise, das Kinder zum Nachmachen anregen könnte.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-09"
-  },
-  {
-   "id": "37K2AQZZueM",
-   "titel": "Moritz und die Maschinen: Radlader - Schotter transportieren im Steinbruch | Der Elefant | WDR",
-   "kanal": "Der Elefant",
-   "grund": "Das Video zeigt ein Kind, das einen großen Radlader im Steinbruch bedient, was für Kinder gefährlich nachzuahmen ist.",
-   "bedenken": [
-    "keine"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "zxWa4fbevwg",
-   "titel": "Ausflug mit dem Fahrrad zum BMX-Trail im Wald | Der Elefant | WDR",
-   "kanal": "Der Elefant",
-   "grund": "Das Video zeigt nur ein Freizeitspiel ohne Lerninhalt und könnte gefährlich nachgeahmt werden.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "aBpImGAXsSQ",
-   "titel": "Warum braucht man Geld, um Sachen zu kaufen? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video wirbt für die TOGGO‑App, sodass Werbung im Mittelpunkt steht, was für den schulischen Einsatz nicht zulässig ist.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "v57MTdC0iqs",
-   "titel": "Der Medikamente-Check | Reportage für Kinder | Checker Tobi | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video erklärt Medikamente, enthält aber das Herstellen von Zäpfchen, was für Kinder gefährlich nachzumachen ist.",
-   "bedenken": [
-    "keine"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "o126mdySBco",
-   "titel": "Rettung aus der Dunkelheit | CHECK IN - Marinas Rätsel-Abenteuer | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video zeigt eine gefährliche Rettungsszene in einer dunklen Höhle mit Verletzungsdarstellung, was für Kinder zu beängstigend und nachahmungsgefährlich ist.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "13XU37IEzqM",
-   "titel": "Geisterhafte Netze | CHECK IN - Marinas Rätsel-Abenteuer | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video enthält gruselige Elemente wie ein Geisternetz und das Abtauchen in eiskaltes Wasser, was für Kinder beängstigend sein kann.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "eJyxyZiM2DI",
-   "titel": "Explosion im Wald | CHECK IN - Marinas Rätsel-Abenteuer | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video zeigt eine Baumsprengung und das Zerteilen eines Baumes mit einer Axt, was gefährlich und verstörend sein kann.",
-   "bedenken": [
-    "gewalt",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "IvI_8lSWuKM",
-   "titel": "Der Schrott-Check | Information für Kinder | Checkerin Marina",
-   "kanal": "Checker Welt",
-   "grund": "Das Video zeigt das Zerkleinern eines Autos, was gefährlich nachgeahmt werden kann, ohne Sicherheitshinweise.",
-   "bedenken": [
-    "keine"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "Drd8yMeeqx8",
-   "titel": "Ein Ei als Schiffsmotor?! | CheXperiment mit Checker Tobi | Die Entdeckershow",
-   "kanal": "Checker Welt",
-   "grund": "Das Experiment verwendet Feuer und Dampf, was für Kinder gefährlich sein kann, wenn es nachgeahmt wird.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "2WkKCKX8Mus",
-   "titel": "Checker Tobi Kinofilm | Musikvideo: Deine Freunde · \"Stück für Stück\"",
-   "kanal": "Checker Welt",
-   "grund": "Das Video ist ein reines Musikvideo ohne Lerninhalt und dient nur der Unterhaltung.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "werbung"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "QC_sX6xDbFs",
-   "titel": "Checker Tobi und die Reise zu den fliegenden Flüssen | Kinofilm | Out Takes | #6",
-   "kanal": "Checker Welt",
-   "grund": "Das Video ist ein Werbe‑Outtake für einen Kinofilm und enthält keine eigenständigen Lerninhalte.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "5crd8pmsVvY",
-   "titel": "Checker Tobi und die Reise zu den fliegenden Flüssen | Making OF | #1",
-   "kanal": "Checker Welt",
-   "grund": "Das Video dient hauptsächlich der Werbung für den Kinofilm und bietet keinen klaren Lerninhalt für Kinder.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "d8zntizBbBA",
-   "titel": "WAS IST WAS Ritter und Burgen: Wie lebten die Ritter im Mittelalter?",
-   "kanal": "WAS IST WAS",
-   "grund": "Das Video enthält Werbung für den DVD‑Kauf und stellt das Produkt in den Vordergrund, daher nicht geeignet.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "Xh7qyp0PgWM",
-   "titel": "Make Candy Glass Hearts! | A Valentine's Day Activity! | The Science of Cooking! | SciShow Kids",
-   "kanal": "SciShow Kids",
-   "grund": "Das Video zeigt ein heißes Zuckerglas‑Experiment, das für Kinder gefährlich nachzumachen ist und enthält Werbung für Patreon.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "ctC1B7szJNA",
-   "titel": "Our Favorites | Compilation",
-   "kanal": "SciShow Kids",
-   "grund": "Das Video ist nur ein Zusammenschnitt ohne eigenen Lerninhalt und erfüllt daher nicht die Kriterien für geeignete Schulvideos.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "jTwY4oNSmuA",
-   "titel": "Dangerous Bite | What if a Bullet Ant Bites you? | Bullet Ant Facts | Deadliest Insects | Dr. Binocs",
-   "kanal": "Peekaboo Kidz",
-   "grund": "Das Video beschreibt sehr anschaulich den extrem schmerzhaften Stich einer Bullet‑Ant, was für Kinder 4‑12 zu beängstigend ist.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "s__sgOHWNIA",
-   "titel": "The End Is Only The Beginning: Crash Course Kids #48.2",
-   "kanal": "Crash Course Kids",
-   "grund": "Das Video enthält nur einen Rückblick ohne neuen Lerninhalt, daher nicht geeignet.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "Uw7NFTbTrr8",
-   "titel": "Kaninchen | Information für Kinder | Nina und die Haustiere",
-   "kanal": "Wilde Tierwelt",
-   "grund": "Das Video zeigt Impfungen und eine Zahn‑OP an Kaninchen, was für Kinder 4‑12 beängstigend und nachahmenswert sein kann.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "Il9sHx8K2t0",
-   "titel": "Kuscheln mit dem Stachelschwein | Paul und die wilden Tiere",
-   "kanal": "Wilde Tierwelt",
-   "grund": "Das Video ermutigt zum Kuscheln mit einem Stachelschwein, was gefährlich sein kann und keine Sicherheitshinweise gibt.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "uqomYhAafqs",
-   "titel": "Squishies: Süße Spielzeuge oder gefährlicher Trend? | logo! Nachrichten vom 17.11.2026",
-   "kanal": "logo!",
-   "grund": "Das Video mischt Informationen zu Squishies mit Nachrichten über den Gaza‑Krieg und ein Fußball‑Ergebnis, was für Kinder ungeeignet ist.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "angst"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "WZI_uzbhitI",
-   "titel": "Cat in the Hat und Co.: Umgang mit gruseligen Social-Media-Trends | logo!-Nachrichten vom 07.10.26",
-   "kanal": "logo!",
-   "grund": "Der Beitrag behandelt Krieg, Gewalt und beängstigende Themen, die nicht für Kinder geeignet sind.",
-   "bedenken": [
-    "angst",
-    "erwachsenenthemen",
-    "gewalt"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "ug7HXI4ryA0",
-   "titel": "Supernasen. Polizeihunde auf Spurensuche | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video erwähnt Drogen, Sprengstoff und Verbrechensbekämpfung, was für Kinder nicht geeignet ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-08"
-  },
-  {
-   "id": "7-ntUlZz-to",
-   "titel": "Halloween feiern in der Kita - Kürbis aushöhlen & Halloween-Party (lang) | Der Elefant | WDR",
-   "kanal": "Der Elefant",
-   "grund": "Das Video zeigt das Schneiden von Kürbissen mit einem scharfen Messer ohne Sicherheitshinweise, was gefährlich sein kann.",
-   "bedenken": [
-    "gefaehrlich",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "uBllL2qWGCU",
-   "titel": "Ernie & Bert erklären das Instrument Cello | Musik | Sesamstraße",
-   "kanal": "Sesamstraße",
-   "grund": "Das Video vermittelt falsche Informationen, indem das Cello fälschlich als Rennwagen dargestellt wird, und bietet keinen echten Lerninhalt.",
-   "bedenken": [
-    "falschinformation",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "bDLQAZsclxk",
-   "titel": "Wie baut man einen Roboter? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Der Inhalt zeigt gefährliche Experimente mit einem Akku ohne Sicherheitshinweise.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "7Gd-KyIaAx8",
-   "titel": "Welches Essen kommt aus den USA? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video enthält keine klaren Lerninhalte, fördert gefährliche Nachahmung und wirkt werblich.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "gefaehrlich",
-    "werbung"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "cawGuTz4kOM",
-   "titel": "Hinter den Kulissen · Mexikos Regenwald (3/5) | Checker Tobi 3 - Die heimliche Herrscherin der Erde",
-   "kanal": "Checker Welt",
-   "grund": "Das Video bietet keinen klaren Lerninhalt und enthält Werbung für den Kanal.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "werbung"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "4RmD9ucF6bM",
-   "titel": "Schreckgespenst im Gruselhaus | CHECK IN - Marinas Rätsel-Abenteuer | BR",
-   "kanal": "Checker Welt",
-   "grund": "Der Inhalt ist gruselig und kann Angst auslösen, zudem fehlt ein klarer Lernaspekt.",
-   "bedenken": [
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "oRiJPv-xJrg",
-   "titel": "Deadliest and Most Painful Stings in the World | Scorpion, Bee, Jellyfish & More | Dr. Binocs Show",
-   "kanal": "Peekaboo Kidz",
-   "grund": "Das Video behandelt gefährliche und schmerzhafte Stiche, was für Kinder 4‑12 zu beängstigend ist.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "uC2doFdBf5w",
-   "titel": "Scariest Living Creatures in The World | Bloodsucker Organisms | Sanguivorous Organisms | Dr. Binocs",
-   "kanal": "Peekaboo Kidz",
-   "grund": "Das Video zeigt bluttrinkende Tiere in einer gruseligen Weise, kann ängstigen und ist nur auf Englisch, daher nicht geeignet für die Zielgruppe.",
-   "bedenken": [
-    "angst",
-    "sprache"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "4YNhLdxn8E8",
-   "titel": "Greek Mythology: Heracles | Learn all about this famous and strong demigod",
-   "kanal": "Learn Bright",
-   "grund": "Das Video enthält Gewalt, da die Geschichte von Herakles das Abschneiden von Köpfen der Hydra beschreibt.",
-   "bedenken": [
-    "gewalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "sb28CSSgVlM",
-   "titel": "Ein Tag in der Tierklinik | Information für Kinder | Anna und die Haustiere | Spezial",
-   "kanal": "Wilde Tierwelt",
-   "grund": "Das Video zeigt eine OP an einem Kälbchen, was für jüngere Kinder zu verstörend sein kann.",
-   "bedenken": [
-    "gewalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "4GmsEhNUULM",
-   "titel": "Das Lachen der Hyäne | Reportage für Kinder | Paula und die wilden Tiere",
-   "kanal": "Wilde Tierwelt",
-   "grund": "Das Video beschreibt das laute Lachen einer Hyäne und betont ihr starkes Kiefer, was für Kinder beängstigend und gewaltbezogen sein kann.",
-   "bedenken": [
-    "gewalt",
-    "angst"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "IFhCvRvI_4Y",
-   "titel": "Auf den Spuren der Dinosaurier | Reportage für Kinder | Anna und die wilden Tiere",
-   "kanal": "Wilde Tierwelt",
-   "grund": "Das Video enthält falsche Informationen, dass Dinosaurier nicht ausgestorben seien.",
-   "bedenken": [
-    "falschinformation"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "Tc-a2kTA9AE",
-   "titel": "So entschärft die Polizei bedrohliche Situationen | PUR+",
-   "kanal": "PUR+",
-   "grund": "Das Video zeigt Polizeieinsätze mit Waffen und bedrohlichen Situationen, was für Kinder zu gewalt- und angstfördernd ist.",
-   "bedenken": [
-    "gewalt",
-    "angst"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "Xx2eDVIC8m0",
-   "titel": "Schwerer Schlag bei den Mähnenwölfen❤️🕊️ #wolf",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video berichtet über das Leiden eines Wolfes, was für Kinder zu beängstigend und traurig ist.",
-   "bedenken": [
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "_iwnhSMBIvI",
-   "titel": "Luxusschiff in Seenot🌊 | Terra X Nature",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video zeigt ein Schiff in Gefahr und Rettungsaktionen, was für jüngere Kinder zu beängstigend sein kann.",
-   "bedenken": [
-    "angst",
-    "gefaehrlich"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "JfEpfaveR2I",
-   "titel": "Das Drama der Superyacht “Bayesian” | Terra X Nature",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video zeigt ein Schiffsunglück mit Todesfällen und ist für Kinder zu verstörend und nicht kindgerecht.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "3LPjTMltKSQ",
-   "titel": "Wenn Jugendliche ins Gefängnis müssen | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video behandelt Gewalt, Kriminalität und das Leben im Jugendgefängnis, was für Kinder 4‑12 nicht geeignet ist.",
-   "bedenken": [
-    "gewalt",
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "23TjqaGraNo",
-   "titel": "Wie rettet man sich aus einem sinkenden Auto? | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video behandelt ein sehr beängstigendes Szenario eines sinkenden Autos, das für Kinder 4‑12 zu erschreckend ist.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "Gv6eCPTXKZk",
-   "titel": "Überlebenstraining: 24 Stunden in der Wüste ohne Wasser | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video behandelt gefährliche Überlebenstechniken in der Wüste, die für Kinder ungeeignet sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "S2hl-hWAFCY",
-   "titel": "Was unsere Kanalisation verstopft | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video verwendet vulgäre Ausdrücke und beschreibt eklige Inhalte, die für Kinder nicht geeignet sind.",
-   "bedenken": [
-    "sprache"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "7q_dWpfHAhQ",
-   "titel": "Wenn jede Minute bei der Lawinenrettung zählt | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Der Inhalt behandelt gefährliche Lawinen und Rettungssituationen, die für Kinder 4‑12 beängstigend sein können.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "cyCPl2weDB4",
-   "titel": "So gefährlich sind illegale Böller| Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video zeigt gefährliche Feuerwerks‑Experimente, die für Kinder ungeeignet und nachahmungsgefährlich sind.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "ONhyADW1vjw",
-   "titel": "Warum Jungen früher für den Gesang kastriert wurden | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Nicht geeignet, weil das Thema Kastration von Jungen zu verstörend und für Kinder ungeeignet ist.",
-   "bedenken": [
-    "gewalt",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-07"
-  },
-  {
-   "id": "HTZZ3aZtAkI",
-   "titel": "So töten Schlangen ihre Beute | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video zeigt detailliert, wie Schlangen ihre Beute töten, was für Kinder zu gewaltvoll und beängstigend ist.",
-   "bedenken": [
-    "gewalt",
-    "angst"
-   ],
-   "am": "2026-12-07"
   }
  ]
 }
