@@ -1,6 +1,441 @@
 {
- "stand": "2026-12-15T21:37:09.378Z",
+ "stand": "2026-12-16T13:27:08.290Z",
  "videos": [
+  {
+   "id": "fnbsWKzaTXQ",
+   "titel": "Gespenstische Weihnachten (4/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Hörspiel handelt von Gespenstern, ist beängstigend und enthält keine Lerninhalte, weshalb es für die Altersgruppe ungeeignet ist.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "U8WME9LUoco",
+   "titel": "Cheyenne und Anisa 4: Das Klassenlager im Gruselhotel | SRF Kids Hörspiele – Geschichten für Kinder",
+   "kanal": "SRF Kids",
+   "grund": "Das Hörspiel enthält gruselige und unheimliche Szenen, die für Kinder 4‑12 zu beängstigend sind.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "wE_TrQ8x8BI",
+   "titel": "Portrait Ragnar Tessloff WAS IST WAS (English subtitle)",
+   "kanal": "WAS IST WAS",
+   "grund": "Das Video ist ein englisches Interview für Erwachsene und enthält keinen kindgerechten Lerninhalt.",
+   "bedenken": [
+    "sprache",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "iVMSyz3isJg",
+   "titel": "Englisch Basics: Material-Based Writing Schritt für Schritt erklärt | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt komplexe Abitur‑Themen und ist für ältere Lernende gedacht, nicht für Grundschulkinder.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "lW_jJV9Z22Y",
+   "titel": "Essstörung: Was Insta mit meiner Magersucht zu tun hat | POV | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt das ernste Thema Essstörung mit Triggerwarnung und ist für Kinder 4‑12 nicht geeignet.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "jTpNCePMJ3I",
+   "titel": "Jurastudium trotz Armut: Wie Emily es geschafft hat! | POV | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt ein erwachsenes Thema über ein Jurastudium und soziale Ungleichheit, das für Kinder nicht passend ist.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "OnpKwYBlbtc",
+   "titel": "Von Strafunmündigkeit bis Gefängnis: Welche Strafen gibt es? | Erklär's mir | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Inhalt behandelt Strafen, Gerichte und Gefängnis, was für Grundschulkinder zu erwachsen ist.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "TMcA-NMGA7c",
+   "titel": "🔢 Mathe Basics: Quadratische Funktion - Normal- & Scheitelpunktform | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Inhalt ist für die Zielgruppe zu komplex und richtet sich an Oberstufenschüler, nicht an Kinder 4‑12.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "L6dSzSYMIQo",
+   "titel": "Geld vom Staat: Welches BAFöG ist besser? | planet schule | ARD #bafög",
+   "kanal": "planet schule",
+   "grund": "Das Thema BAföG ist zu komplex und richtet sich an ältere Jugendliche, nicht an Kinder von 4‑12.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "49fZuG-2k9k",
+   "titel": "35-Stunden-Woche?! Weniger arbeiten - mehr freie Zeit? | planet schule | ARD #wahlomat #arbeitszeit",
+   "kanal": "planet schule",
+   "grund": "Der Inhalt behandelt komplexe arbeitszeitpolitische Themen, die für Kinder 4‑12 nicht verständlich sind und kein kindgerechtes Lernziel bieten.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "OW5gZsJ_lNs",
+   "titel": "♻️Überall Plastik? Mythen, Experimente & Alternativen | Chemie einfach erklärt | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video beinhaltet das Verbrennen von Plastik und chemische Experimente, die ohne Aufsicht gefährlich sind.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "ZEc-y-mHifM",
+   "titel": "🔥 Exotherme Reaktionen: So entstehen krasse FEUER! | Chemie einfach erklärt | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video zeigt Feuer‑Experimente und pyrotechnische Vorgänge, die für Kinder zu gefährlich und teilweise beängstigend sind.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "UfKfb1kcoE8",
+   "titel": "Salem Witch Trials | Learn some history of Massachusetts Bay Colony in 1692",
+   "kanal": "Learn Bright",
+   "grund": "Das Video behandelt die Hexenprozesse mit Angst und Gewalt, was für Kinder zu verstörend ist.",
+   "bedenken": [
+    "angst",
+    "gewalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "uj6r2swPVWI",
+   "titel": "Die Humboldt-Pinguine sind zurück!",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Die Beschreibung enthält das Schimpfwort „Scheißerle“, was für die Zielgruppe nicht geeignet ist.",
+   "bedenken": [
+    "sprache"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "3kQB05MV6Bo",
+   "titel": "Türkisnaschvogel - eine Augen- und Ohrenweide",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video bietet lediglich eine ästhetische Vogelbeobachtung ohne erkennbaren Lerninhalt für die Zielgruppe.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "A4XEmL7TQog",
+   "titel": "U-Boot im Reagenzglas – ein erstaunliches Vakuum-Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment mit Vakuum und Feuer kann gefährlich nachgeahmt werden, weil keine Sicherheitshinweise gegeben sind.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "qQR82y5PnDA",
+   "titel": "Was macht Cola braun? Wir machen den Farbstoff selbst!",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment erfordert das Erhitzen von Zucker über offener Flamme, was ohne klare Sicherheitsanweisungen gefährlich ist.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "V624QUODf1A",
+   "titel": "Vakuum kann eine Flasche aufblasen?! Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment mit einer Vakuumkammer ist gefährlich, weil Kinder es ohne Aufsicht nicht nachmachen sollten.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "f_dN4_tb_S8",
+   "titel": "Kupfer frisst Alu - Alltags-Chemie-Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment verwendet Chemikalien, die Kinder nicht ohne Aufsicht nachmachen sollten.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "_AxFHEpEa1Y",
+   "titel": "Die verrückte Murmel im Luftballon! Experiment zum Nachmachen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment mit Murmel im Luftballon kann zu Verletzungen führen, weil keine Sicherheitshinweise gegeben sind.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "pcU1_Zoe8Wg",
+   "titel": "Kerze + Glas + Ballon = unerwarteter Effekt!",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment mit einer brennenden Kerze und einem Glas ist gefährlich nachzuahmen und enthält keine Sicherheitshinweise.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "pPHZ8UMCcI4",
+   "titel": "Deo in Flammen- Feuer-Effekt in Zeitlupe (Nicht nachmachen!)",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt Flammen, die mit Deospray erzeugt werden, und kann Kinder zum Nachahmen anregen – gefährlich und für Kinder ungeeignet.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "vrYxMu-Ym2E",
+   "titel": "Angstmacherei mit CO2 - Fakten zum Klimagas",
+   "kanal": "Entdecker-Lab",
+   "grund": "Der Titel und die Formulierung 'Angstmacherei' können für Kinder 4‑7 beängstigend sein, daher nicht geeignet.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "cUcOr2k2AjQ",
+   "titel": "Zucker wird zu Kohle – Gefährliches Chemie-Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein gefährliches Chemie‑Experiment mit konzentrierter Schwefelsäure, das für Kinder ungeeignet ist.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "6TtdEC4oiUw",
+   "titel": "Warum Schwefelsäure so gefährlich ist – Chemie-Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein gefährliches Chemie‑Experiment mit konzentrierter Schwefelsäure, das Kinder nicht nachmachen dürfen.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "aOCsqlaSBSY",
+   "titel": "Das schnarrende Marmeladenglas – Flammen-Experiment zum Staunen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Flammen‑Experiment mit Brennspiritus ist zu gefährlich für Kinder, weil offenes Feuer und brennbare Flüssigkeiten verwendet werden.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "xVuGk6W021c",
+   "titel": "So wandert Wärme durch Metall - Experiment zum Nachmachen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein Experiment mit offenem Feuer und brennenden Kerzen, das Kinder ohne klare Sicherheitsanweisungen nachmachen könnten.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "Xh_qMlt9Igk",
+   "titel": "Beugung am Spalt – Licht-Experiment mit Alltagsmaterialien",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment mit Laser und Rasierklingen ist für Kinder gefährlich, weil es ohne Sicherheitshinweise nachgemacht werden kann.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "hHm9ednl85I",
+   "titel": "Kerze löschen ohne Pusten – Experiment mit Kupferdraht!",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein Feuer‑Experiment, das Kinder leicht nachmachen könnten, ohne Sicherheitshinweise, daher ungeeignet.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "f1FA4A4lN9A",
+   "titel": "Magnetzauber mit Eisenpulver - Feldlinien sichtbar gemacht und Powermagnet in Öl!",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt gefährliche Experimente mit starken Magneten und Öl, die Kinder ohne Aufsicht nachmachen könnten.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "SYGbB4m_uT4",
+   "titel": "Tulpen bunt färben – einfaches Experiment zum Nachmachen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein Experiment mit Druckertinte und einem Messer, das für Kinder gefährlich sein kann.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "WQ9cz3w_WRg",
+   "titel": "Nebel selbst gemacht – Experiment mit kondensiertem Alkoholdampf",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment verwendet brennbaren Alkohol ohne Sicherheitshinweise und kann gefährlich nachgeahmt werden.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "2L6c21LYTxY",
+   "titel": "Schwarzer Tee als pH-Indikator – chemisches Experiment in der Küche",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment verwendet ätzende Chemikalien wie Abflussreiniger und ist ohne klare Sicherheitsanweisungen zu gefährlich für Kinder.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "yheEpYk4CJQ",
+   "titel": "Verblüffender Wirbelstromeffekt - Experiment zum Nachmachen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video ermutigt Kinder, ein Experiment mit starken Magneten und Metallrohren nachzumachen, das ohne Sicherheits‑Hinweise gefährlich sein kann.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "lpNmZ3exp8g",
+   "titel": "Gespenstische Weihnachten (9/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video enthält gespenstische Elemente, die bei Kindern Angst auslösen können, und ist daher nicht geeignet.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "gpKmwtvneec",
+   "titel": "AD | Let the Treasure Hunt Begin! ✨ | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video ist ein Werbe‑Clip für ein Metalldetektor‑Set und bietet keinen eigenen Lerninhalt.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "aU2UguCOj2c",
+   "titel": "Würgeschlangen - ein einziger Muskel",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video beschreibt Würgeschlangen als Angreifer, was beängstigend sein kann und Gewalt andeutet.",
+   "bedenken": [
+    "angst",
+    "gewalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "p84gXcIjwxw",
+   "titel": "Gespenstische Weihnachten (13/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Hörspiel ist gruselig, enthält Gespenster und bietet keinen Lerninhalt, daher nicht für die Zielgruppe geeignet.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "bVmR992NFSM",
+   "titel": "The Most Epic Bloopers from Weird But True! | Weirdest, Bestest, Truest | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video ist ein blooper‑Zusammenschnitt ohne Lerninhalt.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "4iTWWW6FRNE",
+   "titel": "Gespenstische Weihnachten (14/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video enthält gespenstische und gruselige Elemente und bietet keinen Lerninhalt, was für die Zielgruppe nicht geeignet ist.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "2EgLJUil0EQ",
+   "titel": "Rakete aus Haushaltspapier? Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein Feuer‑Experiment mit Papier, das Kinder leicht nachmachen könnten, ohne Sicherheitshinweise zu geben.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-16"
+  },
+  {
+   "id": "dANSEH_fQX8",
+   "titel": "Gespenstische Weihnachten (15/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video enthält gespenstische und gruselige Elemente, die für jüngere Kinder beängstigend sein können, und bietet keinen Lerninhalt.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-16"
+  },
   {
    "id": "EzFGHsOoqOU",
    "titel": "Warum gab es die französische Revolution? l WOOZLE GOOZLE",
@@ -2773,464 +3208,6 @@
    "grund": "Das Video enthält Werbung für Disney+ und weitere Episoden, was für die Zielgruppe nicht erlaubt ist.",
    "bedenken": [
     "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "RErZdXRK5xw",
-   "titel": "Did Artemis doom Orion and Kallisto?! | Greeking Out Podcast | S4 E5 FULL EP | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Nicht geeignet, weil griechische Mythen mit grausamen Schicksalen und Gewalt dargestellt werden, was für Kinder 4‑12 zu beängstigend ist.",
-   "bedenken": [
-    "angst",
-    "gewalt",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "59FXSWBomQA",
-   "titel": "Giants vs Olympians: Who Will Win?! | Greeking Out Podcast | S4 E3 FULL EP | ‪Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Der Inhalt handelt von Krieg und Kämpfen, was für Kinder zu gewalttätig ist.",
-   "bedenken": [
-    "gewalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "0aEm6aouZq4",
-   "titel": "Check out these spidey skills! 🕷️ Take that, Peter Parker! | A Real Bug's Life | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Das Video ist auf Englisch und wirbt für Disney+, was Werbung darstellt.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "9M97tWj-c5M",
-   "titel": "Tom Hiddleston is the Oracle of Pompeii🌋| Greeking Out Podcast | SPECIAL EDITION EP | ‪Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Der Inhalt ist ein englischsprachiges Podcast‑Interview mit einem erwachsenen Gast und zu komplex für die Zielgruppe.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "erwachsenenthemen",
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "7jXkc8bKB0Y",
-   "titel": "Lina Larissa Strahl: Fame, Fans und die Schattenseiten – Interview | PUR+",
-   "kanal": "PUR+",
-   "grund": "Das Interview behandelt das Leben einer Sängerin, Stress und Schattenseiten, bietet keinen kindgerechten Lerninhalt.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "MUp1Xvvcv8o",
-   "titel": "Bill und Tom Kaulitz im Interview: Kennen sie DIESE Jugendwörter? | logo!-Nachrichten vom 03.12.26",
-   "kanal": "logo!",
-   "grund": "Das Video enthält einen Bericht über einen Drohnenangriff auf die deutsche Botschaft in Kiew, was für Kinder zu gewalt‑ und erwachsenenthemenhaft ist.",
-   "bedenken": [
-    "gewalt",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "8uKuPgGx1GY",
-   "titel": "Dieser Handfartist kann mit seinen Händen Weihnachtslieder furzen | logo!-Nachrichten vom 28.11.26",
-   "kanal": "logo!",
-   "grund": "Das Video enthält alberne Furzgeräusche und politische Protestthemen, die nicht kindgerecht sind.",
-   "bedenken": [
-    "sprache",
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "NbaFFtlTv0Q",
-   "titel": "Thanksgiving-Parade in New York muss wegen Sturm verschoben werden | logo!-Nachrichten vom 26.11.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt aktuelle Nachrichten, politische Diskussionen und Werbung für veganes Fleisch, was für Grundschulkinder ungeeignet ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "b2P0xxI6wTo",
-   "titel": "Heute ist Orange Day, der internationale Tag gegen Gewalt an Frauen | logo!-Nachrichten vom 25.11.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Gewalt an Frauen und politische Themen, die für Grundschulkinder nicht geeignet sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "gewalt",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "gdj4_wSCxjE",
-   "titel": "Ehrlich Brothers pranken Fußballtrainer! | logo!-Nachrichten vom 19.11.26",
-   "kanal": "logo!",
-   "grund": "Das Video mischt kindliche Streiche mit komplexen politischen Themen, die nicht für die Altersgruppe geeignet sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "MFw49sFxwM0",
-   "titel": "So lebt Dahlia aus der Mädchen-WG mit ihrer Krankheit | logo!-Nachrichten vom 14.11.26",
-   "kanal": "logo!",
-   "grund": "Nicht geeignet, weil das Video neben Diabetes auch politische Themen und ein Schiffsunglück behandelt, was für Kinder zu erwachsen und beängstigend ist.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "angst"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "4niKvgR6MV0",
-   "titel": "Australien: Nach tagelanger Suche konnte 17-Jähriger gefunden werden| logo!-Nachrichten vom 12.11.26",
-   "kanal": "logo!",
-   "grund": "Nicht geeignet, weil die Themen vermisster Jugendlicher und falsche Bombendrohungen für Kinder 4‑12 beängstigend sind und kein kindgerechter Lerninhalt vorhanden ist.",
-   "bedenken": [
-    "angst",
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "yMc2gw6KhYQ",
-   "titel": "Hilfe für verletzten Adler: Wie dieser Vogel ein Ersatzbein bekam | logo!-Nachrichten vom 08.11.26",
-   "kanal": "logo!",
-   "grund": "Das Video kombiniert ein Tier-Assistenzthema mit Berichten über Krieg und Flut, was für Kinder zu beängstigend und erwachsen ist.",
-   "bedenken": [
-    "gewalt",
-    "erwachsenenthemen",
-    "angst"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Yr-vbeUENGQ",
-   "titel": "Schon wieder Hacker-Angriffe auf Supermärkte in Europa | logo!-Nachrichten vom 05.11.26",
-   "kanal": "logo!",
-   "grund": "Das Video berichtet über Hackerangriffe, was für Kinder beängstigend sein kann und bietet keinen klaren Lerninhalt.",
-   "bedenken": [
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "2YguUmcZdDk",
-   "titel": "Wie leben US-amerikanische Kinder? Mit euren Fragen durch die USA | logo! extra",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Themen wie Waffen und Politik, die für die Altersgruppe zu komplex und potenziell beängstigend sind.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "hoP83WEIaSo",
-   "titel": "Warum die Proteste junger Menschen nicht überall friedlich blieben | logo!-Nachrichten vom 01.11.26",
-   "kanal": "logo!",
-   "grund": "Das Video erklärt gewaltsame Proteste und politische Konflikte, was für die Zielgruppe zu verstörend und erwachsen ist.",
-   "bedenken": [
-    "gewalt",
-    "erwachsenenthemen",
-    "angst"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Ls9yj7rzRSo",
-   "titel": "Warum heute junge Menschen in ganz Deutschland protestiert haben | logo!-Nachrichten vom 31.10.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt politische Proteste und ein Ebola‑Update, Themen, die für die Altersgruppe zu erwachsen und beängstigend sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "angst"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "hl0aQM7WzTM",
-   "titel": "Schweres Zugunglück in Spanien: Was bisher bekannt ist | logo!-Nachrichten vom 28.10.26",
-   "kanal": "logo!",
-   "grund": "Das Video berichtet von einem schweren Zugunglück mit vielen Toten und politischen Themen, was für Kinder zu beängstigend und erwachsen ist.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "S03n8Dct6HQ",
-   "titel": "Sturmtief über Deutschland sorgt am Wochenende für Chaos | logo!-Nachrichten vom 26.10.26",
-   "kanal": "logo!",
-   "grund": "Das Video berichtet über ein Sturmtief und einen Schiffscrash, was für Kinder zu beängstigend und nicht lehrreich ist.",
-   "bedenken": [
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "egYNKpsZTwI",
-   "titel": "Annabelle lebt mit ME/CFS - Long Covid in der schwersten Form | logo!-Nachrichten vom 18.10.26",
-   "kanal": "logo!",
-   "grund": "Das Thema behandelt schwere Krankheiten und Waldbrände, was für die Zielgruppe zu erwachsen und belastend ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Wn2g2tg9cx0",
-   "titel": "Plötzlicher Reichtum und Suchtgefahr: Warum Lotto riskant sein kann | logo!-Nachrichten vom 14.10.26",
-   "kanal": "logo!",
-   "grund": "Das Thema Lotto und Glücksspiel ist für Kinder ungeeignet, zudem werden erwachsene Themen wie Steuerpolitik behandelt.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Ka27ENSlsGQ",
-   "titel": "Weltlehrertag: Eure Meinung zu diesem so wichtigen Job! | logo!-Nachrichten vom 05.10.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt politische Themen, Krieg und Nachrichten für Erwachsene, was für Kinder 4‑12 zu komplex und beängstigend ist.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "angst"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "rcPz7H3Ivtc",
-   "titel": "Rassistische Beleidigungen und Hass gegen Nationalspieler | logo!-Nachrichten vom 04.10.26",
-   "kanal": "logo!",
-   "grund": "Das Thema Rassismus und Hass kann für Kinder zu belastend sein und es könnten beleidigende Ausdrücke vorkommen.",
-   "bedenken": [
-    "sprache",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "DuGdCnaFh8c",
-   "titel": "Bundesweit protestieren Schüler gegen Wehrpflicht | logo!-Nachrichten vom 25.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Schülerproteste gegen die Wehrpflicht und Kriegsthemen, die für die Altersgruppe zu komplex und potenziell beängstigend sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "angst"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "K1ny1Zd8X2o",
-   "titel": "Demenz: Maris lässt Oma nicht allein | logo!-Nachrichten vom 23.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Demenz, UN‑Debatten und Krieg im Gazastreifen, Themen, die für Kinder zu belastend sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "hqhIkUesDmo",
-   "titel": "Keiner hört mehr zu?! Trumps Streit mit den Medien | logo!-Nachrichten vom 22.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt politische Kontroversen, die für die Zielgruppe zu komplex und nicht kindgerecht sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "rR-T1YcDzEI",
-   "titel": "Nach Wahlniederlagen: Wie geht es weiter mit Kanzler Merz? | logo!-Nachrichten vom 21.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt komplexe Wahl‑ und Politikthemen, die für Kinder zu erwachsen sind und keinen klaren Lerninhalt bieten.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "j9_qHs9e6Xg",
-   "titel": "Neue Katzenart in Bolivien entdeckt | logo!-Nachrichten vom 19.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt aktuelle politische Nachrichten und Demonstrationen, die nicht kindgerecht sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "RnLf-US0YvQ",
-   "titel": "Zu heiß und zu trocken: Das hat Folgen für Mücken | logo!-Nachrichten vom 13.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Mobbing und persönliche Schicksale, was für die Zielgruppe zu erwachsen ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "X6Eu7tQf5z0",
-   "titel": "Neue Ermittlungen zu Sprengstoff-Drohnen an Flughafen | logo!-Nachrichten vom 01.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Terroranschläge mit Sprengstoff und Flutkatastrophen, was für Kinder zu beängstigend und ungeeignet ist.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Rv3gprEy1bQ",
-   "titel": "Battle um Coolness: Das steckt hinter dem Trend \"Aura Farming\" | logo!-Nachrichten vom 31.08.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt aktuelle politische Themen und Wahlkampf, was für die Altersgruppe nicht geeignet ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "dXnBIBFNgHM",
-   "titel": "Sollte man mit der AfD reden? | logo! no.front",
-   "kanal": "logo!",
-   "grund": "Das Thema politische Diskussion über die AfD ist für Kinder zu komplex und enthält kontroverse Inhalte.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "rfXU8qkUN18",
-   "titel": "Ein Tag als Industriekletterin | Hallo, was machst Du?",
-   "kanal": "ORF Kids: Hallo, was machst Du?",
-   "grund": "Das Video zeigt gefährliche Kletteraktionen ohne klare Sicherheitshinweise und könnte zum Nachahmen anregen.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "6vIjZFYwSv4",
-   "titel": "Ein neuer Anlauf bei den Koalas (Folge 1205) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video bietet keine klaren Lerninhalte und enthält eher Unterhaltung über Tierbeziehungen, die für den Unterricht ungeeignet sind.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "9Vd_k1THde0",
-   "titel": "Die WM-Arakel (Folge 1183) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video enthält keine Lerninhalte, sondern nur ein unterhaltsames Zootier‑Talk‑Show‑Format, das für den Unterricht nicht geeignet ist.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "XYqBR-mT3QA",
-   "titel": "Tragischer Unfall bei den Lippenbären (Folge 373) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video zeigt einen tragischen Unfall eines Babys, was zu Angst führen kann und keinen Lernwert hat.",
-   "bedenken": [
-    "angst",
-    "gewalt",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "ax5_rvVEPiQ",
-   "titel": "Der Draufgänger unter den Elefanten (Folge 358) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video enthält sexuelle Anspielungen beim Beschreiben des Paarungsverhaltens von Elefanten, was für Kinder ungeeignet ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "s_lTqsn-65A",
-   "titel": "Panda Lilo bricht aus dem Zoo Leipzig aus! (Folge 345) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Nicht geeignet, weil es eine dramatische Fluchtsituation mit Tierarzt und Tranquillisierpfeil zeigt, was Angst und Gewalt vermitteln kann.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "wIcWdo5pLVI",
-   "titel": "So entstehen Mumien | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video behandelt Leichenteile und Mumien, was für Kinder zu gruselig sein kann.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "6tHUNpuAEU8",
-   "titel": "Stand hier die erste Brauerei der Welt? | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video behandelt Alkohol und Brauprozesse, was für Kinder nicht geeignet ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "xirc-WBKqng",
-   "titel": "Wasser kocht bei Raumtemperatur?! Experiment zum Nachmachen",
-   "kanal": "Entdecker-Lab",
-   "grund": "Das Experiment ermutigt zum Nachmachen mit einer Spritze, was ohne Aufsicht gefährlich sein kann.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "c6Tzb9X3iWM",
-   "titel": "Spiritus + Plastikflasche = Raketenstart! Experiment zum Nachmachen",
-   "kanal": "Entdecker-Lab",
-   "grund": "Das Video zeigt ein gefährliches Experiment mit Brennspiritus und Feuer, das Kinder nachmachen könnten.",
-   "bedenken": [
-    "gefaehrlich"
    ],
    "am": "2026-12-12"
   }
