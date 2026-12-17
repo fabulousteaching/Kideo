@@ -1,6 +1,382 @@
 {
- "stand": "2026-12-16T13:27:08.290Z",
+ "stand": "2026-12-17T08:23:46.407Z",
  "videos": [
+  {
+   "id": "8HuU0kr6rYs",
+   "titel": "🗽Kommt mit mir nach Big Apple! | Lily’s Diary | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Nicht geeignet, weil das Video keinen Lerninhalt bietet und eher Unterhaltung mit Konsumhinweisen enthält.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "werbung"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "8q4GphjUDt8",
+   "titel": "Mathe Aufbaukurs: Grenzwerte im Unendlichen bei ganzrationalen Funktionen | kolleg24 | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Inhalt zu Grenzwerten im Unendlichen ist zu komplex für die Altersgruppe 4‑12 und bietet keinen altersgerechten Lernwert.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "nwScENQiQg8",
+   "titel": "Mathe Aufbaukurs: Nullstellen mit Polynomdivision bestimmen! | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Inhalt behandelt fortgeschrittene Mathematik wie Polynomdivision, die für Kinder von 4‑12 Jahren zu komplex ist.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "vEznX5icFOs",
+   "titel": "Wie spüren Hunde Drogen auf? | Frage trifft Antwort | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt das Thema Drogen (Haschisch) und ist damit nicht kindgerecht.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "cpwcPN-jdLA",
+   "titel": "🎃 Mein spooky Halloween Wochenende | Lily’s Diary | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video ist ein englisches Halloween‑Vlog ohne Lerninhalt und enthält gruselige Elemente, die für jüngere Kinder ungeeignet sind.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "angst"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "THrC92_hhI0",
+   "titel": "☀️ Was hat Tybee Island zu bieten? | Lily’s Diary | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Vlog bietet keinen klaren Lerninhalt für die Zielgruppe und ist eher ein persönlicher Reisebericht.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "ivXuAgFh8W8",
+   "titel": "Flüchtling in Deutschland: Saadat teilt seine persönliche Geschichte! | POV | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt Krieg, Flucht und Gewalt, was für Kinder 4‑12 zu belastend ist.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen",
+    "gewalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "caDxsc1eWRc",
+   "titel": "🤖 Schlauer lernen mit KI: So geht’s! | Erklär's mir | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video erklärt KI‑Hilfen für die Schule, richtet sich aber an ältere Schüler und enthält keine altersgerechten Inhalte für 4‑12‑Jährige.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "G7vJVYclvkA",
+   "titel": "Selina erzählt: Niemand hat gesehen, wie schlecht es mir wirklich ging! | POV | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt Depressionen und Angststörungen, Themen, die für Kinder 4‑12 zu ernst und beängstigend sind.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "yz8uRhB2d_I",
+   "titel": "Deutsch Basics: Erzähltechniken in epischen Texten | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Inhalt behandelt komplexe Erzähltechniken für das Abitur und ist für Kinder 4‑12 nicht verständlich.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "NyGNH4PTF6c",
+   "titel": "Luis erzählt: Warum ich für das Klima alles riskiere! | POV | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt erwachsene Themen wie Proteste, Gerichtsverfahren und Bedrohungen, die für Kinder 4‑12 zu beängstigend sind.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "GSbeXhalIsA",
+   "titel": "Nico erzählt: Aufwachsen mit Alkoholsucht in der Familie! | POV | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt das schwere Thema Alkoholabhängigkeit in der Familie und den damit verbundenen Verlust, was für Kinder 4‑12 zu belastend ist.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "angst"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "TjnFjXf4Wyc",
+   "titel": "Deutsch Basics: Stoffsammlung für Erörterungen! | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video erklärt Methoden zur Erörterung, die für Grundschulkinder zu anspruchsvoll sind.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "zkiCuztkt-Q",
+   "titel": "Deutsch Basics: Problemstellung in der Erörterung formulieren | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Inhalt richtet sich an Jugendliche und behandelt das Schreiben einer Erörterung, was für Kinder von 4‑12 Jahren zu komplex ist.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "Dxbo3C53epg",
+   "titel": "Cookies - kinderleicht! Kekse aus den USA | Rezepte aus aller Welt",
+   "kanal": "Kinderweltreise",
+   "grund": "Das Backrezept erfordert einen Ofen und fehlt eine klare Aufsichtshinweis, wodurch es für Kinder unsicher ist.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "c9fxySo8QYg",
+   "titel": "Rezepte aus aller Welt: Banana Fritters aus Jamaika - einfach und schnell",
+   "kanal": "Kinderweltreise",
+   "grund": "Das Kochvideo zeigt das Frittieren von Bananen, was für Kinder gefährlich sein kann, weil keine Sicherheitshinweise gegeben werden.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "od0fvelwPdc",
+   "titel": "24 Stunden im Zeitraffer: Wie Kupfersulfat Aluminium zerfrisst - Experiment zum Nachmachen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Nicht geeignet, weil das chemische Experiment mit Kupfersulfat und Aluminium gefährlich ist und keine klaren Sicherheitsanweisungen gibt.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "BCU0385KfQc",
+   "titel": "Sauer Regen mit Wunderkerze - Experiment zum Nachmachen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein Experiment mit einer Wunderkerze und Chemikalien, das für Kinder gefährlich nachzumachen ist.",
+   "bedenken": [
+    "gefaehrlich",
+    "angst"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "8JRba-Akj_U",
+   "titel": "Leuchtender Schnee im Wasserglas – ein verblüffendes Lichtexperiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment verwendet zerkleinertes Vitaminpulver, das Kinder nachmachen könnten, ohne Sicherheitshinweise – Gefahr von Verschlucken oder falscher Handhabung.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "f4y_EFcbXzQ",
+   "titel": "Kann man ein Sieb wasserdicht machen? Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein Experiment mit offener Flamme und Ruß, das ohne Sicherheitshinweise nachgeahmt werden könnte und daher gefährlich ist.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "SgfEpun03Qk",
+   "titel": "Warum sprudelt das plötzlich wieder? Chemie-Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das gezeigte Chemie‑Experiment verwendet gefährliche Säure und ist nicht zum Nachmachen geeignet, was für Kinder riskant ist.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "aEsKW_CdAUo",
+   "titel": "Warum Kaffee geröstet wird – Ein Experiment zum Mitmachen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video enthält ein Röster-Experiment mit offener Hitze, das ohne klare Sicherheitsanweisungen gefährlich nachgeahmt werden kann.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "e-LPgkYbl9g",
+   "titel": "Wassertropfen-Mikroskop: So einfach kannst du Zellen sehen - Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video verwendet einen Laserpointer, dessen unsachgemäße Nutzung für Kinder gefährlich sein kann.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "2JyVmg_lfLA",
+   "titel": "Warum läuft das Wasser nicht raus? Zentrifugalkraft Experiment!",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment kann gefährlich sein, weil Kinder es ohne Aufsicht nachmachen könnten.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "LC9cEjosHdg",
+   "titel": "Feuer-Stopp durch Gitter - so funktioniert eine Grubenlampe - Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt ein offenes Feuer, das Kinder nachmachen könnten, ohne klare Sicherheitshinweise.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "ecs4Ms_NohU",
+   "titel": "Was ist stärker? 1 Magnet oder 4 auf einmal? Eisenpulver-Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Magnet‑Experiment ist gefährlich, weil starke Magnete und Eisenpulver verwendet werden und es keine sicheren Anleitungen gibt.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "83quR6k4-7Y",
+   "titel": "CO2-Experimente bei der Kinderfeuerwehr",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das CO₂‑Experiment beinhaltet offene Flammen und chemische Reaktionen ohne ausreichende Sicherheitshinweise.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "E9ED2nnKkSE",
+   "titel": "Lavalampe mit Gelperlen – bekanntes Experiment einmal anders",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment verwendet Brausetabletten und Öl ohne Sicherheitshinweise und könnte gefährlich nachgeahmt werden.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "pslVJ3oGrTM",
+   "titel": "Rotes Leuchten mit Olivenöl - Experiment zum Nachmachen",
+   "kanal": "Entdecker-Lab",
+   "grund": "Nicht geeignet, weil das Experiment zum Nachmachen ohne ausreichende Sicherheitshinweise gefährlich sein kann.",
+   "bedenken": [
+    "keine"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "-4iOivTjuCA",
+   "titel": "Wie schmeckt CO2? Küchen-Experiment",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Experiment zum Schmecken von CO₂ ist gefährlich, weil Kinder das Gas einatmen könnten, und es fehlen Sicherheitshinweise.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "uNrvSsh4jyI",
+   "titel": "Gespenstische Weihnachten (7/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video handelt von Gespenstern und ist für jüngere Kinder zu gruselig, es bietet keinen Lerninhalt.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "fCNYJSQQ6N8",
+   "titel": "Kokeln mit Chips, Mandeln und Spekulatius – was brennt am besten?",
+   "kanal": "Entdecker-Lab",
+   "grund": "Das Video zeigt das Anzünden von Lebensmitteln mit offener Flamme, was gefährlich nachgeahmt werden kann.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "MxVSwwnNRNo",
+   "titel": "SRF Kids News: Wo erhältst du Hilfe bei Schwierigkeiten zu Hause? | Nachrichten für Kinder",
+   "kanal": "SRF Kids",
+   "grund": "Das Video behandelt das Thema häusliche Gewalt und kann für Kinder bis 12 Jahre zu belastend sein.",
+   "bedenken": [
+    "gewalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "0QfgwQxk6ds",
+   "titel": "Gespenstische Weihnachten (16/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video enthält gespenstische Inhalte, die für Kinder 4‑12 beängstigend sein können und bietet keinen klaren Lernwert.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "YOdl1jaR2GQ",
+   "titel": "Gespenstische Weihnachten (17/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video enthält gruselige Geistergeschichten, die Angst auslösen können und ist nicht kindgerecht für die Altersgruppe 4‑12.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-17"
+  },
+  {
+   "id": "1MLjcs3FihM",
+   "titel": "Gespenstische Weihnachten (16/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video enthält gruselige Geistergeschichten, die für jüngere Kinder beängstigend sein können und bietet keinen Lerninhalt.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-17"
+  },
   {
    "id": "fnbsWKzaTXQ",
    "titel": "Gespenstische Weihnachten (4/24) – Adventskalender",
@@ -2826,390 +3202,6 @@
     "erwachsenenthemen"
    ],
    "am": "2026-12-13"
-  },
-  {
-   "id": "PkY8IKgIkKo",
-   "titel": "Revolutionärer Impfstoff – wie der erste Piks die Welt veränderte | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Nicht geeignet, weil das Video ein verstörendes historisches Experiment an einem Kind beschreibt und damit Angst auslösen kann.",
-   "bedenken": [
-    "gewalt",
-    "angst"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "TDBYI81pJW8",
-   "titel": "Darum hängt dein Leben von Fröschen ab! | Terra X",
-   "kanal": "Terra X Nature",
-   "grund": "Der Film zeigt verstörende Szenen wie Frösche, die sich selbst die Knochen brechen, und betont gefährliche Eigenschaften, was für Kinder 4‑12 zu beängstigend ist.",
-   "bedenken": [
-    "gewalt",
-    "angst"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "qfihCKA2K48",
-   "titel": "Diese Drogen steckten früher in Arzneien | Terra X plus",
-   "kanal": "Terra X Nature",
-   "grund": "Das Video behandelt Drogen und Sucht, Themen, die für Kinder zu erwachsen und gefährlich sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "gefaehrlich"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "pFhyRcVu0-Y",
-   "titel": "Für Kinder erklärt: Warum gibt es Krieg in Syrien? Warum fliehen die Menschen aus Syrien?",
-   "kanal": "Kinderweltreise",
-   "grund": "Das Video behandelt den Syrien‑Krieg, enthält Gewalt‑ und Angstthemen und ist zu komplex für Grundschulkinder.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "McFILWtEhN4",
-   "titel": "Für Kinder erklärt: Leben in Afghanistan heute - Warum flüchten Menschen aus Afghanistan?",
-   "kanal": "Kinderweltreise",
-   "grund": "Der Inhalt behandelt Krieg, Flucht und Drogen, was für Kinder zu beängstigend ist.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "nrlVdu2WV64",
-   "titel": "Politikwissenschaftlerin beantwortet eure Fragen zur Wahl | logo!-Nachrichten vom 09.12.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt aktuelle Politik und Wahlthemen, die für Kinder zu komplex und nicht kindgerecht sind.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "VUnQlhosBXM",
-   "titel": "Welche Farbe hat das Licht? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video wirbt für die TOGGO‑App und stellt damit Werbung in den Vordergrund.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "HAxTpfY8YWI",
-   "titel": "Was ist euer Lieblingssnack? 😋 #woozlegoozle #ranking",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video dient hauptsächlich Werbung für die TOGGO‑App und enthält keinen erkennbaren Lerninhalt.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "dME8EFZmR6Q",
-   "titel": "Hallo Elefant - Basteln und Experiment mit Papier & Spot Konfettikanone | Der Elefant | WDR",
-   "kanal": "Der Elefant",
-   "grund": "Das Video zeigt ein Experiment mit einer Konfettikanone ohne Sicherheitshinweise, was gefährlich nachgeahmt werden könnte.",
-   "bedenken": [
-    "keine"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "HHYK-9On_MY",
-   "titel": "Wer freut sich schon auf Weihnachten 😍 #lebkuchen #woozlegoozle",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video ist nur ein kurzer Werbe‑Teaser ohne Lerninhalt und wirbt für die TOGGO‑App.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "x76OUBieCFc",
-   "titel": "Wie wird aus einer kleinen Quelle ein großer Fluss? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video zeigt riskante Experimente am reißenden Fluss und bewirbt die TOGGO‑App, daher ungeeignet für Kinder.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "VOkY2ulBeM4",
-   "titel": "Wie sprechen Pferde miteinander? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Nicht geeignet, weil das Video hauptsächlich Werbung für eine App enthält und keinen klaren Lerninhalt bietet.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "vynj0J09Pgc",
-   "titel": "Warum bekommen wir eine Gänsehaut? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video enthält Werbung für die TOGGO‑App und bietet keinen klaren Lerninhalt für Kinder.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "ssGTAqQZ4mw",
-   "titel": "Woher weiß man, wie es im Mittelalter aussah? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Der Inhalt enthält unklare, potenziell gruselige Formulierungen und wirkt werblich, ohne klaren Lernwert.",
-   "bedenken": [
-    "angst",
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "T3eBoD8H3Xg",
-   "titel": "Warum tanzen alle in TikTok-Videos? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video bewirbt die TOGGO‑App und behandelt TikTok‑Trends, was Werbung und für das Alter ungeeignet ist.",
-   "bedenken": [
-    "werbung",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "VxH83EjA85s",
-   "titel": "Warum ist Obst süß? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video bewirbt die TOGGO‑App und enthält Werbung, daher nicht kindgerecht.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Zr3r-f0gjgs",
-   "titel": "Warum können Hunde so gut riechen? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video enthält keine sachlichen Informationen, sondern ein wirres Koch‑ und Abenteuer‑Skript und dient nur der Werbung.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "FbM4xBHreGc",
-   "titel": "Wie begrüßt man sich in Japan? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video stellt die Begrüßung in Japan vor, bewirbt aber stark die TOGGO‑App, sodass Werbung im Mittelpunkt steht.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "wiLvLJ52v84",
-   "titel": "Warum ist nicht jeder Wald im Regen ein \"Regenwald\"? 🌧️🌳l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video enthält Werbung für die TOGGO‑App und stellt damit keinen reinen Lerninhalt dar.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "xkumKgNhPp8",
-   "titel": "Woozle popelt natürlich nie! 🙆",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video enthält keinen erkennbaren Lerninhalt und dient nur der Unterhaltung ohne pädagogischen Mehrwert.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "67NLgCts6mc",
-   "titel": "Je mehr Zähne, desto besser 😁🦖 #dino #woozle",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video enthält keine erkennbaren Lerninhalte oder eine kindgerechte Geschichte.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "xiGxuxz71e0",
-   "titel": "Was ist ein Kiwi? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Das Video wirbt für die TOGGO‑App, enthält gefährliche Experimente und bietet keinen klaren Lerninhalt.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "CexYCKe4M-U",
-   "titel": "Schlüpft aus jedem Ei ein Küken? l WOOZLE GOOZLE",
-   "kanal": "Woozle Goozle",
-   "grund": "Nicht geeignet, weil das Video Werbung für die TOGGO‑App enthält und zu Experimenten ohne Sicherheitshinweise auffordert.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Xu0Vk9rurQU",
-   "titel": "#SayHi 2026: Mitmach-Video Nr. 3 zu «Alli zäme» von ILKO ◉ | Kindervideos | SRF Kids",
-   "kanal": "SRF Kids",
-   "grund": "Das Video zeigt nur Tanzclips ohne erklärenden Lerninhalt.",
-   "bedenken": [
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "sMqvC3bGYVg",
-   "titel": "#SayHi 2026: ILKO: «Musik ist mein Leben, Fussball meine Therapie» ◉ | Kindervideos | SRF Kids",
-   "kanal": "SRF Kids",
-   "grund": "Nicht geeignet, weil das Thema Flucht und schwierige Lebenssituationen für die Altersgruppe zu erwachsen ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "CExCMiVtiJI",
-   "titel": "SRF Kids Inside 🏍️ S8 1/4: MX-Academy – Gas geben auf der Rennstrecke | Kindervideos",
-   "kanal": "SRF Kids",
-   "grund": "Motocross kann gefährlich sein und das Video gibt keine Sicherheitshinweise, daher ungeeignet für Kinder.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "YgVsXk6Ns3g",
-   "titel": "Tobis Dschungel-Abenteuer: Tricks beim 3. Checker-Kinofilm | Checker Tobi | BR",
-   "kanal": "Checker Welt",
-   "grund": "Das Video ist ein Trailer/Ankündigung ohne eigenen Lerninhalt.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "sZfCnN-qkmw",
-   "titel": "Du bist kein Werwolf Folge 6",
-   "kanal": "Wissen macht Ah!",
-   "grund": "Das Video behandelt Pubertät und Beziehungsratschläge, was für Kinder unter 12 zu erwachsen ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "UEr5GSqOff8",
-   "titel": "WAS IST WAS Spinnen: Spinnen erforschen",
-   "kanal": "WAS IST WAS",
-   "grund": "Das Video dient hauptsächlich der Werbung für eine DVD und enthält Kaufaufrufe, daher nicht für die Lernsuche geeignet.",
-   "bedenken": [
-    "werbung",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Xakbw3sQcd0",
-   "titel": "Loki Turns into a Bird to Fix His Mess | Greeking Out Podcast | S5 E4 FULL EP | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Enthält mythologische Gewalt, Entführungen und beängstigende Themen, die für Kinder 4‑12 nicht geeignet sind.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "w4n93HV5i-Q",
-   "titel": "The One Where a Marble Statue Comes to Life | Greeking Out Podcast | S5 E2 FULL EP | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Die Geschichte von Pygmalion und Galatea enthält romantische und mythologische Themen, die für Grundschulkinder ungeeignet sind.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "aPKGR4MQlXw",
-   "titel": "Space Rockets and Sneakers 🚀👟 | Made in a Day Full Episode | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Das Video wirbt für Marken und Produkte und ist kein reiner Lerninhalt für Kinder.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "Xt90Af7_0i8",
-   "titel": "Persephone's Trip to the Underworld Explained | Greeking Out Podcast | S5 E1 FULL EP | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Der Podcast behandelt die griechische Unterwelt, was für jüngere Kinder zu gruselig sein kann.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "zB7yHqfAYlA",
-   "titel": "Ancient Olympics had CHEATERS?! 🏛️🏅 | Greeking Out Podcast | S4 E8 FULL EP | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Der englische Inhalt behandelt Bestechung und unpassende Kleidung, was für Grundschulkinder nicht geeignet ist.",
-   "bedenken": [
-    "sprache",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "nrpF_O269s4",
-   "titel": "Will Gilgamesh Find the Key to Eternal Life?! | Greeking Out Podcast | S4 E6 FULL EP | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Der Podcast über Gilgamesch enthält gruselige Unterwelt‑Szenen und schwere Themen, die für die Altersgruppe zu beängstigend sind.",
-   "bedenken": [
-    "angst",
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-12"
-  },
-  {
-   "id": "DrtV9bCD0uc",
-   "titel": "Penguin vs. Penguin: Battle of the Coolest! | Whoa Factor | Nat Geo Kids",
-   "kanal": "Nat Geo Kids",
-   "grund": "Das Video enthält Werbung für Disney+ und weitere Episoden, was für die Zielgruppe nicht erlaubt ist.",
-   "bedenken": [
-    "werbung"
-   ],
-   "am": "2026-12-12"
   }
  ]
 }
