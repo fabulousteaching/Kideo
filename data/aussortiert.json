@@ -1,6 +1,47 @@
 {
- "stand": "2026-12-17T08:23:46.407Z",
+ "stand": "2026-12-18T08:09:54.070Z",
  "videos": [
+  {
+   "id": "acNo1Ht6Yj0",
+   "titel": "DIY zu Weihnachten für Kinder - Weihnachtslicht basteln | Der Elefant | WDR",
+   "kanal": "Der Elefant",
+   "grund": "Das Basteln eines Weihnachtslichts erfordert den Umgang mit heißen Gegenständen, ohne klare Sicherheitshinweise, was gefährlich sein kann.",
+   "bedenken": [
+    "gefaehrlich"
+   ],
+   "am": "2026-12-18"
+  },
+  {
+   "id": "6ByzJh1JxP8",
+   "titel": "Gespenstische Weihnachten (18/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Die Geschichte handelt von Gespenstern und ist für jüngere Kinder zu gruselig.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-18"
+  },
+  {
+   "id": "NfJ0UTL9zgU",
+   "titel": "Strafe wegen Suchtgefahr: Deshalb muss TikTok nun zahlen | logo!-Nachrichten vom 17.12.26",
+   "kanal": "logo!",
+   "grund": "Das Thema Suchtgefahr bei TikTok ist ein erwachsenes Thema und nicht für Kinder geeignet.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-18"
+  },
+  {
+   "id": "XtFAIE5iqXU",
+   "titel": "Warum steht an Weihnachten ein Baum im Wohnzimmer? | logo!-Nachrichten vom 16.12.26",
+   "kanal": "logo!",
+   "grund": "Das Video mischt kindliche Weihnachtsgeschichte mit komplexen politischen Themen wie Freihandelsabkommen und dem Israel‑Palästina‑Konflikt, die für die Zielgruppe ungeeignet sind.",
+   "bedenken": [
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-18"
+  },
   {
    "id": "8HuU0kr6rYs",
    "titel": "🗽Kommt mit mir nach Big Apple! | Lily’s Diary | planet schule | ARD",
@@ -363,17 +404,6 @@
    "grund": "Das Video enthält gruselige Geistergeschichten, die Angst auslösen können und ist nicht kindgerecht für die Altersgruppe 4‑12.",
    "bedenken": [
     "angst"
-   ],
-   "am": "2026-12-17"
-  },
-  {
-   "id": "1MLjcs3FihM",
-   "titel": "Gespenstische Weihnachten (16/24) – Adventskalender",
-   "kanal": "SRF Kids",
-   "grund": "Das Video enthält gruselige Geistergeschichten, die für jüngere Kinder beängstigend sein können und bietet keinen Lerninhalt.",
-   "bedenken": [
-    "angst",
-    "kein_lerninhalt"
    ],
    "am": "2026-12-17"
   },
@@ -3169,37 +3199,6 @@
    "bedenken": [
     "gewalt",
     "angst"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "PcdN92nhLpc",
-   "titel": "Seebär Tommy muss den Zoo Leipzig verlassen (Folge 362) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video zeigt Tierkämpfe und Krankheiten, was für Grundschulkinder zu beängstigend sein kann.",
-   "bedenken": [
-    "angst",
-    "gewalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "2ZGONeA5pyw",
-   "titel": "Löwin Luena beim Frauenarzt (Folge 343) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video zeigt innere tierische Anatomie und Narkose, was für Kinder 4‑12 zu beängstigend ist.",
-   "bedenken": [
-    "angst"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "6BT2TeMQdZ4",
-   "titel": "Nancy - Das neue Pustelschwein aus England (Folge 342) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Die Geschichte behandelt Zucht‑ und Paarungsrivalitäten bei Schweinen, was für Kinder zu erwachsenen Themen und potenziell unangemessen ist.",
-   "bedenken": [
-    "erwachsenenthemen"
    ],
    "am": "2026-12-13"
   }
