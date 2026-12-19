@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-18T08:09:54.070Z",
+ "stand": "2026-12-19T07:50:46.506Z",
  "videos": [
+  {
+   "id": "Vz0mUijAYD8",
+   "titel": "Wer kommt auf die 1? 😱😍",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video bietet keinen erkennbaren Lerninhalt und ist nur ein kurzer Unterhaltungsclip.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-19"
+  },
+  {
+   "id": "pJMlM35787c",
+   "titel": "Gespenstische Weihnachten (19/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Der Inhalt ist gruselig, behandelt Tod und Gespenster und ist daher nicht kindgerecht.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-19"
+  },
+  {
+   "id": "nqfIkYX1_FQ",
+   "titel": "Jörg Gräsers gefährliche Gemüse-Kobra (Folge 472) | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video enthält eine fiktive, beängstigende Kobra aus Gemüse und bietet keinen klaren Lerninhalt für Kinder.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-19"
+  },
   {
    "id": "acNo1Ht6Yj0",
    "titel": "DIY zu Weihnachten für Kinder - Weihnachtslicht basteln | Der Elefant | WDR",
@@ -3165,40 +3197,6 @@
     "angst",
     "gewalt",
     "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "tnq59nMuGzU",
-   "titel": "Piranhas im Visier der Otter (Folge 425) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video zeigt Raubtiere, die sich gegenseitig fressen, und enthält potenziell beängstigende Gewalt ohne erkennbaren Lerninhalt.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "JP9LD6IJkK8",
-   "titel": "Verliebt, verkuppelt, verheiratet (Folge 382) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video behandelt das Paarungsverhalten von Tieren und enthält Begriffe, die für Grundschulkinder zu erwachsen sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "Kf9Grksqyy4",
-   "titel": "Sorge und Streit um Bonobo Joey (Folge 371) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video berichtet von einem heftigen Kampf zwischen Bonobos, bei dem ein Tier schwere Verletzungen erleidet – das ist Gewalt und kann Angst auslösen.",
-   "bedenken": [
-    "gewalt",
-    "angst"
    ],
    "am": "2026-12-13"
   }
