@@ -172,7 +172,8 @@ Die Meldungen stehen unter **Actions** → letzter Lauf → Zusammenfassung oder
 | „Das Gratis-Kontingent der KI ist für jetzt aufgebraucht“ | nichts, Videolino macht in der nächsten Nacht weiter |
 | „Kanal … nicht eindeutig gefunden“ | in `bibliothek/kanaele.json` die `id` eintragen |
 | „Infomaniak ist noch nicht eingerichtet“ | Schritt 4: die vier `INFOMANIAK_…`-Secrets |
-| „Das Hochladen zu Infomaniak hat nicht geklappt“ | Benutzername (meist mit Kürzel wie `xyzb_…`) und Passwort prüfen; im Zweifel bei Infomaniak ein neues FTP-Passwort setzen und bei GitHub neu eintragen |
+| „Das Hochladen zu Infomaniak hat nicht geklappt“ mit „Login failed“ oder „password“ | Benutzername (meist mit Kürzel wie `xyzb_…`) und Passwort prüfen; im Zweifel bei Infomaniak ein neues FTP-Passwort setzen und bei GitHub neu eintragen |
+| „Das Hochladen zu Infomaniak hat nicht geklappt“ mit „max-retries exceeded“ | Infomaniak war nicht erreichbar. Videolino versucht es nach 2 und nach 4 Minuten nochmal. Klappt es auch dann nicht: später im Lauf **Re-run failed jobs** klicken, oder einfach bis zur nächsten Nacht warten |
 | „YouTube hat … Videos nicht gemeldet“ | nichts: bei einer Störung lässt Videolino die Bibliothek unverändert |
 
 Zeigt die Website im Bereich für Erwachsene „seit … Tagen nicht erneuert“, unter **Actions** nachsehen. GitHub pausiert nächtliche Aufgaben, wenn ein Repository lange ruht. Dann dort **Enable workflow** klicken.
