@@ -1,6 +1,40 @@
 {
- "stand": "2026-12-19T07:50:46.506Z",
+ "stand": "2026-12-20T08:03:23.156Z",
  "videos": [
+  {
+   "id": "FLome6GGeGc",
+   "titel": "Gespenstische Weihnachten (20/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video enthält gespenstische Geister und kann ängstlich wirken, ohne Lerninhalt.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-20"
+  },
+  {
+   "id": "KjTuPWTsCCI",
+   "titel": "Felix und Levi setzen sich für Menschen auf der Straße ein | logo!-Nachrichten vom 19.12.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt das Berliner Weihnachtsmarkt‑Attentat und Sicherheitsmaßnahmen, Themen, die für Kinder zu beängstigend und erwachsen sind.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-20"
+  },
+  {
+   "id": "YZMXaBbRCUU",
+   "titel": "AD | Fizzing, Foaming Fun with the Nat Geo Amazing Reactions Chemistry Set! 🧪 | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video ist ein Werbeclip für ein Chemie‑Set und enthält keine eigenständigen Lerninhalte, sondern Werbung.",
+   "bedenken": [
+    "werbung",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-20"
+  },
   {
    "id": "Vz0mUijAYD8",
    "titel": "Wer kommt auf die 1? 😱😍",
@@ -3161,40 +3195,6 @@
    "kanal": "Elefant, Tiger & Co.",
    "grund": "Das Video zeigt das gewaltsame Herausziehen einer Robbe aus ihrem Becken und enthält keine klare Lernvermittlung.",
    "bedenken": [
-    "gewalt",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "MVc4icDK4PQ",
-   "titel": "Süßester Kampf in der Zoogeschichte (Folge 445) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video beschreibt einen Kampf zwischen Tieren und enthält unklare, möglicherweise beängstigende Inhalte, die für Kinder ungeeignet sind.",
-   "bedenken": [
-    "gewalt",
-    "angst"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "6yTffznJ5us",
-   "titel": "Wanzen für Hoas Wanst (Folge 444) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video behandelt die Geburt einer Elefantendame und Blutentnahmen, was für Kinder zu beängstigend sein kann.",
-   "bedenken": [
-    "angst",
-    "gewalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "jhVnBLu38P8",
-   "titel": "Lori Lumpi betritt die Showbühne (Folge 438) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Der Inhalt ist unklar und enthält potenziell beängstigende Beschreibungen von Tierfang, daher nicht geeignet für Kinder.",
-   "bedenken": [
-    "angst",
     "gewalt",
     "kein_lerninhalt"
    ],
