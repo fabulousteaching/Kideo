@@ -1,6 +1,17 @@
 {
- "stand": "2026-12-20T08:03:23.156Z",
+ "stand": "2026-12-21T08:49:36.691Z",
  "videos": [
+  {
+   "id": "c5ONzAm0HNw",
+   "titel": "Das steckt hinter dem neuen KI-Assistent Muse | logo!-Nachrichten vom 20.12.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt erwachsene Themen wie einen KI‑Assistenten, der erst ab 18 Jahren erlaubt ist, und enthält keine klare kindgerechte Lerninhalte.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-21"
+  },
   {
    "id": "FLome6GGeGc",
    "titel": "Gespenstische Weihnachten (20/24) – Adventskalender",
@@ -3185,17 +3196,6 @@
    "bedenken": [
     "sprache",
     "gefaehrlich",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "JcXU4nLDpug",
-   "titel": "Kein Wasser mehr im Robben-Becken (Folge 450) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video zeigt das gewaltsame Herausziehen einer Robbe aus ihrem Becken und enthält keine klare Lernvermittlung.",
-   "bedenken": [
-    "gewalt",
     "kein_lerninhalt"
    ],
    "am": "2026-12-13"
