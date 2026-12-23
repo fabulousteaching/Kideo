@@ -1,6 +1,59 @@
 {
- "stand": "2026-12-22T08:49:50.089Z",
+ "stand": "2026-12-23T08:44:14.809Z",
  "videos": [
+  {
+   "id": "v3PoGHt3vpA",
+   "titel": "Leute im Winter 🥶❄️😂",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video zeigt nur lustige Szenen von Menschen im Winter ohne Lerninhalt und könnte gefährliche Nachahmung anregen.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-23"
+  },
+  {
+   "id": "012jV5h7PM4",
+   "titel": "Dieser ukrainische Junge hat einen russischen Angriff überlebt | logo!-Nachrichten vom 22.12.26",
+   "kanal": "logo!",
+   "grund": "Das Video behandelt Krieg und das Leiden von Kindern, was für die Altersgruppe 4‑12 zu verstörend und erwachsen ist.",
+   "bedenken": [
+    "angst",
+    "gewalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-23"
+  },
+  {
+   "id": "EdOPi9L3rOc",
+   "titel": "Löwen im Geschenke-Rausch🦁🎁 #lion #löwe #christmas",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video zeigt nur, wie Löwen Geschenke bekommen, bietet aber keinen erklärenden Lerninhalt.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-23"
+  },
+  {
+   "id": "k4A_PuPbH1g",
+   "titel": "Diese Woche: Das neue ETC-Spezial Lieblinge & Legenden | Elefant, Tiger & Co. | MDR",
+   "kanal": "Elefant, Tiger & Co.",
+   "grund": "Das Video ist ein reiner Werbe‑Teaser für eine kommende Sendung und enthält keinen Lerninhalt.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "werbung"
+   ],
+   "am": "2026-12-23"
+  },
+  {
+   "id": "42O2Kr_FUaM",
+   "titel": "Kids React to the Cutest Winter Animals! | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video ist ein reines Reaktions‑Video von Kindern auf niedliche Tiere und enthält keinen eigenen Lerninhalt.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-23"
+  },
   {
    "id": "-KM-2GRyEYM",
    "titel": "Weihnachten mit Woozle Goozle 🎄 l WOOZLE GOOZLE",
@@ -3139,61 +3192,6 @@
    "bedenken": [
     "gewalt",
     "angst",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "9v60BRQ2kYk",
-   "titel": "Barmer-Studie: Jeder Dritte leidet unter Schul-Stress und Druck | logo!-Nachrichten vom 25.08.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Schulstress und Tornados, Themen, die für jüngere Kinder zu ernst und teilweise beängstigend sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "gewalt",
-    "angst"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "iIRaTsrylR8",
-   "titel": "Heftige Gewitter mit Tornados in vielen Teilen Deutschlands | logo!-Nachrichten vom 20.08.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt schwere Unwetter mit Tornados und erklärt Zivildienst – beides kann für Kinder zu beängstigend und zu erwachsen sein.",
-   "bedenken": [
-    "gewalt",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "dkXnzGBIsCs",
-   "titel": "Immer mehr Asylbewerbende verlassen Deutschland freiwillig | logo!-Nachrichten vom 17.08.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt das Thema Asyl und Migration, das für die Zielgruppe zu erwachsen und potenziell belastend ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "vTZMCIvaGG8",
-   "titel": "Berufe in der Intralogistik | Hallo, was machst Du?",
-   "kanal": "ORF Kids: Hallo, was machst Du?",
-   "grund": "Das Video zeigt das Löten, was für Kinder gefährlich sein kann, wenn keine Sicherheitsanweisungen gegeben werden.",
-   "bedenken": [
-    "gefaehrlich"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "qqaw6MV3jrI",
-   "titel": "Liebesspiel der Elefanten (Folge 466) | Elefant, Tiger & Co. | MDR",
-   "kanal": "Elefant, Tiger & Co.",
-   "grund": "Das Video behandelt das Sexualverhalten von Elefanten mit expliziten Beschreibungen, was für Kinder nicht geeignet ist.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "sprache",
     "kein_lerninhalt"
    ],
    "am": "2026-12-13"
