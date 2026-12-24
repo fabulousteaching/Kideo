@@ -1,6 +1,17 @@
 {
- "stand": "2026-12-23T08:44:14.809Z",
+ "stand": "2026-12-24T08:47:13.433Z",
  "videos": [
+  {
+   "id": "EJSb4QU5Bys",
+   "titel": "Gespenstische Weihnachten (24/24) – Adventskalender",
+   "kanal": "SRF Kids",
+   "grund": "Das Video enthält gespenstische und gruselige Elemente, die für Kinder 4‑12 nicht geeignet sind.",
+   "bedenken": [
+    "angst",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-24"
+  },
   {
    "id": "v3PoGHt3vpA",
    "titel": "Leute im Winter 🥶❄️😂",
@@ -3181,18 +3192,6 @@
    "grund": "Das Video zeigt eine verheerende Flut mit vielen Toten und ist für Kinder zu erschreckend.",
    "bedenken": [
     "angst"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "L_ZABsnan74",
-   "titel": "Heftige Flutwelle in Nepal: Das ist bisher bekannt | logo!-Nachrichten vom 27.08.26",
-   "kanal": "logo!",
-   "grund": "Das Video berichtet über eine verheerende Flut in Nepal mit vielen Toten und ist für Kinder zu verstörend.",
-   "bedenken": [
-    "gewalt",
-    "angst",
-    "kein_lerninhalt"
    ],
    "am": "2026-12-13"
   }
