@@ -1,6 +1,16 @@
 {
- "stand": "2026-12-24T08:47:13.433Z",
+ "stand": "2026-12-25T08:57:34.858Z",
  "videos": [
+  {
+   "id": "7r79kzuVN90",
+   "titel": "Kennst du die sieben Weltwunder der Neuzeit? - Teil 2 l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video wirbt für die TOGGO‑App, wodurch Werbung im Mittelpunkt steht und es nicht rein bildungsorientiert ist.",
+   "bedenken": [
+    "werbung"
+   ],
+   "am": "2026-12-25"
+  },
   {
    "id": "EJSb4QU5Bys",
    "titel": "Gespenstische Weihnachten (24/24) – Adventskalender",
@@ -3182,16 +3192,6 @@
    "bedenken": [
     "angst",
     "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "MuJkZAWjAUc",
-   "titel": "Nach Erdrutsch in Nepal: So wird den Menschen geholfen | logo!-Nachrichten vom 28.08.26",
-   "kanal": "logo!",
-   "grund": "Das Video zeigt eine verheerende Flut mit vielen Toten und ist für Kinder zu erschreckend.",
-   "bedenken": [
-    "angst"
    ],
    "am": "2026-12-13"
   }
