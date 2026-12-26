@@ -1,6 +1,16 @@
 {
- "stand": "2026-12-25T08:57:34.858Z",
+ "stand": "2026-12-26T08:36:41.612Z",
  "videos": [
+  {
+   "id": "9EmA5J0VPW8",
+   "titel": "The Trojan War Started with... an Apple? | Greeking Out Podcast | S6 E1 FULL EP | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video behandelt den Trojanischen Krieg, enthält gewaltsame und konfliktreiche Inhalte, die für die Altersgruppe nicht geeignet sind.",
+   "bedenken": [
+    "gewalt"
+   ],
+   "am": "2026-12-26"
+  },
   {
    "id": "7r79kzuVN90",
    "titel": "Kennst du die sieben Weltwunder der Neuzeit? - Teil 2 l WOOZLE GOOZLE",
@@ -3181,17 +3191,6 @@
     "werbung",
     "angst",
     "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "_cATPNss0Hc",
-   "titel": "Immer mehr Kinobesuche: Wie findet ihr Kino? | logo!-Nachrichten vom 30.08.26",
-   "kanal": "logo!",
-   "grund": "Nicht geeignet, weil das Video Kriegsthemen und aktuelle Nachrichten behandelt, die für Kinder zu erwachsen und beängstigend sind.",
-   "bedenken": [
-    "angst",
-    "erwachsenenthemen"
    ],
    "am": "2026-12-13"
   }
