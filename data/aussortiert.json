@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-26T08:36:41.612Z",
+ "stand": "2026-12-27T08:46:42.921Z",
  "videos": [
+  {
+   "id": "_ZJQOi-Q6xM",
+   "titel": "Mathe Aufbaukurs: Quadratische Ungleichungen – Anwendungsbeispiel! | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Mathe‑Kurs erklärt quadratische Ungleichungen, ein zu komplexes Thema für die Altersgruppe 4‑12.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "erwachsenenthemen"
+   ],
+   "am": "2026-12-27"
+  },
+  {
+   "id": "2mtNC1EkOU0",
+   "titel": "Ihr habt abgestimmt: Die besten Star-Interviews aus 2026 | logo! extra",
+   "kanal": "logo!",
+   "grund": "Das Video ist ein reiner Unterhaltungs‑Best‑of ohne pädagogischen Inhalt, daher kein Lerninhalt für die Zielgruppe.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-27"
+  },
+  {
+   "id": "LtjtiDw6Odk",
+   "titel": "Sebastian Ströbel: Wenn die Luft dünn wird | Terra X Nature",
+   "kanal": "Terra X Nature",
+   "grund": "Der Dokumentarfilm behandelt komplexe Themen wie Bergsteigen und Lithiumabbau, die für Kinder zu gefährlich und zu erwachsen sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-27"
+  },
   {
    "id": "9EmA5J0VPW8",
    "titel": "The Trojan War Started with... an Apple? | Greeking Out Podcast | S6 E1 FULL EP | Nat Geo Kids",
@@ -3156,40 +3188,6 @@
    "grund": "Das Video behandelt das Thema Alkohol und politische Debatten, was für die Zielgruppe 4‑12 nicht kindgerecht ist.",
    "bedenken": [
     "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "hGu_qjBf1wU",
-   "titel": "Sachsen-Anhalt: Demos einen Tag vor Landtagswahl | logo!-Nachrichten vom 05.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt politische Wahlen und einen Ebola‑Ausbruch, Themen sind für die Altersgruppe zu komplex und können Angst auslösen.",
-   "bedenken": [
-    "angst",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "Klmp8O5es_k",
-   "titel": "Sachsen-Anhalt: Diese beiden wollen Ministerpräsident werden | logo!-Nachrichten vom 03.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt politische Wahl‑ und Gesetzesdebatten sowie internationale Konflikte, die für die Altersgruppe nicht geeignet sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "-4nE8wU4Wt0",
-   "titel": "Der große Test: Was ist die beste Nuss-Nougat-Creme auf dem Markt? | logo!-Nachrichten vom 02.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video ist ein Produkttest für Nuss‑Nougat‑Creme und enthält Kriegsthemen, beides ist für die Zielgruppe ungeeignet.",
-   "bedenken": [
-    "werbung",
-    "angst",
     "kein_lerninhalt"
    ],
    "am": "2026-12-13"
