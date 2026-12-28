@@ -1,6 +1,18 @@
 {
- "stand": "2026-12-27T08:46:42.921Z",
+ "stand": "2026-12-28T09:44:58.068Z",
  "videos": [
+  {
+   "id": "a_bfaP46ydw",
+   "titel": "Kanada: Museum in Toronto stellt „schlechte“ Geschenke aus | logo!-Nachrichten vom 27.12.26",
+   "kanal": "logo!",
+   "grund": "Der Inhalt berichtet von Todesfällen durch Extremwetter und enthält Themen, die für Kinder zu beängstigend und erwachsen sind.",
+   "bedenken": [
+    "angst",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-28"
+  },
   {
    "id": "_ZJQOi-Q6xM",
    "titel": "Mathe Aufbaukurs: Quadratische Ungleichungen – Anwendungsbeispiel! | kolleg24 | planet schule | ARD",
@@ -3178,17 +3190,6 @@
    "grund": "Nicht geeignet, weil das Thema Wahl und Proteste zu erwachsen und politisch ist für Kinder von 4‑12 Jahren.",
    "bedenken": [
     "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "w3O0SEc4S3w",
-   "titel": "Alkoholverbot unter 18: Unnötig oder überfällig? | logo! no.front",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt das Thema Alkohol und politische Debatten, was für die Zielgruppe 4‑12 nicht kindgerecht ist.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
    ],
    "am": "2026-12-13"
   }
