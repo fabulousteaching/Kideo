@@ -1,6 +1,19 @@
 {
- "stand": "2026-12-28T09:44:58.068Z",
+ "stand": "2026-12-29T09:28:56.315Z",
  "videos": [
+  {
+   "id": "mAXDePDK9v0",
+   "titel": "Er ist für den Social-Media-Hype-Tanz \"Babydoll\" verantwortlich | logo!-Nachrichten vom 28.12.26",
+   "kanal": "logo!",
+   "grund": "Nicht geeignet, weil das Video Kriegsthema, einen Hauskollaps und keinen kindgerechten Lerninhalt enthält.",
+   "bedenken": [
+    "gewalt",
+    "angst",
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-29"
+  },
   {
    "id": "a_bfaP46ydw",
    "titel": "Kanada: Museum in Toronto stellt „schlechte“ Geschenke aus | logo!-Nachrichten vom 27.12.26",
@@ -3178,16 +3191,6 @@
    "titel": "Interview mit Manuela Schwesig (SPD) und Enrico Schult (AfD) | logo!-Nachrichten vom 16.09.26",
    "kanal": "logo!",
    "grund": "Das Video behandelt politische Wahlinterviews und kritische Themen wie Rechtsextremismus, die für die Zielgruppe zu komplex und nicht kindgerecht sind.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "-E4_-DwyxJo",
-   "titel": "AfD-Wahlsieg in Sachsen-Anhalt: Demos in vielen deutschen Städten | logo!-Nachrichten vom 12.09.26",
-   "kanal": "logo!",
-   "grund": "Nicht geeignet, weil das Thema Wahl und Proteste zu erwachsen und politisch ist für Kinder von 4‑12 Jahren.",
    "bedenken": [
     "erwachsenenthemen"
    ],
