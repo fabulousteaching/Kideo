@@ -1,6 +1,46 @@
 {
- "stand": "2026-12-29T09:28:56.315Z",
+ "stand": "2026-12-30T09:16:46.211Z",
  "videos": [
+  {
+   "id": "9PWV0UojQg8",
+   "titel": "Geschwister kennen das Gefühl 👩‍👧‍👦😅",
+   "kanal": "Woozle Goozle",
+   "grund": "Das kurze Video bietet keinen Lerninhalt und dient nur zur Unterhaltung, daher nicht für die Lernsuche geeignet.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-30"
+  },
+  {
+   "id": "UIUvWj3toMk",
+   "titel": "Englisch Basics: Dictionary Work – Wörterbücher richtig nutzen! | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video erklärt fortgeschrittene Wörterbuch‑Techniken, die für Kinder von 4‑12 Jahren nicht geeignet sind.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-30"
+  },
+  {
+   "id": "CQ4LsC2V3QY",
+   "titel": "Deutsch Basics: Meinungsbildenden Materialien kritisch auswerten | kolleg24 | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Das Video behandelt komplexe Argumentationsanalyse, die für Kinder von 4‑12 Jahren zu schwer ist.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-30"
+  },
+  {
+   "id": "UYdIfi8x2ew",
+   "titel": "Best Learning Videos of 2026 | Hornet Sting, Vecna, Tongue-eating Louse & More | Dr. Binocs Show",
+   "kanal": "Peekaboo Kidz",
+   "grund": "Das Video behandelt gefährliche Tiere und fiktive Horrorszenarien, die für Kinder 4‑12 zu beängstigend sind.",
+   "bedenken": [
+    "angst"
+   ],
+   "am": "2026-12-30"
+  },
   {
    "id": "mAXDePDK9v0",
    "titel": "Er ist für den Social-Media-Hype-Tanz \"Babydoll\" verantwortlich | logo!-Nachrichten vom 28.12.26",
@@ -3152,47 +3192,6 @@
    "bedenken": [
     "erwachsenenthemen",
     "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "DwCVPTULxN4",
-   "titel": "Was passiert beim Kindergipfel in Thüringen? | logo!-Nachrichten vom 28.09.26",
-   "kanal": "logo!",
-   "grund": "Nicht geeignet, weil die Nachricht über politische Proteste und soziale Probleme zu komplex und erwachsen für die Zielgruppe ist.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "BoG2HuCAdIY",
-   "titel": "Erstes Länderspiel unter Klopp: Das soll sich zukünftig ändern | logo!-Nachrichten vom 24.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Kriegssituationen und Bombenalarme, was für Kinder 4‑12 zu beängstigend ist.",
-   "bedenken": [
-    "angst",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "47RwAWyAUGE",
-   "titel": "Fußballnationalmannschaft: zwei Kader für vier Spiele | logo!-Nachrichten vom 17.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video enthält falsche Information über das Wahlalter und ist für Kinder ungeeignet.",
-   "bedenken": [
-    "falschinformation"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "kHju910kke0",
-   "titel": "Interview mit Manuela Schwesig (SPD) und Enrico Schult (AfD) | logo!-Nachrichten vom 16.09.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt politische Wahlinterviews und kritische Themen wie Rechtsextremismus, die für die Zielgruppe zu komplex und nicht kindgerecht sind.",
-   "bedenken": [
-    "erwachsenenthemen"
    ],
    "am": "2026-12-13"
   }
