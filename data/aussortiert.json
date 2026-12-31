@@ -1,6 +1,39 @@
 {
- "stand": "2026-12-30T09:16:46.211Z",
+ "stand": "2026-12-31T09:21:17.338Z",
  "videos": [
+  {
+   "id": "P6d0M6VXt3k",
+   "titel": "Mit Wumms ins neue Jahr | Silvester Special 🥳 l WOOZLE GOOZLE",
+   "kanal": "Woozle Goozle",
+   "grund": "Der Inhalt ist vorwiegend Unterhaltung mit Monstern und chaotischen Erfindungen, ohne klaren Lernwert und mit potenziell gefährlichen Ideen.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-31"
+  },
+  {
+   "id": "Ltkcksh0QRI",
+   "titel": "🎨 Das ist meine Art School in den USA | Lily’s Diary | planet schule | ARD",
+   "kanal": "planet schule",
+   "grund": "Der Vlog zeigt das Leben einer College‑Studentin und ist für Kinder 4‑12 nicht passend.",
+   "bedenken": [
+    "kein_lerninhalt",
+    "erwachsenenthemen",
+    "sprache"
+   ],
+   "am": "2026-12-31"
+  },
+  {
+   "id": "vWKsempCzLk",
+   "titel": "Das waren die verrücktesten Moderationen 2026 | logo!-Nachrichten vom 30.12.26",
+   "kanal": "logo!",
+   "grund": "Der Clip enthält Nachrichten über Konflikte und politische Themen, die für Grundschulkinder nicht geeignet sind.",
+   "bedenken": [
+    "erwachsenenthemen",
+    "kein_lerninhalt"
+   ],
+   "am": "2026-12-31"
+  },
   {
    "id": "9PWV0UojQg8",
    "titel": "Geschwister kennen das Gefühl 👩‍👧‍👦😅",
@@ -3159,39 +3192,6 @@
     "gewalt",
     "angst",
     "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "vWeP8zC07-0",
-   "titel": "Alexander Schweitzer ist neu im Team - und mittlerweile groß! 😉 | logo!-Nachrichten vom 12.10.26",
-   "kanal": "logo!",
-   "grund": "Der Inhalt behandelt politische Themen, die für Kinder 4‑12 zu komplex sind.",
-   "bedenken": [
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "bhM1cZOSjOY",
-   "titel": "Kinderreporterin Inci löchert Finanzminister Klingbeil mit Fragen | logo!-Nachrichten vom 11.10.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Krieg im Jemen und weitere erwachsene Themen, die für Kinder 4‑12 zu beängstigend sind, daher nicht geeignet.",
-   "bedenken": [
-    "angst",
-    "erwachsenenthemen",
-    "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "6KhXjol_TAg",
-   "titel": "57 neue Tierarten wurden im Meer vor Argentinien entdeckt! | logo!-Nachrichten vom 06.10.26",
-   "kanal": "logo!",
-   "grund": "Der Beitrag behandelt politische Proteste und Schulprobleme, Themen, die für die Altersgruppe nicht geeignet sind.",
-   "bedenken": [
-    "erwachsenenthemen",
-    "kein_lerninhalt"
    ],
    "am": "2026-12-13"
   }
