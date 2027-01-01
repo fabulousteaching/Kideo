@@ -1,6 +1,17 @@
 {
- "stand": "2026-12-31T09:21:17.338Z",
+ "stand": "2027-01-01T09:43:11.820Z",
  "videos": [
+  {
+   "id": "_g8iuGyEXos",
+   "titel": "We Built the World's Weirdest Bike | Mad Scientist Full Episode | Nat Geo Kids",
+   "kanal": "Nat Geo Kids",
+   "grund": "Das Video zeigt gefährliche Experimente mit Federn und Sprungfedern ohne Sicherheitshinweise und ist auf Englisch.",
+   "bedenken": [
+    "gefaehrlich",
+    "kein_lerninhalt"
+   ],
+   "am": "2027-01-01"
+  },
   {
    "id": "P6d0M6VXt3k",
    "titel": "Mit Wumms ins neue Jahr | Silvester Special 🥳 l WOOZLE GOOZLE",
@@ -3179,18 +3190,6 @@
    "grund": "Der Beitrag behandelt komplexe bildungspolitische Themen und ist kein kindgerechter Lerninhalt.",
    "bedenken": [
     "kein_lerninhalt",
-    "erwachsenenthemen"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "ET3916a-BEU",
-   "titel": "Space-Jellyfish am Himmel: Was steckt hinter dem Phänomen? | logo!-Nachrichten vom 15.10.26",
-   "kanal": "logo!",
-   "grund": "Das Video behandelt Kriegsthemen und politische Diskussionen, die für Kinder zu beängstigend und nicht kindgerecht sind.",
-   "bedenken": [
-    "gewalt",
-    "angst",
     "erwachsenenthemen"
    ],
    "am": "2026-12-13"
