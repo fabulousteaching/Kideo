@@ -1,6 +1,16 @@
 {
- "stand": "2027-01-01T09:43:11.820Z",
+ "stand": "2027-01-02T09:04:40.186Z",
  "videos": [
+  {
+   "id": "2O5qvlNkuYU",
+   "titel": "Typisch Sonntag! 🤓",
+   "kanal": "Woozle Goozle",
+   "grund": "Das Video enthält keinen erkennbaren Lerninhalt oder eine kindgerechte Geschichte, sondern nur einen kurzen Unterhaltungsclip.",
+   "bedenken": [
+    "kein_lerninhalt"
+   ],
+   "am": "2027-01-02"
+  },
   {
    "id": "_g8iuGyEXos",
    "titel": "We Built the World's Weirdest Bike | Mad Scientist Full Episode | Nat Geo Kids",
@@ -3180,17 +3190,6 @@
    "bedenken": [
     "erwachsenenthemen",
     "kein_lerninhalt"
-   ],
-   "am": "2026-12-13"
-  },
-  {
-   "id": "8UUUZ55XYLk",
-   "titel": "Seit Jahren marode Schulen: Warum ändert sich nichts? | logo!-Nachrichten vom 29.10.26",
-   "kanal": "logo!",
-   "grund": "Der Beitrag behandelt komplexe bildungspolitische Themen und ist kein kindgerechter Lerninhalt.",
-   "bedenken": [
-    "kein_lerninhalt",
-    "erwachsenenthemen"
    ],
    "am": "2026-12-13"
   }
